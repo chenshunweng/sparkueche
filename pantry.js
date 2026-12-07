@@ -29,3 +29,76 @@
   showAppleHelp=function(){$('reminderNum').textContent=reminderLines().length+' 项未完成的购物任务';$('appleLaunch').href=reminderLines().length?appleReminderLink():'#';$('appleLaunch').onclick=e=>{if(!reminderLines().length){e.preventDefault();syncApple();}};$('appleDialog').showModal();};
   renderAll();
 })();
+
+/* 2026-12-07 SOP follow-up: keep storage and existing recipe IDs unchanged. */
+(() => {
+  'use strict';
+  const german = () => uiLang === 'de';
+  const tr = (zh, de) => german() ? de : zh;
+  const css = document.createElement('style');
+  css.textContent = `
+    #mobileNext[hidden],.hero[hidden]{display:none!important}
+    .recipeThumb{position:relative;overflow:hidden}
+    .recipeThumb .sop-cover-fallback{display:none;position:absolute;inset:0;align-items:center;justify-content:center;text-align:center;padding:8px;background:#e6f0e2;color:#244c38;font-size:12px;font-weight:600}
+    .recipeThumb.sop-cover-failed .sop-cover-fallback{display:flex}
+    .recipeThumb.sop-cover-failed img,.recipeThumb.sop-cover-failed .thumbLabel{visibility:hidden}
+    .product{content-visibility:auto;contain-intrinsic-size:auto 240px}
+    .sop-upcoming{display:block;color:#a55b20;font-weight:700;font-size:12px;margin-top:4px}
+    @media(max-width:600px){.main{padding-bottom:calc(110px + env(safe-area-inset-bottom))}.filters button,.qty button,.btn{min-height:44px}.qty button{min-width:44px}.recipeBody,.cartItem .info{overflow-wrap:anywhere}.recipeGrid,.goods{min-width:0}}
+  `;
+  document.head.append(css);
+
+  const originalHeader = renderHeader;
+  renderHeader = function(){
+    originalHeader();
+    const hero=document.querySelector('.hero');
+    if(hero) hero.hidden=activeView!=='offers';
+    const next=$('mobileNext');
+    if(next) next.hidden=activeView!=='offers';
+  };
+
+  // A missing remote thumbnail must not masquerade as a successful cover.
+  const originalThumbnail=recipeThumbnail;
+  recipeThumbnail=function(r,kind='card'){
+    const html=originalThumbnail(r,kind);
+    if(!html) return html;
+    return html.replace(/ onerror="[^"]*"/,'')
+      .replace('</a>',`<span class="sop-cover-fallback">${tr('封面暂不可用 · 查看原视频','Vorschaubild nicht verfügbar · Originalvideo öffnen')}</span></a>`);
+  };
+  function recoverThumbnail(img){
+    const anchor=img.closest('.recipeThumb');
+    if(!anchor) return;
+    if(!img.dataset.sopRetry&&/i\.ytimg\.com\/vi\//.test(img.src)&&/hqdefault\.jpg/.test(img.src)){
+      img.dataset.sopRetry='1';
+      img.src=img.src.replace('hqdefault.jpg','mqdefault.jpg');
+      return;
+    }
+    anchor.classList.add('sop-cover-failed');
+    anchor.hidden=false;
+  }
+  document.addEventListener('error',e=>{
+    if(e.target instanceof HTMLImageElement) recoverThumbnail(e.target);
+  },true);
+
+  // Future promotions stay browsable, but automatic recipes use today's offers.
+  const todayActive=p=>p&&dateNow()>=(p.start||data.start)&&dateNow()<=(p.end||data.end);
+  resolveIngredient=function(key){
+    const candidates=[...new Map([...(ingredientAliases[key]||[key]).map(get).filter(Boolean),...data.products.filter(p=>p.ingredientKeys?.includes(key))].map(p=>[p.id,p])).values()];
+    const active=candidates.filter(todayActive);
+    return active.find(p=>qty(p)>0)||active.sort((a,b)=>Number(a.g===100)-Number(b.g===100)||price(a)-price(b))[0]||null;
+  };
+  const originalGoods=renderGoods;
+  renderGoods=function(){
+    originalGoods();
+    for(const card of $('goods').querySelectorAll('[data-product-id]')){
+      const p=get(card.dataset.productId);
+      if(p&&dateNow()<(p.start||data.start)){
+        const note=document.createElement('span');
+        note.className='sop-upcoming';
+        note.textContent=tr('尚未开始促销','Angebot beginnt später');
+        card.append(note);
+      }
+    }
+  };
+  renderAll();
+})();
