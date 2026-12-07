@@ -1,7 +1,7 @@
 /* Verified store snapshots for 7–12 December 2026; ordinary prices only. */
 (() => {
   const german = uiLang === 'de';
-  const markets = {
+  let markets = {
     Lidl: {address: initialData.address, source: initialData.source},
     REWE: {address: 'Müllerstr. 141, Berlin-Wedding', source: 'https://www.rewe.de/angebote/berlin-wedding/1765982/rewe-muellerstr-141'},
     EDEKA: {address: 'Müllerstr. 127, Berlin-Wedding', source: 'https://www.edeka.de/maerkte/408651/angebote/'},
@@ -102,8 +102,35 @@
   // Match cheap ingredients that are actually offered, not just free-text extras.
   for(const r of newRecipes){if(r.id==='west-chili'||r.id==='west-shakshuka'){r.ids.push('cannedtomato','tomatopaste');r.extra=r.extra.filter(s=>!['罐装番茄','番茄膏'].includes(s));}}
   for (const r of newRecipes) if (!recipe(r.id)) { recipes.push(r); dishGroups.push({id:r.id,name:r.name,variants:[r]}); }
-  if (data !== initialData || data.start !== '2026-12-07') { renderAll(); return; }
-  data.products.push(...offers);
+  // The published snapshot is independent of the recipe catalog. Invalid or
+  // unavailable snapshots never invent a price or extend an expired offer.
+  const iso=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s+'T00:00:00Z'));
+  const official=(m,s)=>{try{const u=new URL(s);return u.protocol==='https:'&&({Lidl:/^(?:www\.)?lidl\.de$/,REWE:/^(?:www\.)?rewe\.de$/,EDEKA:/^(?:www\.)?edeka\.de$/}[m]?.test(u.hostname));}catch{return false;}};
+  function validSnapshot(s){
+    if(!s||s.schema!==1||!iso(s.start)||!iso(s.end)||s.start>s.end||!iso(s.checkedAt)||!s.markets||!Array.isArray(s.products)||s.products.length>1500)return false;
+    if(!['Lidl','REWE','EDEKA'].every(m=>s.markets[m]&&typeof s.markets[m].address==='string'&&official(m,s.markets[m].source)&&['partial','complete','unavailable'].includes(s.markets[m].coverage)))return false;
+    const seen=new Set();for(const p of s.products){if(!p||!safeId(p.id)||seen.has(p.id)||!['Lidl','REWE','EDEKA'].includes(p.market)||typeof p.n!=='string'||typeof p.de!=='string'||typeof p.cat!=='string'||!Number.isInteger(p.price)||p.price<=0||p.price>100000||(!p.qty&&(!(p.g>0)||p.g>100000))||!iso(p.start)||!iso(p.end)||p.start<s.start||p.end>s.end||p.start>p.end||!Array.isArray(p.ingredientKeys)||p.ingredientKeys.some(k=>!safeId(k))||(p.plusPrice!=null&&(!Number.isInteger(p.plusPrice)||p.plusPrice<=0||p.plusPrice>p.price))||(p.photo&&!/^https:\/\//.test(p.photo)))return false;seen.add(p.id);}return true;
+  }
+  const snapshot=window.SPARK_WEEKLY;
+  const oldStart=data.start;
+  const previous=readLocal('sparkueche-v2-continuity',null);
+  if(validSnapshot(snapshot)&&snapshot.start>=data.start){
+    markets=snapshot.markets;
+    const next={shop:'Lidl / REWE / EDEKA',address:'Berlin-Wedding',source:markets.Lidl.source,start:snapshot.start,end:snapshot.end,checkedAt:snapshot.checkedAt,products:snapshot.products.map(p=>({...p,n:german?p.de:p.n}))};
+    if(next.start===initialData.start&&data===initialData){Object.assign(initialData,next);data=initialData;}else data=next;
+    if(oldStart!==data.start){
+      const saved=readLocal('sparkueche-state-'+data.start,null);
+      const carry=previous||{start:oldStart,favs:state.favs,plan:state.plan,extra:state.extra,extraDone:state.extraDone,excludedPlan:state.excludedPlan,budget:state.budget,plus:state.plus,unpriced:[]};
+      state=saved?{...defaults,...saved}:{...defaults,picked:{},checked:{},favs:[...(carry.favs||[])],plan:carry.plan||Array.from({length:7},()=>[]),extra:[...new Set([...(carry.extra||[]),...(carry.unpriced||[])])],extraDone:{...(carry.extraDone||{})},excludedPlan:[...(carry.excludedPlan||[])],budget:carry.budget||40,plus:!!carry.plus};
+    }
+  }else if(data===initialData&&data.start==='2026-12-07'){data.products.push(...offers.map(p=>({...p,end:data.end})));}
+  else {renderAll();return;}
+  const stale=p=>dateNow()>(p.end||data.end);
+  const unpricedName=p=>p.de+' · '+(german?'Preis neu prüfen':'价格待核实');
+  for(const p of data.products)if(stale(p)&&qty(p)>0){if(!state.checked[p.id]&&!state.extra.includes(unpricedName(p)))state.extra.push(unpricedName(p));delete state.picked[p.id];delete state.checked[p.id];}
+  const originalSave=save;
+  save=function(){originalSave();saveLocal('sparkueche-v2-continuity',{start:data.start,favs:state.favs,plan:state.plan,extra:state.extra,extraDone:state.extraDone,excludedPlan:state.excludedPlan,budget:state.budget,plus:state.plus,unpriced:items().filter(p=>!state.checked[p.id]).map(unpricedName)});};
+  save();
   // Comparison groups are curated by equivalent ingredient, not the broad recipe aliases.
   const compareGroups = [
     ['pasta','干意面','Pasta (trocken)',['pasta','delverdepasta','rewe-pasta','edeka-pasta'],'kg'],
@@ -138,10 +165,10 @@
   comparison.innerHTML=`<summary style="cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center;gap:8px">${german?'↔ Preise vergleichen':'↔ 跨超市比价'} <span id="compareCount" class="count"></span></summary><p class="note">${german?'Vergleich nach Grundpreis, normale Angebote ohne App/Bonus. Sorten, Qualität und Packungsgrößen können abweichen. Spätere Angebote sind gekennzeichnet.':'统一按公斤或升比较普通优惠价，不含会员或积分。不同品牌、规格和品质仅供选购参考；未开始的优惠单独标注。'}</p><input id="compareSearch" class="search" style="width:100%;margin-bottom:10px" placeholder="${german?'Zutat suchen':'搜索比价食材'}"><div id="compareRows"></div>`;
   marketInfo.after(comparison);
   const unitAmount=(p,u)=>{if(u==='kg')return p.g>0?p.g/1000:0;const m=String(p.qty||'').match(/^(?:(\d+)\s*[×x]\s*)?(\d+(?:[.,]\d+)?)\s*(ml|l)$/i);return m?(Number(m[1]||1)*Number(m[2].replace(',','.'))/(m[3].toLowerCase()==='ml'?1000:1)):0;};
-  const comparable=(ids,u)=>ids.map(get).filter(p=>p&&unitAmount(p,u)>0).map(p=>({p,unitPrice:p.price/unitAmount(p,u),active:dateNow()>=(p.start||data.start)&&dateNow()<=data.end})).sort((a,b)=>a.unitPrice-b.unitPrice);
+  const comparable=(ids,u,key)=>data.products.filter(p=>(ids.includes(p.id)||p.compareKey===key)&&unitAmount(p,u)>0).map(p=>({p,unitPrice:p.price/unitAmount(p,u),active:dateNow()>=(p.start||data.start)&&!stale(p)})).sort((a,b)=>a.unitPrice-b.unitPrice);
   function drawComparison(){
     const expanded=new Set([...$('compareRows').querySelectorAll('details[open]')].map(x=>x.querySelector('summary')?.textContent));
-    const q=$('compareSearch').value.trim().toLowerCase(),rows=compareGroups.map(([key,zh,de,ids,u])=>({name:german?de:zh,zh,de,u,offers:comparable(ids,u)})).filter(g=>new Set(g.offers.map(x=>storeOf(x.p))).size>1&&(!q||[g.zh,g.de,...g.offers.map(x=>x.p.de)].join(' ').toLowerCase().includes(q)));
+    const q=$('compareSearch').value.trim().toLowerCase(),rows=compareGroups.map(([key,zh,de,ids,u])=>({name:german?de:zh,zh,de,u,offers:comparable(ids,u,key)})).filter(g=>new Set(g.offers.map(x=>storeOf(x.p))).size>1&&(!q||[g.zh,g.de,...g.offers.map(x=>x.p.de)].join(' ').toLowerCase().includes(q)));
     $('compareCount').textContent=rows.length+(german?' Gruppen':' 类');
     $('compareRows').innerHTML=rows.length?rows.map(g=>{const best=g.offers.find(x=>x.active)?.unitPrice;return `<details style="border-top:1px solid var(--line);padding:10px 0"><summary style="cursor:pointer;font-weight:700;min-height:36px">${esc(g.name)} · ${german?'ab':'最低有效价'} ${best===undefined?'—':euro(Math.round(best))+'/'+g.u}</summary>${g.offers.map(({p,unitPrice,active})=>`<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px;align-items:center;padding:9px 0;border-top:1px solid var(--line)"><div><strong>${esc(storeOf(p))} · ${esc(p.n)}</strong><div class="note">${esc(packageLabel(p))} · ${euro(p.price)} · ${euro(Math.round(unitPrice))}/${g.u}${active&&unitPrice===best?' · '+(german?'Günstigster aktuell':'当前最低'):' · '+(active?(german?'Gültig':'有效'):dateNow()>data.end?(german?'Abgelaufen':'已过期'):(german?'ab ':'起始日期 ')+(p.start||data.start).slice(5))}</div></div><button type="button" class="smallbtn" data-compare-id="${esc(p.id)}" aria-pressed="${!!qty(p)}" ${expired()?'disabled':''} style="min-width:44px;min-height:44px">${qty(p)?'✓':'+'}</button></div>`).join('')}</details>`;}).join(''):`<p class="note">${german?'Keine vergleichbaren Angebote':'没有匹配的同类报价'}</p>`;
     for(const d of $('compareRows').querySelectorAll('details'))d.open=expanded.has(d.querySelector('summary')?.textContent);
@@ -150,19 +177,19 @@
   comparison.addEventListener('click',event=>{const b=event.target.closest('[data-compare-id]');if(!b)return;const open=[...$('compareRows').querySelectorAll('details')].map(d=>d.open);toggle(b.dataset.compareId);drawComparison();[...$('compareRows').querySelectorAll('details')].forEach((d,i)=>d.open=!!open[i]);});
   function drawMarkets() {
     controls.innerHTML = ['all',...Object.keys(markets)].map(m=>`<button type="button" class="${m===market?'active':''}" data-market="${m}" aria-pressed="${m===market}" style="min-height:44px">${m==='all'?(german?'Alle Märkte':'全部超市'):m} · ${data.products.filter(p=>m==='all'||storeOf(p)===m).length}</button>`).join('');
-    marketInfo.innerHTML=Object.entries(markets).filter(([m])=>market==='all'||market===m).map(([m,v])=>`<a href="${esc(v.source)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin:4px 12px 4px 0">${m} · ${german?'Angebote':'官方优惠'} ↗</a>`).join('');
+    marketInfo.innerHTML=Object.entries(markets).filter(([m])=>market==='all'||market===m).map(([m,v])=>`<a href="${esc(v.source)}" target="_blank" rel="noopener noreferrer" style="display:inline-block;margin:4px 12px 4px 0">${m} · ${german?'Angebote':'官方优惠'} ↗</a><span>${v.coverage==='complete'?(german?'vollständig geprüft':'完整核对'):v.coverage==='unavailable'?(german?'nicht verfügbar':'暂不可用'):(german?'Teilauswahl':'部分收录')}</span> `).join('');
     drawComparison();
   }
   controls.addEventListener('click',event=>{const b=event.target.closest('[data-market]');if(!b)return;market=b.dataset.market;category='全部';renderHeader();renderGoods();});
   const oldPhoto=assumePhoto;
   assumePhoto=function(p){if(!p.photo)return oldPhoto(p);return `<span class="photo"><img alt="${esc(p.de)} · ${storeOf(p)}" src="${esc(p.photo)}" loading="lazy" referrerpolicy="no-referrer" style="inset:0;width:100%;height:100%;object-fit:contain" onerror="this.hidden=true;this.parentElement.textContent='🛒'"></span>`;};
   const oldGoods=renderGoods;
-  const sourceLabel=p=>storeOf(p)+' · '+(german?'ab '+(p.start||data.start).slice(8)+'.12.':'12月'+Number((p.start||data.start).slice(8))+'日起');
-  renderGoods=function(){const products=data.products;try{if(market!=='all')data.products=products.filter(p=>storeOf(p)===market);oldGoods();}finally{data.products=products;}for(const el of $('goods').querySelectorAll('button[data-product-id]')){const p=get(el.dataset.productId);if(!p)continue;const source=el.querySelector('.source');if(p.market){source.textContent=sourceLabel(p);el.querySelector('.priceTag').textContent=german?'Normalpreis':'普通优惠价';}else source.prepend('Lidl · ');}drawMarkets();};
+  const sourceLabel=p=>storeOf(p)+' · '+(german?'ab '+(p.start||data.start).slice(8)+'.'+(p.start||data.start).slice(5,7)+'.':Number((p.start||data.start).slice(5,7))+'月'+Number((p.start||data.start).slice(8))+'日起')+(stale(p)?(german?' · abgelaufen':' · 已过期'):'');
+  renderGoods=function(){const products=data.products;try{if(market!=='all')data.products=products.filter(p=>storeOf(p)===market);oldGoods();}finally{data.products=products;}for(const el of $('goods').querySelectorAll('button[data-product-id]')){const p=get(el.dataset.productId);if(!p)continue;const source=el.querySelector('.source');if(storeOf(p)!=='Lidl'||!p.legacyPhoto){source.textContent=sourceLabel(p);if(p.plusPrice==null)el.querySelector('.priceTag').textContent=german?'Normalpreis':'普通优惠价';}else source.prepend('Lidl · ');if(stale(p))el.disabled=true;}drawMarkets();};
   const oldHeader=renderHeader;
   renderHeader=function(){oldHeader();$('shopName').textContent=market==='all'?'Lidl · REWE · EDEKA':market;$('shopAddress').textContent=market==='all'?'Berlin-Wedding':markets[market].address;$('flyer').href=market==='all'?markets.Lidl.source:markets[market].source;};
   const oldToggle=toggle;
-  toggle=function(id){oldToggle(id);const p=get(id),el=[...$('goods').querySelectorAll('button[data-product-id]')].find(x=>x.dataset.productId===id);if(p&&el&&p.market)el.querySelector('.source').textContent=sourceLabel(p);drawComparison();};
+  toggle=function(id){const p=get(id);if(p&&stale(p)){toast(german?'Angebot abgelaufen':'该商品优惠已过期');return;}oldToggle(id);const el=[...$('goods').querySelectorAll('button[data-product-id]')].find(x=>x.dataset.productId===id);if(p&&el&&p.market)el.querySelector('.source').textContent=sourceLabel(p);drawComparison();};
   const oldCart=renderCart;
   renderCart=function(){oldCart();[...$('cartItems').querySelectorAll('.cartItem')].forEach((el,i)=>{const p=items()[i];if(p)el.querySelector('.info strong').prepend(storeOf(p)+' · ');});const totals=Object.entries(markets).map(([m])=>[m,items().filter(p=>storeOf(p)===m).reduce((s,p)=>s+qty(p)*price(p),0)]).filter(x=>x[1]>0);if(totals.length)$('cartTotals').insertAdjacentHTML('beforeend',`<div style="border-top:1px solid var(--line);padding-top:8px">${totals.map(([m,c])=>`<div style="display:flex;justify-content:space-between;margin:5px 0"><b>${m}</b><span>${euro(c)}</span></div>`).join('')}</div>`);};
   addPlanToCart=function(){if(expired()){toast('该期价格已过期');return;}state.excludedPlan=[];for(const id of new Set(state.plan.flat())){const r=recipe(id);if(!r)continue;for(const k of r.ids){const p=resolveIngredient(k);if(p&&!state.picked[p.id])state.picked[p.id]=1;}for(const s of [...r.extra,...r.ids.filter(k=>!resolveIngredient(k)).map(ingredientLabel)])if(!state.extra.includes(s))state.extra.push(s);}save();renderAll();toast('已合并整包商品；多次用量请手动调整');};
@@ -172,6 +199,6 @@
   const oldImport=importData;
   importData=async function(e){await oldImport(e);if(data!==initialData){market='all';controls.remove();marketInfo.remove();comparison.remove();renderGoods=oldGoods;renderHeader=oldHeader;toggle=oldToggle;renderCart=oldCart;cartText=oldText;renderAll();}};
   // Prefer selected products first, then current offers and affordable normal packages.
-  resolveIngredient=function(key){const candidates=[...new Map([...(ingredientAliases[key]||[key]).map(get).filter(Boolean),...data.products.filter(p=>p.ingredientKeys?.includes(key))].map(p=>[p.id,p])).values()];const active=p=>dateNow()>=(p.start||data.start)&&dateNow()<=data.end;return candidates.find(p=>qty(p)>0)||candidates.sort((a,b)=>Number(active(b))-Number(active(a))||Number(a.g===100)-Number(b.g===100)||price(a)-price(b))[0]||null;};
+  resolveIngredient=function(key){const candidates=[...new Map([...(ingredientAliases[key]||[key]).map(get).filter(Boolean),...data.products.filter(p=>p.ingredientKeys?.includes(key))].map(p=>[p.id,p])).values()].filter(p=>!stale(p));const active=p=>dateNow()>=(p.start||data.start)&&!stale(p);return candidates.find(p=>qty(p)>0)||candidates.sort((a,b)=>Number(active(b))-Number(active(a))||Number(a.g===100)-Number(b.g===100)||price(a)-price(b))[0]||null;};
   renderAll();
 })();
