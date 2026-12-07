@@ -78,6 +78,7 @@
       if(current!==plan)return;
       if(dateNow()!==planDate){draw();return;}
       if(!window.confirm(t('将此采购方案合并到现有购物清单？','Diesen Plan zur vorhandenen Einkaufsliste hinzufügen?')))return;
+      state.budget=args.budget;
       for(const {product:p,count} of plan.packs){if((state.picked[p.id]||0)<count){state.picked[p.id]=count;delete state.checked[p.id];}}
       for(const v of new Set(plan.chosen.flatMap(x=>[...x.missing.map(ingredientLabel),...x.extras])))if(v&&!state.extra.includes(v))state.extra.push(v);
       save();switchView('cart');
