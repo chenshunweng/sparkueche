@@ -175,18 +175,18 @@
   const search=document.getElementById('offerSearch');
   const searchRow=search?.closest('.controls');
   const sort=searchRow?.querySelector('.switches');
-  const cuisine=column?.querySelector('.cuisineSwitch');
+  const cuisineControl=column?.querySelector('.cuisineSwitch');
   const filters=document.getElementById('filters');
   const markets=column?.querySelector('.marketSwitch');
   const comparison=column?.querySelector('.priceComparison');
   const pantry=document.getElementById('pantrySearch')?.closest('details');
   const marketInfo=markets?.nextElementSibling;
-  if(column&&searchRow&&sort&&cuisine&&filters){
+  if(column&&searchRow&&sort&&cuisineControl&&filters){
     const toolbar=document.createElement('div');toolbar.className='discoverToolbar';
     const advanced=document.createElement('details');advanced.id='offerAdvanced';advanced.className='discoverAdvanced';
     const summary=document.createElement('summary');summary.innerHTML=`<span>${t('筛选','Filter')}</span><span class="disclosureChevron" aria-hidden="true">⌄</span>`;advanced.append(summary);
     const body=document.createElement('div');body.className='discoverAdvancedBody';
-    for(const [name,node] of [[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisine],[t('类别与日期','Kategorie und Datum'),filters]]){
+    for(const [name,node] of [[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisineControl],[t('类别与日期','Kategorie und Datum'),filters]]){
       const label=document.createElement('div');label.className='filterHeading';label.textContent=name;body.append(label,node);
     }
     if(marketInfo&&marketInfo.classList.contains('note')){const label=document.createElement('div');label.className='filterHeading';label.textContent=t('优惠来源','Angebotsquellen');body.append(label,marketInfo);}
