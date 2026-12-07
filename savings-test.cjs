@@ -21,3 +21,13 @@ assert.equal(buildPlan({...args,category:'Western'}).chosen[0].recipe.id,'r2');
 assert.equal(buildPlan({...args,budget:99}).chosen.length,0);
 assert.equal(buildPlan({...args,today:'2026-12-13'}).chosen.length,0);
 console.log('Budget planning tests passed');
+
+const options=[100,400,700,850].map((price,i)=>({id:'opt'+i,price,start:'2026-12-07',end:'2026-12-12',ingredientKeys:['key'+i]}));
+const dishes=options.map((p,i)=>({id:'d'+i,name:'dish'+i,cat:'肉类',ids:['key'+i],extra:[]}));
+const scenario={products:options,recipes:dishes,budget:1000,meals:1,today:'2026-12-07',price:p=>p.price};
+assert.equal(buildPlan({...scenario,mode:'frugal'}).total,100);
+assert.equal(buildPlan({...scenario,mode:'balanced'}).total,700);
+assert.equal(buildPlan({...scenario,mode:'variety'}).total,850);
+assert.equal(buildPlan({...scenario,budget:500,mode:'balanced'}).total,400);
+assert(buildPlan({...scenario,budget:150,mode:'balanced',meals:2}).total<=150);
+console.log('Budget mode tests passed');
