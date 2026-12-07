@@ -57,13 +57,15 @@
   if(typeof document==='undefined')return;
   const de=uiLang==='de', t=(zh,german)=>de?german:zh, fmt=c=>euro(c), html=esc;
   const nav=document.querySelector('.navlinks');
+  let section=document.getElementById('savings');
+  if(!section){
   const button=document.createElement('button');button.type='button';button.dataset.view='savings';button.textContent=t('省钱','Sparen');button.addEventListener('click',()=>switchView('savings'));nav.prepend(button);
   const glyphs={savings:'<path d="M19 5a8 8 0 1 0 0 14M4 10h11M4 14h10"/>',offers:'<path d="M4 8h16l-1.6 12H5.6zM8 8l4-5 4 5"/>',recipes:'<path d="M4 4h6a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H4zM13 7a3 3 0 0 1 3-3h4v14h-4a3 3 0 0 0-3 3"/>',plan:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/>',cart:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="m8 9 1.5 1.5L12 8M14 10h2M8 15h8"/>'};
   for(const item of nav.querySelectorAll('[data-view]')){
     const label=document.createElement('span');label.className='navLabel';while(item.firstChild)label.append(item.firstChild);
     item.innerHTML='<svg class="navGlyph" aria-hidden="true" focusable="false" viewBox="0 0 24 24">'+(glyphs[item.dataset.view]||'')+'</svg>';item.append(label);
   }
-  const section=document.createElement('section');section.className='view savingsView';section.id='savings';
+  section=document.createElement('section');section.className='view savingsView';section.id='savings';
   section.innerHTML=`
     <div class="saveHero"><small>SPARKÜCHE · ${t('预算优先','BUDGET ZUERST')}</small><h1>${t('本周怎么吃更省钱？','Wie koche ich diese Woche günstiger?')}</h1><p>${t('先设采购预算，再根据今天有效的优惠找菜谱。','Budget festlegen und passende Gerichte mit heutigen Angeboten finden.')}</p>
     <div class="saveForm"><label>${t('采购预算 (€)','Einkaufsbudget (€)')}<input id="saveBudget" type="number" min="1" max="1000" step="1" value="${Number(state.budget)||40}"></label>
@@ -79,7 +81,10 @@
     <div id="saveResult" aria-live="polite"></div>
     <div class="saveLinks"><button class="btn secondary" id="saveBrowse">${t('查看全部优惠和比价','Angebote & Preisvergleich')}</button><button class="btn outline" id="saveRecipes">${t('浏览菜谱','Rezepte entdecken')}</button></div>`;
   document.querySelector('.main').insertBefore(section,document.getElementById('offers'));
-  const css=document.createElement('style');css.textContent=`
+  }
+  $('saveBudget').value=Number(state.budget)||40;
+  for(const item of [...section.querySelectorAll('[disabled]'),...nav.querySelectorAll('[disabled]')])item.disabled=false;
+  const css=document.getElementById('spark-design')||document.createElement('style');if(!css.id)css.textContent=`
     /* Sparküche design system — semantic, responsive, no external UI dependencies. */
     :root{--bg:#f4f5f2;--card:#fff;--ink:#17231c;--muted:#52605a;--green:#17603d;--light:#e5f1e8;--line:#d6ded8;--control:#f2f5f2;--action:#17603d;--action-text:#fff;--orange:#94511d;--radius:20px;--nav-surface:#fff}
     body{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Segoe UI",sans-serif;font-size:1.0625rem;line-height:1.5;color:var(--ink);background:var(--bg)}
@@ -139,5 +144,5 @@
   $('saveBrowse').addEventListener('click',()=>switchView('offers'));
   $('saveRecipes').addEventListener('click',()=>switchView('recipes'));
   const oldRender=renderAll;renderAll=function(){oldRender();for(const item of nav.querySelectorAll('[data-view]')){if(item.dataset.view===activeView)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current');}if(activeView==='savings')draw();};
-  switchView('savings');
+  switchView('savings');document.documentElement.removeAttribute('data-booting');section.removeAttribute('aria-busy');
 })(typeof globalThis!=='undefined'?globalThis:this);
