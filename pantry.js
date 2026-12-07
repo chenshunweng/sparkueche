@@ -102,3 +102,66 @@
   };
   renderAll();
 })();
+
+/* SparKüche: restrained, content-first visual refresh. */
+(() => {
+  const style = document.createElement('style');
+  style.textContent = `
+    :root{--bg:#f4f4f5;--card:#fff;--ink:#1d2520;--muted:#52605a;--green:#246344;--light:#e8f1eb;--line:#dce1de;--orange:#9a4c18;--sop-safe-footer:155px}
+    body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.45}
+    header{background:#fff;box-shadow:none}
+    .logo{color:var(--ink);font-weight:750;letter-spacing:-.05em}.logo small{color:var(--muted)}
+    .hero{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;gap:14px;padding:24px}
+    .hero h1{font-weight:760;letter-spacing:-.045em;line-height:1.14}.hero p{color:var(--muted)}
+    .hero .eyebrow{color:var(--green)}.hero .badge{background:var(--light);color:var(--green)}
+    .hero .shop{background:var(--bg);border:1px solid var(--line);border-radius:16px;color:var(--ink)}
+    .hero .shop a{background:var(--green);color:white}.hero .shop p{color:var(--muted)}
+    .status:not(.expired){background:var(--card);border-color:var(--line);color:var(--muted)}.statusLine b{color:var(--ink)}
+    .sectionHead h2{font-weight:720;letter-spacing:-.035em}.search{background:#fff;color:var(--ink);border:1px solid #c9d1cc;border-radius:12px;min-height:44px;font-size:1rem}
+    .search::placeholder{color:#626d65;opacity:1}.filters button,.switches button,.smallbtn{font-weight:560;border-radius:12px}
+    .filters button.active,.switches button.active{background:var(--green);border-color:var(--green);color:#fff}
+    .product,.recipe,.panel,.day{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:none}
+    .product{padding:10px;overflow-wrap:anywhere;contain-intrinsic-size:auto 270px}.product.selected{background:#f0f7f2;border-color:var(--green)}
+    .product .de,.product .size,.source,.footer,.note{color:var(--muted)}.product .de{font-size:.8125rem;line-height:1.4}
+    .product .size,.source,.priceTag{font-size:.75rem}.price{color:var(--green);font-weight:760;font-variant-numeric:tabular-nums;letter-spacing:-.04em}
+    .price small{color:var(--muted)}.priceTag{border-radius:6px;background:#eef2ee;color:#365842}.priceTag.member{background:#e5edf8;color:#264c8c}
+    .photo{background:#f0f1f0;border-radius:12px}.recipeBody h3{font-weight:720}.recipeBody p{font-size:.9375rem;line-height:1.6}
+    .btn{border-radius:12px;font-weight:650;min-height:44px}.btn.secondary{background:var(--light);color:var(--green)}
+    .btn:active,.smallbtn:active,.filters button:active,.switches button:active{filter:brightness(.92)}
+    .footbar{background:#fff;box-shadow:0 -4px 18px #162c1208}.footbar strong{font-variant-numeric:tabular-nums;color:var(--ink)}
+    .cartItem strong,.qty b{font-variant-numeric:tabular-nums}.modal{border-radius:22px}
+    @media(max-width:760px){
+      .hero{padding:12px!important;border-radius:16px}.hero h1{font-size:1.35rem!important}.hero .shop{background:transparent;border:0;padding:0!important}.hero .shop strong{color:var(--ink)}
+      .main{padding-bottom:calc(var(--sop-safe-footer) + env(safe-area-inset-bottom) + 18px)!important}
+      body:not(:has(#offers.active)) .footbar{display:none!important}
+      body:not(:has(#offers.active)) .main{padding-bottom:calc(88px + env(safe-area-inset-bottom))!important}
+      .navlinks{background:#fff;box-shadow:0 -4px 16px #152b180a}.navlinks .active{color:var(--green);background:var(--light)}
+      .navlinks button{font-size:.75rem;line-height:1.2;white-space:normal;overflow-wrap:anywhere;min-height:55px}
+      .status{font-size:.8125rem;line-height:1.5}.recipeGrid .recipeBody h3{font-size:1.25rem}.product h3{font-size:1rem;line-height:1.35}
+      .product .de{display:block;-webkit-line-clamp:unset;overflow:visible;overflow-wrap:anywhere}
+      .filters button,.switches button,.smallbtn,.mobileMatchHead button,.variant{min-height:44px}
+      .footbar .inner{gap:6px;min-height:65px}.footbar .inner .btn{white-space:normal;line-height:1.2}
+      .cartItem .info{overflow-wrap:anywhere}.qty button{min-width:44px;min-height:44px}
+      .mobileMatchCard{background:var(--card)}
+      .toast{bottom:calc(var(--sop-safe-footer) + env(safe-area-inset-bottom) + 12px)}
+    }
+    @media(max-width:359px){.main{padding-left:10px;padding-right:10px}.navlinks button{font-size:.6875rem}.product{padding:8px}.product.selected{padding:7px}.price{font-size:1.25rem}.hero .shop a{font-size:.75rem}.footbar .inner strong{font-size:1.25rem}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+    @media(prefers-contrast:more){:root{--line:#86958a;--muted:#34433a}.btn:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #164f2e;outline-offset:3px}}
+  `;
+  document.head.append(style);
+  // Use native search fields and preserve the existing event handlers.
+  for(const id of ['offerSearch','recipeSearch','pickerSearch','pantrySearch']){
+    const el=document.getElementById(id);if(!el)continue;
+    el.type='search';el.setAttribute('enterkeyhint','search');el.setAttribute('aria-label',el.placeholder||id);
+  }
+  // Measure the actual expanded recommendations bar rather than guessing its height.
+  const footer=document.querySelector('.footbar'),nav=document.querySelector('.navlinks');
+  const updateInset=()=>{
+    if(!footer||!nav)return;
+    const h=footer.getBoundingClientRect().height+nav.getBoundingClientRect().height;
+    if(h>0)document.documentElement.style.setProperty('--sop-safe-footer',Math.ceil(h)+'px');
+  };
+  if(typeof ResizeObserver==='function'&&footer&&nav){const ro=new ResizeObserver(updateInset);ro.observe(footer);ro.observe(nav);}
+  updateInset();
+})();
