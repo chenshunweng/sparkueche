@@ -165,3 +165,119 @@
   if(typeof ResizeObserver==='function'&&footer&&nav){const ro=new ResizeObserver(updateInset);ro.observe(footer);ro.observe(nav);}
   updateInset();
 })();
+
+/* Structural redesign. The existing controls and storage remain the source of truth. */
+(() => {
+  'use strict';
+  const german=uiLang==='de', t=(zh,de)=>german?de:zh;
+  const offers=document.getElementById('offers');
+  const column=offers?.querySelector('.grid > div:first-child');
+  const search=document.getElementById('offerSearch');
+  const searchRow=search?.closest('.controls');
+  const sort=searchRow?.querySelector('.switches');
+  const cuisine=column?.querySelector('.cuisineSwitch');
+  const filters=document.getElementById('filters');
+  const markets=column?.querySelector('.marketSwitch');
+  const comparison=column?.querySelector('.priceComparison');
+  const pantry=document.getElementById('pantrySearch')?.closest('details');
+  const marketInfo=markets?.nextElementSibling;
+  if(column&&searchRow&&sort&&cuisine&&filters){
+    const toolbar=document.createElement('div');toolbar.className='discoverToolbar';
+    const advanced=document.createElement('details');advanced.id='offerAdvanced';advanced.className='discoverAdvanced';
+    const summary=document.createElement('summary');summary.innerHTML=`<span>${t('筛选','Filter')}</span><span class="disclosureChevron" aria-hidden="true">⌄</span>`;advanced.append(summary);
+    const body=document.createElement('div');body.className='discoverAdvancedBody';
+    for(const [name,node] of [[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisine],[t('类别与日期','Kategorie und Datum'),filters]]){
+      const label=document.createElement('div');label.className='filterHeading';label.textContent=name;body.append(label,node);
+    }
+    if(marketInfo&&marketInfo.classList.contains('note')){const label=document.createElement('div');label.className='filterHeading';label.textContent=t('优惠来源','Angebotsquellen');body.append(label,marketInfo);}
+    advanced.append(body);searchRow.before(toolbar);toolbar.append(searchRow,advanced);
+    const tools=document.createElement('div');tools.className='discoverTools';
+    if(comparison)tools.append(comparison);if(pantry)tools.append(pantry);
+    if(tools.children.length)toolbar.after(tools);
+    const tip=column.querySelector(':scope > p.muted');if(tip)tip.classList.add('discoverTip');
+    const hero=document.querySelector('.hero');if(hero){hero.classList.add('discoverHero');hero.querySelector('.eyebrow')?.remove();}
+  }
+  const refreshFilterLabel=()=>{
+    const summary=document.querySelector('#offerAdvanced > summary > span:first-child');if(!summary)return;
+    const active=(category!=='全部'?1:0)+(cuisine!=='all'?1:0)+($('offerSort').value!=='default'?1:0);
+    summary.textContent=t('筛选','Filter')+(active?' · '+active:'');
+  };
+  const originalGoods=renderGoods;renderGoods=function(){originalGoods();refreshFilterLabel();};
+
+  // Keep the video image, title and price visible; reveal ingredients and actions on demand.
+  function compactRecipes(openKeys=new Set()){
+    for(const card of document.querySelectorAll('#recipeGrid .recipe')){
+      if(card.querySelector('.recipeDisclosure'))continue;
+      const body=card.querySelector('.recipeBody');if(!body)continue;
+      const detail=document.createElement('details');detail.className='recipeDisclosure';
+      const key=body.querySelector('h3')?.textContent||'';detail.dataset.recipeKey=key;detail.open=openKeys.has(key)||document.querySelectorAll('#recipeGrid .recipe').length===1;
+      const summary=document.createElement('summary');summary.textContent=t('食材与做法','Zutaten & Rezept');detail.append(summary);
+      const paragraphs=[...body.querySelectorAll(':scope > p')];
+      // The first paragraph credits the author; the final price remains visible.
+      const price=paragraphs.at(-1);if(price)price.classList.add('recipePrice');
+      for(const p of paragraphs.slice(1,-1))detail.append(p);
+      for(const node of [...body.querySelectorAll(':scope > .platformRow,:scope > .variantPicker,:scope > .row')])detail.append(node);
+      body.append(detail);
+    }
+  }
+  const originalRecipes=renderRecipes;renderRecipes=function(){const openKeys=new Set([...document.querySelectorAll('#recipeGrid .recipeDisclosure[open]')].map(d=>d.dataset.recipeKey));originalRecipes();compactRecipes(openKeys);};
+
+  const originalCart=renderCart;renderCart=function(){
+    originalCart();const list=document.getElementById('cartItems');if(!list)return;
+    const rows=[...list.querySelectorAll(':scope > .cartItem')],products=items();
+    if(!rows.length)return;
+    const groups=new Map();rows.forEach((row,i)=>{const p=products[i],market=p?.market||'Lidl';if(!groups.has(market))groups.set(market,[]);groups.get(market).push(row);});
+    for(const [name,entries] of groups){const group=document.createElement('section');group.className='cartMarket';const head=document.createElement('h4');head.textContent=name;group.append(head,...entries);list.append(group);}
+  };
+
+  const css=document.createElement('style');css.textContent=`
+    :root{--discover-surface:#fff;--discover-muted:#52605a;--discover-accent:#246344}
+    .discoverHero{border:0!important;background:transparent!important;padding:4px 0 12px!important;border-radius:0!important;align-items:end;gap:12px!important}
+    .discoverHero h1{font-size:clamp(1.6rem,3vw,2.4rem)!important;margin:0 0 4px!important;letter-spacing:-.05em;line-height:1.13!important}
+    .discoverHero p{font-size:.875rem;margin:0!important}.discoverHero>div:first-child>.badge{display:none!important}
+    .discoverHero .shop{display:flex;align-items:center;gap:10px;padding:8px 12px!important;max-width:none!important;background:transparent!important;border:0!important;white-space:nowrap;flex-wrap:wrap}
+    .discoverHero .shop p{display:none!important}.discoverHero .shop a{background:var(--light)!important;color:var(--green)!important;min-height:44px;display:grid;place-items:center}
+    #status{font-size:.8125rem;padding:8px 12px;margin:0 0 16px}.statusLine{gap:7px}
+    #offers .sectionHead{margin:0 0 8px}.marketSwitch{margin:5px 0 9px!important;gap:5px!important}.marketSwitch button{flex:1;min-width:0;padding:8px 7px!important}
+    .discoverToolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;position:relative;margin:0 0 9px}
+    .discoverToolbar>.controls{margin:0!important;min-width:0}.discoverToolbar>.controls>.search{width:100%;min-width:0;min-height:46px}
+    .discoverAdvanced{min-width:102px;grid-column:2;grid-row:1}.discoverAdvanced>summary{list-style:none;display:flex;gap:12px;align-items:center;justify-content:center;min-height:46px;padding:0 13px;background:#fff;border:1px solid #c9d1cc;border-radius:12px;cursor:pointer;font-size:.875rem;font-weight:650;white-space:nowrap}
+    .discoverAdvanced>summary::-webkit-details-marker{display:none}.disclosureChevron{font-size:1.1em}.discoverAdvanced[open]>summary{color:var(--green);background:var(--light)}
+    .discoverAdvanced[open]{display:contents}.discoverAdvanced[open]>summary{grid-column:2;grid-row:1}
+    .discoverAdvancedBody{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;min-width:0}
+    .filterHeading{font-size:.8125rem;color:var(--muted);font-weight:650;margin:10px 0 4px}.filterHeading:first-child{margin-top:0}
+    .discoverAdvancedBody .switches,.discoverAdvancedBody .cuisineSwitch,.discoverAdvancedBody .filters{margin:4px 0 8px!important;flex-wrap:wrap!important;overflow:visible!important}
+    .discoverAdvancedBody .switches button,.discoverAdvancedBody .filters button,.discoverAdvancedBody .cuisineSwitch button{min-height:44px;min-width:44px;flex:0 0 auto}
+    .discoverTools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 12px}
+    .discoverTools>details{margin:0!important;padding:3px 11px!important;border-radius:12px;min-width:0}.discoverTools>details[open]{grid-column:1/-1}
+    .discoverTools>details>summary{font-size:.875rem;font-weight:650!important;min-height:44px!important;line-height:1.3;justify-content:space-between}
+    .discoverTools>details>summary::after{content:'›';color:var(--muted);font-size:1.25rem}.discoverTools>details[open]>summary::after{content:'⌄'}
+    .discoverTip{display:none!important}
+    .goods{gap:10px!important}.product{padding:9px!important;border-radius:15px!important}.product.selected{padding:8px!important}.product .photo{border-radius:11px}
+    .product h3{margin:7px 0 2px;font-size:1rem;font-weight:700;line-height:1.25}.product .de{font-size:.75rem;line-height:1.3;min-height:0}.product .size{font-size:.75rem;margin-top:3px}
+    .product .price{font-size:1.5rem;font-weight:800;margin:5px 0 1px}.product .priceTag{font-size:.6875rem}.product .source{font-size:.6875rem}
+    .recipeGrid{align-items:start;gap:15px!important}.recipeGrid .recipe{border:0;background:#fff;border-radius:17px;box-shadow:0 1px 5px #17291d0a}
+    .recipeGrid .recipeThumb.cover{border-radius:17px 17px 0 0;aspect-ratio:16/10}.recipeGrid .recipeBody{padding:12px!important}
+    .recipeGrid .recipeBody h3{font-size:1.125rem!important;line-height:1.3;margin:7px 0 3px}.recipeGrid .recipeBody>.muted{font-size:.75rem;line-height:1.4;margin:0}
+    .recipeGrid .recipeBody>.badge{font-size:.6875rem;padding:3px 6px}.recipeGrid .recipePrice{font-size:1rem;line-height:1.35;margin:8px 0}.recipePrice .muted{display:block;font-size:.6875rem}
+    .recipeDisclosure{border-top:1px solid var(--line);margin-top:8px;padding-top:3px}.recipeDisclosure summary{font-weight:650;color:var(--green);font-size:.875rem;min-height:44px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;list-style:none;gap:4px;line-height:1.3}
+    .recipeDisclosure summary::-webkit-details-marker{display:none}.recipeDisclosure summary::after{content:'›';font-size:1.35rem}.recipeDisclosure[open] summary::after{content:'⌄'}
+    .recipeDisclosure .row .btn{min-height:44px;flex:1 1 auto}.recipeDisclosure .platformRow{gap:5px}.recipeDisclosure p{font-size:.875rem;overflow-wrap:anywhere}
+    .cartMarket{margin:0 0 16px}.cartMarket h4{margin:0;padding:10px 0 5px;color:var(--muted);font-size:.8125rem;font-weight:650;border-bottom:1px solid var(--line)}
+    .cartMarket .cartItem{border-bottom:1px solid var(--line);padding:10px 0}.cartMarket .cartItem:last-child{border-bottom:0}.cartItem input{width:23px!important;height:23px!important}.cartItem .mini{border-radius:8px;overflow:hidden}
+    @media(max-width:760px){
+      .discoverHero{display:flex!important;align-items:flex-start!important;flex-wrap:wrap;padding:3px 0 7px!important;gap:3px!important}.discoverHero h1{font-size:1.4rem!important}.discoverHero .shop{margin:0!important;padding:0!important;gap:5px!important;flex:1 1 auto;justify-content:space-between}.discoverHero .shop a{min-height:44px!important;font-size:.75rem!important}.discoverHero .shop strong{font-size:.75rem!important}.discoverHero[hidden],body:has(.mobileMatches:not([hidden])) .discoverHero{display:none!important}
+      #status{font-size:.75rem;margin:0 0 10px;padding:7px 9px}.main{padding-top:8px!important}
+      .marketSwitch{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none}.marketSwitch button{font-size:.75rem;flex:0 0 auto;min-height:44px}
+      .discoverToolbar{margin-bottom:7px;gap:6px;grid-template-columns:minmax(0,1fr) auto}.discoverAdvanced{min-width:76px}.discoverAdvanced>summary{padding:0 9px;font-size:.8125rem;gap:6px}.discoverTools{margin-bottom:8px}
+      .discoverTools>details{padding:0 8px!important}.discoverTools>details>summary{font-size:.75rem;gap:4px!important}
+      .goods{gap:8px!important}.product .photo{max-height:160px}.product .price{font-size:1.25rem}.product .de{font-size:.75rem}
+      .recipeGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.recipeGrid .recipeBody{padding:9px!important}.recipeGrid .recipeBody h3{font-size:1rem!important}.recipeGrid .recipeBody>.badge{font-size:.625rem}.recipeGrid .recipeBody .row{display:flex;flex-direction:column;align-items:stretch}.recipeGrid .recipeBody .row .btn{width:100%}.recipeGrid .recipeDisclosure summary{font-size:.75rem}.recipeGrid .recipeBody .note{font-size:.75rem}.recipeGrid .recipeDisclosure .platformRow{display:grid}.recipeGrid .recipeDisclosure .videoLink{font-size:.75rem;white-space:normal;overflow-wrap:anywhere}.recipeGrid .recipeDisclosure .variant{padding:6px!important;overflow-wrap:anywhere}
+      .recipeGrid>button{grid-column:1/-1}.cartMarket .cartItem{padding:12px 0}.cartMarket h4{padding-top:6px}
+    }
+    @media(max-width:359px){.recipeGrid{grid-template-columns:minmax(0,1fr)!important}.discoverAdvanced>summary{padding:0 8px}.discoverTools>details>summary{font-size:.6875rem}.discoverHero .shop strong{white-space:normal}.cartItem .qty button{min-width:44px}}
+    .discoverHero[hidden]{display:none!important}
+    .discoverAdvanced summary:focus-visible,.recipeDisclosure summary:focus-visible,.discoverTools summary:focus-visible{outline:3px solid #246344;outline-offset:3px;border-radius:8px}
+  `;document.head.append(css);
+  renderAll();
+})();
