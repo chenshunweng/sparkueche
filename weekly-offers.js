@@ -1322,7 +1322,7 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [
         "tomato"
       ],
-      "photo": "https://offer-images.api.edeka/be2b794d-88ef-4b88-ba4e-0d339b2580d3_4311532580486_OUG.png?imwidth=550",
+      "photo": "https://offer-images.api.edeka/32126f27-a9d4-4e1b-bd98-963e101355b0_Pflaumentomaten.png?imwidth=360",
       "start": "2026-12-07",
       "page": 1,
       "emoji": "🛒",
@@ -2451,16 +2451,212 @@ window.SPARK_WEEKLY = {
       "emoji": "🛒",
       "end": "2026-12-12"
     },
-    {"id":"rewe-appenzeller","market":"REWE","n":"阿彭策尔硬奶酪（柜台）","de":"Appenzeller mild-würzig","cat":"蛋奶","g":100,"price":199,"ingredientKeys":["cheese"],"photo":"https://img.rewe-static.de/Rewe50_2026/7242190/909830-354_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"rewe-maxx","market":"REWE","n":"瑞士切片奶酪（柜台）","de":"Der freche oder scharfe Maxx","cat":"蛋奶","g":100,"price":279,"ingredientKeys":["cheese"],"photo":"https://img.rewe-static.de/Rewe50_2026/8451241/35203571-6_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"rewe-smokedcheese","market":"REWE","n":"烟熏奶酪（柜台）","de":"Oberland Räucherkäse Natur oder Schinken","cat":"蛋奶","g":100,"price":99,"ingredientKeys":[],"photo":"https://img.rewe-static.de/Rewe50_2026/7008542/32302263-7_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"rewe-rosmarinham","market":"REWE","n":"迷迭香火腿（柜台）","de":"Casa Modena Rosmarinschinken","cat":"肉类","g":100,"price":179,"ingredientKeys":["ham"],"photo":"https://img.rewe-static.de/Rewe50_2026/8042900/38399571-14_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"rewe-hamknacker","market":"REWE","n":"迷你火腿香肠","de":"Wilhelm Brandenburg Mini-Schinkenknacker","cat":"肉类","g":200,"price":299,"ingredientKeys":["sausage"],"photo":"https://img.rewe-static.de/Rewe50_2026/2167768/22639312-65_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"rewe-jar-sausage","market":"REWE","n":"罐装香肠","de":"Böklunder Würstchen","cat":"肉类","qty":"475 g / 210 g Abtropfgewicht","price":249,"ingredientKeys":["sausage"],"photo":"https://img.rewe-static.de/Rewe50_2026/1384497/22469201-36_digital-image.png?impolicy=s-offers&imwidth=200","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"edeka-bimi","market":"EDEKA","n":"嫩茎西兰花","de":"Bimi","cat":"蔬菜","g":200,"price":149,"ingredientKeys":["bimi"],"photo":"https://offer-images.api.edeka/08311026-43a8-4e71-b0a1-ac69e3185640_bimi.png?imwidth=360","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"edeka-sanlucar-orange","market":"EDEKA","n":"SanLucar 橙子","de":"SanLucar Orangen","cat":"水果","g":1000,"price":249,"ingredientKeys":["orange"],"compareKey":"orange","photo":"https://offer-images.api.edeka/b515ee48-8989-41ff-9253-3b8ff2a8e5f4_P80083391_OUG.png?imwidth=360","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"edeka-sanlucar-clementine","market":"EDEKA","n":"SanLucar 小橘子","de":"SanLucar Clementinen","cat":"水果","g":750,"price":249,"ingredientKeys":["mandarin"],"compareKey":"mandarin","photo":"https://offer-images.api.edeka/2d695c7b-2ed6-4a4f-8608-151ae4753786_P80162928_OUG.png?imwidth=360","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"edeka-baguette-bio","market":"EDEKA","n":"有机法棍","de":"Herzberger Bio-Baguette französische Art","cat":"主食","g":250,"price":111,"ingredientKeys":["bread"],"photo":"https://offer-images.api.edeka/c59c3475-819f-4a06-8582-5a618f691550_4024884006756_VOR.png?imwidth=360","start":"2026-12-07","end":"2026-12-12","page":1},
-    {"id":"edeka-ready-rice","market":"EDEKA","n":"即食米饭","de":"Ben's Original Express-Reis","cat":"主食","g":220,"price":149,"ingredientKeys":["cookedrice"],"photo":"https://offer-images.api.edeka/be2d7a43-58dc-4d7f-958b-92cf9648172d_3487400006325_VOR.png?imwidth=360","start":"2026-12-07","end":"2026-12-12","page":1}
-  ]
+    {
+      "id": "rewe-appenzeller",
+      "market": "REWE",
+      "n": "阿彭策尔硬奶酪（柜台）",
+      "de": "Appenzeller mild-würzig",
+      "cat": "蛋奶",
+      "g": 100,
+      "price": 199,
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/7242190/909830-354_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "rewe-maxx",
+      "market": "REWE",
+      "n": "瑞士切片奶酪（柜台）",
+      "de": "Der freche oder scharfe Maxx",
+      "cat": "蛋奶",
+      "g": 100,
+      "price": 279,
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/8451241/35203571-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "rewe-smokedcheese",
+      "market": "REWE",
+      "n": "烟熏奶酪（柜台）",
+      "de": "Oberland Räucherkäse Natur oder Schinken",
+      "cat": "蛋奶",
+      "g": 100,
+      "price": 99,
+      "ingredientKeys": [],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/7008542/32302263-7_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "rewe-rosmarinham",
+      "market": "REWE",
+      "n": "迷迭香火腿（柜台）",
+      "de": "Casa Modena Rosmarinschinken",
+      "cat": "肉类",
+      "g": 100,
+      "price": 179,
+      "ingredientKeys": [
+        "ham"
+      ],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/8042900/38399571-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "rewe-hamknacker",
+      "market": "REWE",
+      "n": "迷你火腿香肠",
+      "de": "Wilhelm Brandenburg Mini-Schinkenknacker",
+      "cat": "肉类",
+      "g": 200,
+      "price": 299,
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/2167768/22639312-65_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "rewe-jar-sausage",
+      "market": "REWE",
+      "n": "罐装香肠",
+      "de": "Böklunder Würstchen",
+      "cat": "肉类",
+      "qty": "475 g / 210 g Abtropfgewicht",
+      "price": 249,
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "photo": "https://img.rewe-static.de/Rewe50_2026/1384497/22469201-36_digital-image.png?impolicy=s-offers&imwidth=200",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-bimi",
+      "market": "EDEKA",
+      "n": "嫩茎西兰花",
+      "de": "Bimi",
+      "cat": "蔬菜",
+      "g": 200,
+      "price": 149,
+      "ingredientKeys": [
+        "bimi"
+      ],
+      "photo": "https://offer-images.api.edeka/08311026-43a8-4e71-b0a1-ac69e3185640_bimi.png?imwidth=360",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-sanlucar-orange",
+      "market": "EDEKA",
+      "n": "SanLucar 橙子",
+      "de": "SanLucar Orangen",
+      "cat": "水果",
+      "g": 1000,
+      "price": 249,
+      "ingredientKeys": [
+        "orange"
+      ],
+      "compareKey": "orange",
+      "photo": "https://offer-images.api.edeka/b515ee48-8989-41ff-9253-3b8ff2a8e5f4_P80083391_OUG.png?imwidth=360",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-sanlucar-clementine",
+      "market": "EDEKA",
+      "n": "SanLucar 小橘子",
+      "de": "SanLucar Clementinen",
+      "cat": "水果",
+      "g": 750,
+      "price": 249,
+      "ingredientKeys": [
+        "mandarin"
+      ],
+      "compareKey": "mandarin",
+      "photo": "https://offer-images.api.edeka/2d695c7b-2ed6-4a4f-8608-151ae4753786_P80162928_OUG.png?imwidth=360",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-baguette-bio",
+      "market": "EDEKA",
+      "n": "有机法棍",
+      "de": "Herzberger Bio-Baguette französische Art",
+      "cat": "主食",
+      "g": 250,
+      "price": 111,
+      "ingredientKeys": [
+        "bread"
+      ],
+      "photo": "https://offer-images.api.edeka/c59c3475-819f-4a06-8582-5a618f691550_4024884006756_VOR.png?imwidth=360",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-ready-rice",
+      "market": "EDEKA",
+      "n": "即食米饭",
+      "de": "Ben's Original Express-Reis",
+      "cat": "主食",
+      "g": 220,
+      "price": 149,
+      "ingredientKeys": [
+        "cookedrice"
+      ],
+      "photo": "https://offer-images.api.edeka/be2d7a43-58dc-4d7f-958b-92cf9648172d_3487400006325_VOR.png?imwidth=360",
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1
+    },
+    {
+      "id": "edeka-frosta-pan",
+      "n": "FRoSTA 冷冻平底锅料理",
+      "de": "FRoSTA Pfannengericht",
+      "cat": "冷冻食品",
+      "qty": "375–500 g",
+      "price": 249,
+      "photo": "https://offer-images.api.edeka/63975cea-83c4-4673-accc-0adae6cf57d0_Frosta.png?imwidth=360",
+      "market": "EDEKA",
+      "ingredientKeys": [],
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1,
+      "emoji": "🛒"
+    },
+    {
+      "id": "edeka-jacobs-beans",
+      "n": "Jacobs Krönung 咖啡豆",
+      "de": "Jacobs Krönung Aroma-Bohnen",
+      "cat": "饮品",
+      "g": 500,
+      "price": 549,
+      "photo": "https://offer-images.api.edeka/e560526f-6c77-49d7-8132-b5a7604fa5d6_Jacobs.png?imwidth=360",
+      "market": "EDEKA",
+      "ingredientKeys": [],
+      "start": "2026-12-07",
+      "end": "2026-12-12",
+      "page": 1,
+      "emoji": "🛒"
+    }
+  ],
+  "reviewNote": "复核记录：2026-12-09 · REWE / EDEKA 部分商品"
 };
