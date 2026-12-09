@@ -156,5 +156,5 @@
   $('saveBrowse').addEventListener('click',()=>switchView('offers'));
   $('saveRecipes').addEventListener('click',()=>switchView('recipes'));
   const oldRender=renderAll;renderAll=function(){oldRender();for(const item of nav.querySelectorAll('[data-view]')){if(item.dataset.view===activeView)item.setAttribute('aria-current','page');else item.removeAttribute('aria-current');}if(activeView==='savings')draw();};
-  switchView('savings');document.documentElement.removeAttribute('data-booting');section.removeAttribute('aria-busy');
+  document.documentElement.removeAttribute('data-booting');renderAll();section.removeAttribute('aria-busy');
 })(typeof globalThis!=='undefined'?globalThis:this);
