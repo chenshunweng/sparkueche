@@ -116,7 +116,7 @@
   const previous=readLocal('sparkueche-v2-continuity',null);
   if(validSnapshot(snapshot)&&snapshot.start>=data.start){
     markets=snapshot.markets;
-    const next={shop:'Lidl / REWE / EDEKA',address:'Berlin-Wedding',source:markets.Lidl.source,start:snapshot.start,end:snapshot.end,checkedAt:snapshot.checkedAt,products:snapshot.products.map(p=>({...p,n:german?p.de:p.n}))};
+    const next={shop:'Lidl / REWE / EDEKA',address:'Berlin-Wedding',source:markets.Lidl.source,start:snapshot.start,end:snapshot.end,checkedAt:snapshot.checkedAt,reviewNote:snapshot.reviewNote,products:snapshot.products.map(p=>({...p,n:german?p.de:p.n}))};
     if(next.start===initialData.start&&data===initialData){Object.assign(initialData,next);data=initialData;}else data=next;
     if(oldStart!==data.start){
       const saved=readLocal('sparkueche-state-'+data.start,null);
