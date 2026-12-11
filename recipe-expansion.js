@@ -170,7 +170,7 @@
     else {entry.id='video-'+youtubeId;if(uiLang==='de')entry.name=nameDe;recipes.push(entry);dishGroups.push({id:entry.id,name:entry.name,variants:[entry]});}
   }
   // Keep the 100-dish target per cuisine. Count actual visible groups, not hidden drafts.
-  const count=c=>dishGroups.filter(g=>g.variants.some(r=>r.cuisine===c&&hasCover(r))).length;
+  const count=c=>dishGroups.filter(g=>g.variants.some(r=>r.cuisine===c&&hasCover(r)&&!r.coverBatch)).length;
   for(const row of cn){if(count('Chinese')>=100)break;add(row,'Chinese','美食作家王刚');}
   const reserveWestern=new Set(['oYjRqypxHec','aPxTE7Dw9_g','NVZmZD6Omow','Aqj6utXpmXc','FRZHGczQfw4','Mqa_NCPNhec','k6UR81Zr5Ao','PhGHXOwphWE','pV7dikVOLMI','QKlCKkACblM']);
   for(const row of west){if(count('Western')>=100)break;if(!reserveWestern.has(row[2]))add(row,'Western','CALLEkocht');}
