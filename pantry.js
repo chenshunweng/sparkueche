@@ -186,12 +186,12 @@
     const advanced=document.createElement('details');advanced.id='offerAdvanced';advanced.className='discoverAdvanced';
     const summary=document.createElement('summary');summary.innerHTML=`<span>${t('筛选','Filter')}</span><span class="disclosureChevron" aria-hidden="true">⌄</span>`;advanced.append(summary);
     const body=document.createElement('div');body.className='discoverAdvancedBody';
-    for(const [name,node] of [[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisineControl],[t('类别与日期','Kategorie und Datum'),filters]]){
+    for(const [name,node] of [[t('超市','Supermärkte'),markets],[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisineControl],[t('类别与日期','Kategorie und Datum'),filters]]){if(!node)continue;
       const label=document.createElement('div');label.className='filterHeading';label.textContent=name;body.append(label,node);
     }
     if(marketInfo&&marketInfo.classList.contains('note')){const label=document.createElement('div');label.className='filterHeading';label.textContent=t('优惠来源','Angebotsquellen');body.append(label,marketInfo);}
     advanced.append(body);searchRow.before(toolbar);toolbar.append(searchRow,advanced);
-    const tools=document.createElement('div');tools.className='discoverTools';
+    const tools=document.createElement('div');tools.className='discoverTools';const goodsCount=document.getElementById('goodsCount');if(goodsCount)tools.append(goodsCount);
     if(comparison)tools.append(comparison);if(pantry)tools.append(pantry);
     if(tools.children.length)toolbar.after(tools);
     const tip=column.querySelector(':scope > p.muted');if(tip)tip.classList.add('discoverTip');
@@ -238,7 +238,7 @@
     .discoverHero .shop{display:flex;align-items:center;gap:10px;padding:8px 12px!important;max-width:none!important;background:transparent!important;border:0!important;white-space:nowrap;flex-wrap:wrap}
     .discoverHero .shop p{display:none!important}.discoverHero .shop a{background:var(--light)!important;color:var(--green)!important;min-height:44px;display:grid;place-items:center}
     #status{font-size:.8125rem;padding:8px 12px;margin:0 0 16px}.statusLine{gap:7px}
-    #offers .sectionHead{margin:0 0 8px}.marketSwitch{margin:5px 0 9px!important;gap:5px!important}.marketSwitch button{flex:1;min-width:0;padding:8px 7px!important}
+    #offers .sectionHead{margin:0 0 8px}.marketSwitch{margin:4px 0 8px!important;gap:5px!important}.marketSwitch button{flex:1;min-width:0;padding:8px 7px!important}
     .discoverToolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;position:relative;margin:0 0 9px}
     .discoverToolbar>.controls{margin:0!important;min-width:0}.discoverToolbar>.controls>.search{width:100%;min-width:0;min-height:46px}
     .discoverAdvanced{min-width:102px;grid-column:2;grid-row:1}.discoverAdvanced>summary{list-style:none;display:flex;gap:12px;align-items:center;justify-content:center;min-height:46px;padding:0 13px;background:#fff;border:1px solid #c9d1cc;border-radius:12px;cursor:pointer;font-size:.875rem;font-weight:650;white-space:nowrap}
@@ -248,7 +248,7 @@
     .filterHeading{font-size:.8125rem;color:var(--muted);font-weight:650;margin:10px 0 4px}.filterHeading:first-child{margin-top:0}
     .discoverAdvancedBody .switches,.discoverAdvancedBody .cuisineSwitch,.discoverAdvancedBody .filters{margin:4px 0 8px!important;flex-wrap:wrap!important;overflow:visible!important}
     .discoverAdvancedBody .switches button,.discoverAdvancedBody .filters button,.discoverAdvancedBody .cuisineSwitch button{min-height:44px;min-width:44px;flex:0 0 auto}
-    .discoverTools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0 0 12px}
+    .discoverTools{display:grid;grid-template-columns:auto repeat(2,minmax(0,1fr));gap:7px;margin:0 0 8px;align-items:stretch}.discoverTools #goodsCount{align-self:center;font-size:.75rem;color:var(--muted);white-space:nowrap}.discoverAdvancedBody .marketSwitch{margin:4px 0 8px!important}.discoverAdvancedBody .marketSwitch button{min-height:40px}
     .discoverTools>details{margin:0!important;padding:3px 11px!important;border-radius:12px;min-width:0}.discoverTools>details[open]{grid-column:1/-1}
     .discoverTools>details>summary{font-size:.875rem;font-weight:650!important;min-height:44px!important;line-height:1.3;justify-content:space-between}
     .discoverTools>details>summary::after{content:'›';color:var(--muted);font-size:1.25rem}.discoverTools>details[open]>summary::after{content:'⌄'}
