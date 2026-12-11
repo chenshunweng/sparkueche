@@ -59,7 +59,7 @@
   const nav=document.querySelector('.navlinks');
   let section=document.getElementById('savings');
   if(!section){
-  const button=document.createElement('button');button.type='button';button.dataset.view='savings';button.textContent=t('省钱','Sparen');button.addEventListener('click',()=>switchView('savings'));nav.prepend(button);
+  const button=document.createElement('button');button.type='button';button.dataset.view='savings';button.textContent=t('预算规划','Budgetplanung');button.addEventListener('click',()=>switchView('savings'));nav.prepend(button);
   const glyphs={savings:'<path d="M19 5a8 8 0 1 0 0 14M4 10h11M4 14h10"/>',offers:'<path d="M4 8h16l-1.6 12H5.6zM8 8l4-5 4 5"/>',recipes:'<path d="M4 4h6a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H4zM13 7a3 3 0 0 1 3-3h4v14h-4a3 3 0 0 0-3 3"/>',plan:'<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4M17 3v4M3 10h18M8 14h2M14 14h2M8 17h2"/>',cart:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="m8 9 1.5 1.5L12 8M14 10h2M8 15h8"/>'};
   for(const item of nav.querySelectorAll('[data-view]')){
     const label=document.createElement('span');label.className='navLabel';while(item.firstChild)label.append(item.firstChild);
@@ -120,16 +120,16 @@
 `;document.head.append(css);
   let current=null;
   const labelKey=k=>{const value=ingredientLabel(k);return de?(deText[value]||data.products.find(p=>p.ingredientKeys?.includes(k))?.de||value):value;};
-  const labelRecipe=r=>de?(r.nameDe||r.name):r.name;
+  const labelRecipe=r=>de?(r.nameDe||r.name+' (chinesischer Name)'):r.name;
   const labelProduct=p=>de?p.de:p.n;
   function saveThumb(r){const photo=recipePhoto(r);return photo?'<img class="saveThumb" loading="lazy" referrerpolicy="no-referrer" src="'+html(photo.src)+'" alt="'+html(labelRecipe(r)+' · '+t('原视频封面','Originales Videobild'))+'" onerror="this.hidden=true">':'';}
   function missingLabels(x){return [...new Set([...x.missing.map(labelKey),...x.extras.map(cartExtraLabel)])];}
-  function selectInputs(){return {budget:Number($('saveBudget').value),meals:Number($('saveMeals').value),category:$('saveCuisine').value,market:$('saveMarket').value,mode:document.querySelector('input[name="saveMode"]:checked').value};}
+  function selectInputs(){return {budget:parseBudget($('saveBudget').value),meals:Number($('saveMeals').value),category:$('saveCuisine').value,market:$('saveMarket').value,mode:document.querySelector('input[name="saveMode"]:checked').value};}
   function draw(){
     const args=selectInputs(), result=$('saveResult');current=null;
     $('saveModeHint').textContent=args.mode==='frugal'?t('优先选择低成本优惠食材。','Niedrige Kosten haben Vorrang.'):args.mode==='variety'?t('在预算范围内选择更多样的食材。','Mehr Zutatenvielfalt im Budget.'):t('兼顾食材丰富度、采购成本与预算余量。','Vielfalt, Einkaufskosten und Budgetreserve.');
-    if(!Number.isFinite(args.budget)||args.budget<1||args.budget>1000){result.innerHTML='<p class="saveEmpty">'+t('请输入 1–1000 欧元的预算。','Bitte ein Budget von 1–1000 € eingeben.')+'</p>';return;}
-    const plan=buildPlan({products:data.products.map(p=>({...p,start:p.start||data.start,end:p.end||data.end})),recipes:recipes.filter(r=>!de||r.nameDe),budget:Math.round(args.budget*100),meals:args.meals,today:dateNow(),price,aliases:ingredientAliases,category:args.category,market:args.market,mode:args.mode});
+    if(!Number.isFinite(args.budget)||args.budget<1||args.budget>1000){validateBudgetField($('saveBudget'));result.innerHTML='<p class="saveEmpty">'+t('请输入 1–1000 欧元的预算（可用小数逗号，如 40,50）。','Bitte ein Budget von 1–1000 € eingeben (Komma erlaubt, z. B. 40,50).')+'</p>';return;}validateBudgetField($('saveBudget'));track('savings-plan','Savings plan generated');
+    const plan=buildPlan({products:data.products.map(p=>({...p,start:p.start||data.start,end:p.end||data.end})),recipes:recipes,budget:Math.round(args.budget*100),meals:args.meals,today:dateNow(),price,aliases:ingredientAliases,category:args.category,market:args.market,mode:args.mode});
     if(!plan.chosen.length){result.innerHTML='<p class="saveEmpty">'+t('在此预算和有效优惠中没有找到方案。试试增加预算或切换超市。','Keine passenden aktuellen Angebote im Budget. Budget oder Markt ändern.')+'</p>';return;}
     current=plan;
     const unknown=[...new Set(plan.chosen.flatMap(missingLabels))];
@@ -137,13 +137,13 @@
     result.innerHTML=`<div class="saveSummary"><div class="saveMetric"><span>${t('已知优惠采购金额','Bekannte Angebotskosten')}</span><strong>${fmt(plan.total)}</strong></div><div class="saveMetric"><span>${t('余下预算（尚未计入待补食材）','Rest vor fehlenden Zutaten')}</span><strong>${fmt(plan.remaining)}</strong></div>
       <div class="saveProgress"><p><span>${t('已知采购预算使用率','Anteil bekannter Angebotskosten')}</span><b>${Math.round(plan.total/(args.budget*100)*100)}%</b></p><meter min="0" max="${args.budget*100}" value="${plan.total}" aria-label="${t('已知采购预算使用率','Anteil des bekannten Budgets')}"></meter><p>${args.mode==='frugal'?t('优先低成本，不追求花完预算。','Niedrige Kosten haben Vorrang.'):t('计划目标约占预算 ','Planungsziel ca. ')+Math.round(plan.target/(args.budget*100)*100)+'% · '+t('余量留给未定价食材，不强制花完。','Rest für Zutaten ohne Preis; kein Ausgabezwang.')}</p></div></div>
       <details class="saveDisclaimer"><summary>${t('费用说明 · 未含部分食材','Kostenhinweis · Zutaten fehlen teilweise')}</summary><p>${t('按今天有效的已收录优惠、每道菜每种商品一整包计算。菜谱没有统一用量，不能保证份数、实际餐费或总预算。待补食材价格未知；不计算虚构折扣，也不假设剩菜复用。','Nur erfasste, heute gültige Angebote. Eine Packung pro Produkt und Gericht; keine Mengen- oder Portionsgarantie. Fehlende Zutaten sind nicht eingepreist. Keine fiktive Ersparnis oder Resteverwertung.')}</p></details>
-      <h2>${t('建议菜谱','Gerichtsvorschläge')} · ${plan.chosen.length}/${args.meals}</h2><div class="saveGrid">${plan.chosen.map(x=>`<article class="saveCard"><div class="saveCardTop">${saveThumb(x.recipe)}<div class="saveCardText"><h3>${html(labelRecipe(x.recipe))}</h3><strong>${fmt(x.cost)}</strong><p>${t('已知整包金额','Bekannte Packungskosten')} · ${Math.round(x.coverage*100)}% ${t('主食材有优惠','Hauptzutaten im Angebot')}</p></div></div><details><summary>${t('优惠食材和待补食材','Angebote & fehlende Zutaten')}</summary><p>${x.products.map(p=>html(labelProduct(p))+' · '+html(p.market||'Lidl')+' '+fmt(price(p))).join('<br>')}</p><p>${t('待补：','Fehlt: ')}${html(missingLabels(x).join(de?', ':'、')||t('无','keine'))}</p></details><a href="${html(recipeDestination(x.recipe))}" target="_blank" rel="noopener noreferrer">${t('查看做法','Rezept ansehen')} ↗</a></article>`).join('')}</div>
+      <h2>${t('建议菜谱','Gerichtsvorschläge')} · ${plan.chosen.length}/${args.meals}</h2><div class="saveGrid">${plan.chosen.map(x=>`<article class="saveCard"><div class="saveCardTop">${saveThumb(x.recipe)}<div class="saveCardText"><h3>${html(labelRecipe(x.recipe))}</h3><strong>${fmt(x.cost)}</strong><p>${t('已知整包金额','Bekannte Packungskosten')} · ${t('主食材优惠覆盖','Hauptzutaten im Angebot')} ${Math.round(x.coverage*100)}%${x.extras.length?' · '+t('另有 ','plus ')+x.extras.length+t(' 种配料待补',' Gewürze/Zutaten offen'):''}</p></div></div><details><summary>${t('优惠食材和待补食材','Angebote & fehlende Zutaten')}</summary><p>${x.products.map(p=>{const key=x.recipe.ids.find(k=>p.id===k||(p.ingredientKeys||[]).includes(k)||(ingredientAliases[k]||[]).includes(p.id));const sub=key&&p.id!==key&&!(p.ingredientKeys||[]).includes(key);return html(labelProduct(p))+(sub?' ('+t('替代','Ersatz für ')+html(labelKey(key))+')':'')+' · '+html(p.market||'Lidl')+' '+fmt(price(p))}).join('<br>')}</p><p>${t('待补：','Fehlt: ')}${html(missingLabels(x).join(de?', ':'、')||t('无','keine'))}</p></details><a href="${html(recipeDestination(x.recipe))}" target="_blank" rel="noopener noreferrer">${t('查看做法','Rezept ansehen')} ↗</a></article>`).join('')}</div>
       <div class="saveShopping"><h3>${t('去哪里买','Wo einkaufen?')}</h3>${[...totals].map(([m,c])=>`<div class="saveMarketRow"><b>${html(m)}</b><strong>${fmt(c)}</strong></div>`).join('')}<details><summary>${t('查看整包采购明细','Packungsliste ansehen')}</summary><ul>${plan.packs.map(({product:p,count})=>`<li>${html(labelProduct(p))} × ${count} · ${html(p.market||'Lidl')} · ${fmt(price(p)*count)}</li>`).join('')}</ul></details><p class="saveNote">${t('待补食材：','Fehlende Zutaten: ')}${html(unknown.join(de?', ':'、')||t('无','keine'))}</p><button id="saveApply" class="btn block">${t('合并至购物清单','In Einkaufsliste übernehmen')}</button><p class="saveNote">${t('保留已有购物清单；同一商品数量至少达到方案所需整包数。','Bestehende Liste bleibt erhalten; Packungszahlen werden mindestens auf den Planbedarf erhöht.')}</p></div>`;
     $('saveApply').addEventListener('click',()=>{
       if(current!==plan)return;
       if(dateNow()!==planDate){draw();return;}
       if(!window.confirm(t('将此采购方案合并到现有购物清单？','Diesen Plan zur vorhandenen Einkaufsliste hinzufügen?')))return;
-      state.budget=args.budget;
+      track('savings-apply','Savings plan applied');state.budget=args.budget;
       for(const {product:p,count} of plan.packs){if((state.picked[p.id]||0)<count){state.picked[p.id]=count;delete state.checked[p.id];}}
       for(const v of new Set(plan.chosen.flatMap(x=>[...x.missing.map(ingredientLabel),...x.extras])))if(v&&!state.extra.includes(v))state.extra.push(v);
       save();switchView('cart');

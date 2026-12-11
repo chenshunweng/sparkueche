@@ -17,6 +17,7 @@
 
   const queue = [];
   let ready = false;
+  window.sparkTrack = (path, title) => emit(path, title || path);
   window.goatcounter = {no_onload: true, path: () => location.pathname, referrer};
   function count(data) { try { window.goatcounter.count(data); } catch (e) {} }
   function emit(path, title) {
