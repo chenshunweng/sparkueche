@@ -24,8 +24,8 @@
   const append=s=>{if(!s||state.extra.includes(s))return;const matched=staples.find(r=>[r[2],r[3],ingredientLabel(r[1])].includes(s));if(matched&&selected(matched))return;state.extra.push(s);};
   function merge(r){if(!r)return;for(const k of r.ids){const p=resolveIngredient(k);if(p&&!expired()){if(!state.picked[p.id])state.picked[p.id]=1;}else{const basic=staples.find(x=>x[1]===k);append(basic?label(basic):ingredientLabel(k));}}for(const s of r.extra)append(s);}
   addRecipe=function(id,notify=true){track('recipe-add-ingredients','Recipe ingredients added');const before=new Set([...Object.keys(state.picked),...state.extra]);merge(recipe(id));save();renderAll();if(notify){const added=[...items().filter(p=>!before.has(p.id)).map(p=>p.n),...state.extra.filter(x=>!before.has(x))];toast(expired()?'已加入待补食材，价格待核实':(added.length?'已加入：'+added.join('、'):'已合并已知商品和待补配料'))}};
-  addPlanToCart=function(){if(!state.plan.flat().length){toast('周菜单还是空的，先添加菜谱');return}track('plan-merge-cart','Plan merged to cart');state.excludedPlan=[];for(const id of new Set(state.plan.flat()))merge(recipe(id));save();renderAll();toast('已合并整包商品；多次用量请手动调整');};
-  syncApple=function(){if(!reminderLines().length){toast('没有未完成的购物项目');return;}window.location.href=appleReminderLink();};
+  addPlanToCart=function(){if(!state.plan.flat().length){toastError('周菜单还是空的，先添加菜谱');return}track('plan-merge-cart','Plan merged to cart');state.excludedPlan=[];for(const id of new Set(state.plan.flat()))merge(recipe(id));save();renderAll();toast('已合并整包商品；多次用量请手动调整');};
+  syncApple=function(){if(!reminderLines().length){toastError('没有未完成的购物项目');return;}window.location.href=appleReminderLink();};
   showAppleHelp=function(){$('reminderNum').textContent=reminderLines().length+' 项未完成的购物任务';$('appleLaunch').href=reminderLines().length?appleReminderLink():'#';$('appleLaunch').onclick=e=>{if(!reminderLines().length){e.preventDefault();syncApple();}};$('appleDialog').showModal();};
   renderAll();
 })();
