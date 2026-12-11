@@ -164,6 +164,7 @@ const DE_WHITELIST = [
   { sub: '省饭购物清单', why: 'Apple Reminders list name the user must create verbatim' },
   { exact: '中文', why: 'language toggle label' },
   { sub: 'Deutsch / 中文', why: 'language toggle aria-label' },
+  { sub: '(DE/中文)', why: 'search placeholder tells German users Chinese search terms work' },
   { noscript: true, why: 'noscript fallback is bilingual by design (no JS to localize)' },
 ];
 // Recipe creator channel names are proper nouns and stay in Chinese in both

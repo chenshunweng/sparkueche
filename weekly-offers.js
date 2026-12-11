@@ -6,19 +6,22 @@ window.SPARK_WEEKLY = {
   "markets": {
     "Lidl": {
       "address": "柏林地区 · Berlin（HHZ 宣传册）",
-      "source": "https://www.lidl.de/l/prospekte/aktionsprospekt-07-12-2026-12-12-2026-2f5029/view/flyer/page/1?_ab=1&lf=HHZ",
+      "source": "https://www.lidl.de/c/online-prospekte/s10005610",
+      "flyer": "https://www.lidl.de/c/online-prospekte/s10005610",
       "checkedAt": "2026-12-07",
       "coverage": "partial"
     },
     "REWE": {
       "address": "Müllerstr. 141, Berlin-Wedding",
       "source": "https://www.rewe.de/angebote/berlin-wedding/1765982/rewe-muellerstr-141",
+      "flyer": "https://www.rewe.de/angebote/berlin-wedding/1765982/rewe-muellerstr-141",
       "checkedAt": "2026-12-07",
       "coverage": "partial"
     },
     "EDEKA": {
       "address": "Müllerstr. 127, Berlin-Wedding",
       "source": "https://www.edeka.de/maerkte/408651/angebote/",
+      "flyer": "https://www.edeka.de/maerkte/408651/angebote/",
       "checkedAt": "2026-12-07",
       "coverage": "partial"
     }
