@@ -10,7 +10,7 @@
     ['调味品','salt','盐','Salz'],['调味品','sugar','糖','Zucker'],['调味品','oil','食用油','Speiseöl'],['调味品','oliveoil','橄榄油','Olivenöl'],['调味品','soy-sauce','生抽','Helle Sojasoße'],['调味品','dark-soy','老抽','Dunkle Sojasoße'],['调味品','vinegar','醋','Essig'],['调味品','pepper-powder','黑胡椒','Schwarzer Pfeffer'],['调味品','chili','干辣椒','Chili getrocknet'],['调味品','oyster-sauce','蚝油','Austernsoße'],['调味品','beanpaste','豆瓣酱','Doubanjiang'],['调味品','tomatopaste','番茄膏','Tomatenmark'],['调味品','cannedtomato','罐装番茄','Dosentomaten'],['调味品','mustard','芥末','Senf'],['调味品','beefstock','牛肉高汤','Rinderfond'],['调味品','vegstock','蔬菜高汤','Gemüsebrühe'],['调味品','sesameoil','芝麻油','Sesamöl'],
     ['水果','apple','苹果','Äpfel'],['水果','banana','香蕉','Bananen'],['水果','orange','橙子','Orangen'],['水果','lemon','柠檬','Zitrone'],['水果','pineapple','菠萝','Ananas'],['水果','strawberry','草莓','Erdbeeren'],
   ];
-  const panel=document.createElement('details');panel.className='panel';panel.style.cssText='margin:12px 0;padding:12px 14px';panel.innerHTML=`<summary style="cursor:pointer;min-height:44px;font-weight:800;display:flex;align-items:center;gap:8px">${german?'Grundnahrungsmittel':'基础食材'} <span class="count">${staples.length}</span></summary><p class="note">${german?'Übliche Zutaten ohne geprüfte Angebotspreise. Beim Auswählen werden sie ohne Preis in die Einkaufsliste übernommen.':'常规食材没有核实优惠价，选择后进入待补食材清单，不计入预计结账金额。部分亚洲调味品可能需在亚洲超市购买。'}</p><input id="pantrySearch" type="search" class="search" style="width:100%;margin-bottom:8px" placeholder="${german?'Zutaten suchen':'搜索基础食材'}"><div class="filters" id="pantryFilters"></div><div id="pantryItems" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px"></div>`;
+  const panel=document.createElement('details');panel.className='panel';panel.style.cssText='margin:12px 0;padding:12px 14px';panel.innerHTML=`<summary class="toolSummary" style="cursor:pointer;min-height:44px;font-weight:800;display:flex;align-items:center;gap:8px"><span class="toolLabel">${german?'Basis-Lebensmittel':'基础食材'}</span> <span class="count">${staples.length}</span></summary><p class="note">${german?'Übliche Zutaten ohne geprüfte Angebotspreise. Beim Auswählen werden sie ohne Preis in die Einkaufsliste übernommen.':'常规食材没有核实优惠价，选择后进入待补食材清单，不计入预计结账金额。部分亚洲调味品可能需在亚洲超市购买。'}</p><input id="pantrySearch" type="search" class="search" style="width:100%;margin-bottom:8px" placeholder="${german?'Zutaten suchen':'搜索基础食材'}"><div class="filters" id="pantryFilters"></div><div id="pantryItems" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px"></div>`;
   const target=document.querySelector('.priceComparison')||document.querySelector('#offers .sectionHead');target.after(panel);
   let filter='全部';
   const label=r=>r[2]+' · '+r[3];
@@ -18,7 +18,7 @@
   function draw(){const q=$('pantrySearch').value.toLowerCase().trim();const cats=['全部',...new Set(staples.map(r=>r[0]))];$('pantryFilters').innerHTML=cats.map(c=>`<button type="button" class="${c===filter?'active':''}" data-pantry-cat="${esc(c)}">${esc(c)}</button>`).join('');$('pantryItems').innerHTML=staples.filter(r=>(filter==='全部'||filter===r[0])&&(!q||r.slice(2).join(' ').toLowerCase().includes(q))).map(r=>`<button type="button" class="smallbtn" data-pantry-id="${esc(r[1])}" aria-pressed="${!!selected(r)}" style="min-height:48px;text-align:left;overflow-wrap:anywhere;${selected(r)?'background:var(--light);color:var(--green)':''}"><b>${selected(r)?'✓':'+'} ${esc(german?r[3]:r[2])}</b><br><span class="note">${german?'Preis offen':esc(r[3])}</span></button>`).join('');}
   panel.addEventListener('input',e=>{if(e.target.id==='pantrySearch')draw();});panel.addEventListener('click',e=>{const c=e.target.closest('[data-pantry-cat]');if(c){filter=c.dataset.pantryCat;draw();return;}const b=e.target.closest('[data-pantry-id]');if(!b)return;const r=staples.find(x=>x[1]===b.dataset.pantryId);if(!r)return;const existing=selected(r);if(existing){state.extra=state.extra.filter(s=>s!==existing);delete state.extraDone[existing];}else state.extra.push(label(r));save();renderAll();draw();});
   panel.addEventListener('toggle',()=>{if(panel.open)draw();});
-  const originalRender=renderHeader;renderHeader=function(){originalRender();const extras=allExtras().length,totalN=number()+extras;$('navCount').textContent=totalN?`(${totalN})`:'';$('navCount').title=german?'Einkaufsliste gesamt '+totalN+' Positionen (Produkte '+number()+' + fehlend '+extras+')':'购物清单共 '+totalN+' 项（商品 '+number()+' 件 + 待补 '+extras+' 项）';$('footCount').textContent=(expired()?(german?'Alte Preise · ':'历史报价 · '):'')+(german?'Gesamt '+totalN+' Positionen · Produkte '+number()+' · fehlend '+extras:'共 '+totalN+' 项 · 商品 '+number()+' 件 · 待补 '+extras+' 项');if(expired())$('status').innerHTML=`<div class="statusLine"><b>${german?'Angebote abgelaufen':'优惠数据已过期'}</b></div><div>${german?'Keine alten Preise als aktuelle Angebote. Grundnahrungsmittel und Rezepte bleiben verfügbar.':'等待新一期核实数据。历史价格不可用于当前报价；仍可添加基础食材和菜谱。'}</div>`;};
+  const originalRender=renderHeader;renderHeader=function(){originalRender();const extras=allExtras().length,totalN=number()+extras;$('navCount').textContent=totalN?`(${totalN})`:'';$('navCount').title=german?'Einkaufsliste gesamt '+totalN+' Positionen (Produkte '+number()+' + fehlend '+extras+')':'购物清单共 '+totalN+' 项（商品 '+number()+' 件 + 待补 '+extras+' 项）';$('footCount').textContent=(expired()?(german?'Alte Preise · ':'历史报价 · '):'')+(german?totalN+' Positionen · '+number()+' Produkte · '+extras+' fehlend':'共 '+totalN+' 项 · 商品 '+number()+' 件 · 待补 '+extras+' 项');if(expired())$('status').innerHTML=`<div class="statusLine"><b>${german?'Angebote abgelaufen':'优惠数据已过期'}</b></div><div>${german?'Keine alten Preise als aktuelle Angebote. Grundnahrungsmittel und Rezepte bleiben verfügbar.':'等待新一期核实数据。历史价格不可用于当前报价；仍可添加基础食材和菜谱。'}</div>`;};
   const oldRenderGoods=renderGoods;renderGoods=function(){oldRenderGoods();if(panel.open)draw();};
   const oldCard=card;card=function(r){return oldCard(r).replace(/disabled\s+(?=onclick="addRecipe)/,'');};
   const append=s=>{if(!s||state.extra.includes(s))return;const matched=staples.find(r=>[r[2],r[3],ingredientLabel(r[1])].includes(s));if(matched&&selected(matched))return;state.extra.push(s);};
@@ -186,7 +186,7 @@
     const advanced=document.createElement('details');advanced.id='offerAdvanced';advanced.className='discoverAdvanced';
     const summary=document.createElement('summary');summary.innerHTML=`<span>${t('筛选','Filter')}</span><span class="disclosureChevron" aria-hidden="true">⌄</span>`;advanced.append(summary);
     const body=document.createElement('div');body.className='discoverAdvancedBody';
-    for(const [name,node] of [[t('超市','Supermärkte'),markets],[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisineControl],[t('类别与日期','Kategorie und Datum'),filters]]){if(!node)continue;
+    for(const [name,node] of [[t('排序','Sortieren'),sort],[t('菜系','Küche'),cuisineControl]]){if(!node)continue;
       const label=document.createElement('div');label.className='filterHeading';label.textContent=name;body.append(label,node);
     }
     if(marketInfo&&marketInfo.classList.contains('note')){const label=document.createElement('div');label.className='filterHeading';label.textContent=t('优惠来源','Angebotsquellen');body.append(label,marketInfo);}
@@ -194,6 +194,9 @@
     const tools=document.createElement('div');tools.className='discoverTools';const goodsCount=document.getElementById('goodsCount');if(goodsCount)tools.append(goodsCount);
     if(comparison)tools.append(comparison);if(pantry)tools.append(pantry);
     if(tools.children.length)toolbar.after(tools);
+    // Round 3: market switch and category filters stay visible as chip rows (device recheck: hidden in collapsed details = not found).
+    if(filters){filters.classList.add('chipRow');filters.setAttribute('aria-label',t('类别与日期','Kategorie und Datum'));toolbar.after(filters);}
+    if(markets){markets.classList.add('chipRow');toolbar.after(markets);}
     const tip=column.querySelector(':scope > p.muted');if(tip)tip.classList.add('discoverTip');
     const hero=document.querySelector('.hero');if(hero){hero.classList.add('discoverHero');hero.querySelector('.eyebrow')?.remove();}
   }
@@ -241,7 +244,7 @@
     #offers .sectionHead{margin:0 0 8px}.marketSwitch{margin:4px 0 8px!important;gap:5px!important}.marketSwitch button{flex:1;min-width:0;padding:8px 7px!important}
     .discoverToolbar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;position:relative;margin:0 0 9px}
     .discoverToolbar>.controls{margin:0!important;min-width:0}.discoverToolbar>.controls>.search{width:100%;min-width:0;min-height:46px}
-    .discoverAdvanced{min-width:102px;grid-column:2;grid-row:1}.discoverAdvanced>summary{list-style:none;display:flex;gap:12px;align-items:center;justify-content:center;min-height:46px;padding:0 13px;background:#fff;border:1px solid #c9d1cc;border-radius:12px;cursor:pointer;font-size:.875rem;font-weight:650;white-space:nowrap}
+    .discoverAdvanced{min-width:102px;grid-column:2;grid-row:1}.discoverAdvanced>summary{list-style:none;display:flex;gap:12px;align-items:center;justify-content:center;min-height:40px;padding:0 13px;background:#fff;border:1px solid #c9d1cc;border-radius:12px;cursor:pointer;font-size:.875rem;font-weight:650;white-space:nowrap}
     .discoverAdvanced>summary::-webkit-details-marker{display:none}.disclosureChevron{font-size:1.1em}.discoverAdvanced[open]>summary{color:var(--green);background:var(--light)}
     .discoverAdvanced[open]{display:contents}.discoverAdvanced[open]>summary{grid-column:2;grid-row:1}
     .discoverAdvancedBody{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px;min-width:0}
@@ -250,8 +253,15 @@
     .discoverAdvancedBody .switches button,.discoverAdvancedBody .filters button,.discoverAdvancedBody .cuisineSwitch button{min-height:44px;min-width:44px;flex:0 0 auto}
     .discoverTools{display:grid;grid-template-columns:auto repeat(2,minmax(0,1fr));gap:7px;margin:0 0 8px;align-items:stretch}.discoverTools #goodsCount{align-self:center;font-size:.75rem;color:var(--muted);white-space:nowrap}.discoverAdvancedBody .marketSwitch{margin:4px 0 8px!important}.discoverAdvancedBody .marketSwitch button{min-height:40px}
     .discoverTools>details{margin:0!important;padding:3px 11px!important;border-radius:12px;min-width:0}.discoverTools>details[open]{grid-column:1/-1}
-    .discoverTools>details>summary{font-size:.875rem;font-weight:650!important;min-height:44px!important;line-height:1.3;justify-content:space-between}
-    .discoverTools>details>summary::after{content:'›';color:var(--muted);font-size:1.25rem}.discoverTools>details[open]>summary::after{content:'⌄'}
+    .discoverTools>details>summary{font-size:.875rem;font-weight:650!important;min-height:38px!important;line-height:1.25;justify-content:space-between}
+    .discoverTools>details>summary::after{content:'›';color:var(--muted);font-size:1.25rem;flex:none}.discoverTools>details[open]>summary::after{content:'⌄'}
+    .chipRow{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none;gap:6px!important;margin:3px 0!important;padding:1px 0 2px}
+    .chipRow::-webkit-scrollbar{display:none}
+    .chipRow button{flex:0 0 auto!important;min-height:40px!important;padding:7px 11px!important;font-size:.8125rem;white-space:nowrap}
+    .discoverTools>details>summary{display:flex;align-items:center;gap:6px}
+    .toolLabel{flex:1;min-width:0;overflow-wrap:anywhere;hyphens:auto;text-align:left}
+    .discoverTools>details>summary .count{flex:none;font-size:.72rem;white-space:nowrap}
+    .discoverTools #goodsCount{white-space:nowrap;font-size:.72rem}
     .discoverTip{display:none!important}
     .goods{gap:10px!important}.product{padding:9px!important;border-radius:15px!important}.product.selected{padding:8px!important}.product .photo{border-radius:11px}
     .product h3{margin:7px 0 2px;font-size:1rem;font-weight:700;line-height:1.25}.product .de{font-size:.75rem;line-height:1.3;min-height:0}.product .size{font-size:.75rem;margin-top:3px}
@@ -267,10 +277,12 @@
     .cartMarket .cartItem{border-bottom:1px solid var(--line);padding:10px 0}.cartMarket .cartItem:last-child{border-bottom:0}.cartItem input{width:23px!important;height:23px!important}.cartItem .mini{border-radius:8px;overflow:hidden}
     @media(max-width:760px){
       .discoverHero{display:flex!important;align-items:flex-start!important;flex-wrap:wrap;padding:3px 0 7px!important;gap:3px!important}.discoverHero h1{font-size:1.4rem!important}.discoverHero .shop{margin:0!important;padding:0!important;gap:5px!important;flex:1 1 auto;justify-content:space-between}.discoverHero .shop a{min-height:44px!important;font-size:.75rem!important}.discoverHero .shop strong{font-size:.75rem!important}.discoverHero[hidden],body:has(.mobileMatches:not([hidden])) .discoverHero{display:none!important}
-      #status{font-size:.75rem;margin:0 0 10px;padding:7px 9px}.main{padding-top:8px!important}
+      #status{font-size:.75rem;margin:0 0 6px;padding:5px 8px}.main{padding-top:8px!important}
       .marketSwitch{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;scrollbar-width:none}.marketSwitch button{font-size:.75rem;flex:0 0 auto;min-height:44px}
-      .discoverToolbar{margin-bottom:7px;gap:6px;grid-template-columns:minmax(0,1fr) auto}.discoverAdvanced{min-width:76px}.discoverAdvanced>summary{padding:0 9px;font-size:.8125rem;gap:6px}.discoverTools{margin-bottom:8px}
-      .discoverTools>details{padding:0 8px!important}.discoverTools>details>summary{font-size:.75rem;gap:4px!important}
+      .discoverToolbar{margin-bottom:4px;gap:6px;grid-template-columns:minmax(0,1fr) auto}.discoverAdvanced{min-width:76px}.discoverAdvanced>summary{padding:0 9px;font-size:.8125rem;gap:6px}.discoverTools{margin-bottom:4px}
+      .discoverTools>details{padding:1px 8px!important}.discoverTools>details>summary{font-size:.75rem;gap:4px!important;line-height:1.25}
+      .chipRow{margin:2px 0!important}.chipRow button{min-height:38px!important;font-size:.75rem;padding:6px 9px!important}
+      .toolLabel{font-size:.72rem}
       .goods{gap:8px!important}.product .photo{max-height:160px}.product .price{font-size:1.25rem}.product .de{font-size:.75rem}
       .recipeGrid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.recipeGrid .recipeBody{padding:9px!important}.recipeGrid .recipeBody h3{font-size:1rem!important}.recipeGrid .recipeBody>.badge{font-size:.625rem}.recipeGrid .recipeBody .row{display:flex;flex-direction:column;align-items:stretch}.recipeGrid .recipeBody .row .btn{width:100%}.recipeGrid .recipeDisclosure summary{font-size:.75rem}.recipeGrid .recipeBody .note{font-size:.75rem}.recipeGrid .recipeDisclosure .platformRow{display:grid}.recipeGrid .recipeDisclosure .videoLink{font-size:.75rem;white-space:normal;overflow-wrap:anywhere}.recipeGrid .recipeDisclosure .variant{padding:6px!important;overflow-wrap:anywhere}
       .recipeGrid>button{grid-column:1/-1}.cartMarket .cartItem{padding:12px 0}.cartMarket h4{padding-top:6px}
