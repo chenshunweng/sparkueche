@@ -88,9 +88,9 @@
     return active.find(p=>qty(p)>0)||active.sort((a,b)=>Number(a.g===100)-Number(b.g===100)||price(a)-price(b))[0]||null;
   };
   const originalGoods=renderGoods;
-  renderGoods=function(){
-    originalGoods();
+  const fixUpcomingCards=()=>{
     for(const card of $('goods').querySelectorAll('[data-product-id]')){
+      if(card.dataset.upcomingFixed)continue;card.dataset.upcomingFixed='1';
       const p=get(card.dataset.productId);
       if(p&&dateNow()<(p.start||data.start)){
         const note=document.createElement('span');
@@ -99,6 +99,11 @@
         card.append(note);
       }
     }
+  };
+  (window.__goodsChunkHooks=window.__goodsChunkHooks||[]).push(fixUpcomingCards);
+  renderGoods=function(){
+    originalGoods();
+    fixUpcomingCards();
   };
   renderAll();
 })();
