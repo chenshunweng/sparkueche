@@ -1,0 +1,1 @@
+{"devDependencies":{"jsdom":"^25.0.0"},"name":"sparkueche-tools","private":true,"scripts":{"check-i18n":"node check-i18n.mjs"},"type":"module"}
