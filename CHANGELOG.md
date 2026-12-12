@@ -1,5 +1,22 @@
 # 变更记录
 
+## 2026-12-12 · 每周优惠更新：2026-12-14 至 2026-12-19（三家 371 条）
+
+基于 main `af02e32`（PR #12 合并后）复核后组装。Lidl 101 条（常备 7 条按用户 2026-12-12 拍板下架，只留本周促销）与 EDEKA 120 条沿用 2026-12-11 已提取并校验的草稿，REWE Müllerstr. 141 于 2026-12-12 提取下周（商品卡标注 14.12.–19.12.）150 条（另有 2 条无售价、Maggi 蔬菜高汤无净重、Ostmann 调味品种未标明，均跳过未猜）。三家合计 371 条，`checkedAt=2026-12-12`。
+
+### 改了什么 / 为什么 / 怎么改
+
+- `weekly-offers.js` 整期替换为 2026-12-14–19：markets 三家同步更新 `source` 与 `flyer`（Lidl 用稳定总页、REWE/EDEKA 用门店优惠页）与 `checkedAt`；价格均为欧分整数，会员价填 `plusPrice`，按公斤/100g 计价用 `variable:true`，液体与按个计价用 `qty` 字符串。REWE 本期无单独 App 会员价（仅 Bonus 返额，未编码为会员价）。
+- 商品图审计：Lidl 中 8 条复用已有 `assets/products/{id}.txt`（salmon、smokedsalmon、oliveoil、mozzarella、salt、turkey、spaetzle、milk）；其余 93 条无确切图源，删除 `legacyPhoto` 走 emoji 兜底，避免 fetch 不存在的 txt。未内联任何 base64，`assets/bv-covers.js` 未动。
+- `index.html` 仅 bump `weekly-offers.js?v=20261209-review` → `weekly-offers.js?v=20261214` 防 GitHub Pages 缓存混版，无文案改动。
+- 菜谱页「本期优惠匹配」块：本轮因 GitHub 连接器限流（429）未能拉齐 389 页重生成，静态块仍为上一周（页面已注明以站内当前优惠为准），待后续补跑。
+
+### 如何验证
+
+- 数据校验（等价复刻 `tools/check-offers.mjs` 逻辑并加严）：id 无重复、价格/会员价为正整数、日期在 2026-12-14–19 内、分类合法、ingredientKeys 均为已知 key、qty 为字符串、flyer 为 https 且域名与超市匹配、legacyPhoto 均有对应 txt——全部通过（371 条）；2026-12-12 推送前实跑仓库 tools/check-offers.mjs 与 tools/check-i18n.mjs 均全绿。
+- `tools/check-i18n.mjs`：本轮未运行（index.html 仅改版本号、无文案变更；且本地仓库内容未通过执行风险检查，未直接运行仓库脚本），合并前请补跑。
+- 待用户拍板：Lidl 第 8/9 页常备 7 条去留、Lidl 香蕉计价单位、EDEKA 酸菜克数、四种浆果合并条目、Minus L 三条重叠，详见 PR 描述。
+
 ## 2026-12-11 · 首屏加载速度优化：1.87 MB 内联图片外置、整页隐藏解除、计算索引化
 
 基于 main `4ccc5c8`（PR #11 合并后）。用户反馈 SparKüche 打开时一开始非常慢。根因量化后确认：`index.html` 1,873,999 字节中约 1.55 MB 是内联 base64 图片（`<template id="legacyProductPhotos">` 里 70 张商品图约 1.2 MB + 脚本 `covers` 对象里 14 张 B 站封面约 340 KB），且首行 `html[data-booting] body{visibility:hidden}` 让整页在全部脚本跑完前不可见，首屏被全量下载+解析卡住。优惠数据与价格数值未改动。
