@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-12 · 省饭补法务入口与隐私页
+
+- 改了什么：首页页脚新增 Impressum（指向三站共用法律信息页）与 Datenschutz 链接；新增 `datenschutz.html` 隐私页，中/德切换、与本站一致的浅色卡片与绿色强调风格，内容覆盖责任方（c/o Adressgeber #2457）、GitHub Pages 托管、localStorage 本地存储、GoatCounter 匿名统计、外部链接与用户权利，德语版为准。
+- 为什么改：用户复查法务页风格时发现省饭是三站中唯一无法务入口的站；Adressgeber Premium 本就覆盖本项目。
+- 怎么改：基于最新 main `af02e32`；与在开的优惠 PR #13（weekly-offers.js + index 版本号一行）无重叠文件段，页脚改动与版本号行互不冲突；CHANGELOG 顶部条目如与 PR #13 冲突，合并时保留两条。
+- 如何验证：本地 HTTP 首页与 datenschutz 200；`tools/check-i18n.mjs` 结果见 PR。未验证：合并后线上页脚与双语切换（合并后复查）。
+
 ## 2026-12-11 · 首屏加载速度优化：1.87 MB 内联图片外置、整页隐藏解除、计算索引化
 
 基于 main `4ccc5c8`（PR #11 合并后）。用户反馈 SparKüche 打开时一开始非常慢。根因量化后确认：`index.html` 1,873,999 字节中约 1.55 MB 是内联 base64 图片（`<template id="legacyProductPhotos">` 里 70 张商品图约 1.2 MB + 脚本 `covers` 对象里 14 张 B 站封面约 340 KB），且首行 `html[data-booting] body{visibility:hidden}` 让整页在全部脚本跑完前不可见，首屏被全量下载+解析卡住。优惠数据与价格数值未改动。
