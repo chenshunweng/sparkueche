@@ -1,5 +1,30 @@
 # 变更记录
 
+## 2026-12-12 · 协作规则
+
+更新 AGENTS.md，明确项目约束、发布检查和验证记录，减少重复工作。对照原维护要求检查文档，未修改业务代码，未做线上功能测试。
+
+## 2026-12-12 · Impressum 邮箱链接显示修复
+
+- 改了什么：`impressum.html` 联系方式段改用 HTML 渲染，邮箱 mailto 链接正常显示（此前链接标记被当纯文字显示）。
+- 为什么改：三站法务链接全复查发现。
+- 怎么改：基于最新 main `e918ea5` 定点修改；与优惠 PR #13 无重叠。
+- 如何验证：本地检查渲染属性；合并后线上复查。
+
+## 2026-12-12 · 本站 Impressum 页（不再跳摄影站）
+
+- 改了什么：新增 `impressum.html`，与 Datenschutz 同款浅色卡片风格，中/德切换；内容含 § 5 DDG 运营者信息（c/o Adressgeber #2457）、联系邮箱、业务说明（信息站、不售商品）、§ 18 Abs. 2 MStV 内容责任、责任与版权、§ 36 VSBG。首页页脚 Impressum 改指本站页面，Datenschutz 互链文案同步。
+- 为什么改：用户指出法务页应对应各站风格，省饭 Impressum 此前跳摄影站共用页。
+- 怎么改：基于最新 main `0b601eb`；与在开的优惠 PR #13 无重叠。
+- 如何验证：`tools/check-i18n.mjs` 全绿。未验证：合并后线上双语切换（合并后复查）。
+
+## 2026-12-12 · 省饭补法务入口与隐私页
+
+- 改了什么：首页页脚新增 Impressum（指向三站共用法律信息页）与 Datenschutz 链接；新增 `datenschutz.html` 隐私页，中/德切换、与本站一致的浅色卡片与绿色强调风格，内容覆盖责任方（c/o Adressgeber #2457）、GitHub Pages 托管、localStorage 本地存储、GoatCounter 匿名统计、外部链接与用户权利，德语版为准。
+- 为什么改：用户复查法务页风格时发现省饭是三站中唯一无法务入口的站；Adressgeber Premium 本就覆盖本项目。
+- 怎么改：基于最新 main `af02e32`；与在开的优惠 PR #13（weekly-offers.js + index 版本号一行）无重叠文件段，页脚改动与版本号行互不冲突；CHANGELOG 顶部条目如与 PR #13 冲突，合并时保留两条。
+- 如何验证：本地 HTTP 首页与 datenschutz 200；`tools/check-i18n.mjs` 结果见 PR。未验证：合并后线上页脚与双语切换（合并后复查）。
+
 ## 2026-12-12 · 每周优惠更新：2026-12-14 至 2026-12-19（三家 371 条）
 
 基于 main `af02e32`（PR #12 合并后）复核后组装。Lidl 101 条（常备 7 条按用户 2026-12-12 拍板下架，只留本周促销）与 EDEKA 120 条沿用 2026-12-11 已提取并校验的草稿，REWE Müllerstr. 141 于 2026-12-12 提取下周（商品卡标注 14.12.–19.12.）150 条（另有 2 条无售价、Maggi 蔬菜高汤无净重、Ostmann 调味品种未标明，均跳过未猜）。三家合计 371 条，`checkedAt=2026-12-12`。
@@ -9,13 +34,13 @@
 - `weekly-offers.js` 整期替换为 2026-12-14–19：markets 三家同步更新 `source` 与 `flyer`（Lidl 用稳定总页、REWE/EDEKA 用门店优惠页）与 `checkedAt`；价格均为欧分整数，会员价填 `plusPrice`，按公斤/100g 计价用 `variable:true`，液体与按个计价用 `qty` 字符串。REWE 本期无单独 App 会员价（仅 Bonus 返额，未编码为会员价）。
 - 商品图审计：Lidl 中 8 条复用已有 `assets/products/{id}.txt`（salmon、smokedsalmon、oliveoil、mozzarella、salt、turkey、spaetzle、milk）；其余 93 条无确切图源，删除 `legacyPhoto` 走 emoji 兜底，避免 fetch 不存在的 txt。未内联任何 base64，`assets/bv-covers.js` 未动。
 - `index.html` 仅 bump `weekly-offers.js?v=20261209-review` → `weekly-offers.js?v=20261214` 防 GitHub Pages 缓存混版，无文案改动。
-- 菜谱页「本期优惠匹配」块：本轮因 GitHub 连接器限流（429）未能拉齐 389 页重生成，静态块仍为上一周（页面已注明以站内当前优惠为准），待后续补跑。
+- 菜谱页「本期优惠匹配」块：2026-12-12 晚补跑完成——389 个菜谱页全部按本期 371 条重生成（301 页有匹配优惠、88 页暂无匹配），周标签更新为 12月14日–12月19日、复核于 2026-12-12；生成方式同 PR #4（菜谱食材 key 对新一期商品匹配、含替代标注），仅替换优惠块，封面/分类/CTA 不变。补跑前先把最新 main `b85146c`（法务页 PR #14/#15/#16 与协作规则）合并进本分支并解决 CHANGELOG 冲突，`index.html` 自动合并同时保留法务页脚与 `?v=20261214`。
 
 ### 如何验证
 
 - 数据校验（等价复刻 `tools/check-offers.mjs` 逻辑并加严）：id 无重复、价格/会员价为正整数、日期在 2026-12-14–19 内、分类合法、ingredientKeys 均为已知 key、qty 为字符串、flyer 为 https 且域名与超市匹配、legacyPhoto 均有对应 txt——全部通过（371 条）；2026-12-12 推送前实跑仓库 tools/check-offers.mjs 与 tools/check-i18n.mjs 均全绿。
-- `tools/check-i18n.mjs`：本轮未运行（index.html 仅改版本号、无文案变更；且本地仓库内容未通过执行风险检查，未直接运行仓库脚本），合并前请补跑。
-- 待用户拍板：Lidl 第 8/9 页常备 7 条去留、Lidl 香蕉计价单位、EDEKA 酸菜克数、四种浆果合并条目、Minus L 三条重叠，详见 PR 描述。
+- `tools/check-i18n.mjs` 与 `tools/check-offers.mjs`：2026-12-12 补跑菜谱块后在合并最新 main 的工作树上实跑，两道校验均全绿（见 PR 描述）。
+- 待用户拍板：Lidl 香蕉计价单位等（常备 7 条已按用户拍板下架）、EDEKA 酸菜克数、四种浆果合并条目、Minus L 三条重叠，详见 PR 描述。
 
 ## 2026-12-11 · 首屏加载速度优化：1.87 MB 内联图片外置、整页隐藏解除、计算索引化
 

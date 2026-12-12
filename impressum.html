@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<meta name="robots" content="noindex"/>
+<title>Impressum · 省饭 SparKüche</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--muted:#5e5e62;--green:#17603d;--line:#dedee2;--control:#f2f2f4}
+@media(prefers-color-scheme:dark){:root{--bg:#111112;--card:#1e1e20;--ink:#f5f5f7;--muted:#b4b4ba;--green:#87c8a4;--line:#3b3b40;--control:#161618}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:760px;margin:0 auto;padding:28px 20px 56px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:22px}
+.back{color:var(--green);font-weight:700;text-decoration:none}
+.lang{display:flex;background:var(--control);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.lang button{border:0;background:transparent;color:var(--muted);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;cursor:pointer;min-height:36px}
+.lang button.on{background:var(--green);color:#fff}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px}
+h1{font-size:28px;margin:0 0 8px}
+h2{font-size:18px;margin:28px 0 6px}
+p{margin:8px 0}
+.muted{color:var(--muted);font-size:14px}
+a{color:var(--green)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top">
+<a class="back" href="./">← 省饭 SparKüche</a>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" data-lang="zh" class="on">中文</button>
+<button type="button" data-lang="de">Deutsch</button>
+</div>
+</div>
+<div class="card">
+<h1 data-t="title"></h1>
+<p class="muted" data-t="intro"></p>
+<h2 data-t="h1"></h2>
+<p>Chenshun Weng<br>c/o Adressgeber #2457<br>An der Alten Ziegelei 38, 48157 Münster, Deutschland<br>E-Mail: <a href="mailto:chenshunweng.1999@gmail.com">chenshunweng.1999@gmail.com</a></p>
+<h2 data-t="h2"></h2>
+<p data-t-html="p2"></p>
+<h2 data-t="h3"></h2>
+<p data-t="p3"></p>
+<h2 data-t="h4"></h2>
+<p data-t="p4"></p>
+<h2 data-t="h5"></h2>
+<p data-t="p5"></p>
+<h2 data-t="h6"></h2>
+<p data-t="p6"></p>
+<p data-t-html="cross"></p>
+<p class="muted" data-t="stand"></p>
+</div>
+</div>
+<script>
+var T={"zh": {"title": "法律信息", "intro": "按德国《数字服务法》第 5 条（§ 5 DDG）提供的信息。德语版为准，中文为理解辅助。", "h1": "1. 运营者", "h2": "2. 联系方式", "p2": "邮箱：<a href=\"mailto:chenshunweng.1999@gmail.com\">chenshunweng.1999@gmail.com</a>", "h3": "3. 业务", "p3": "省饭 SparKüche 是超市优惠与菜谱信息网站：整理德国超市每周促销与家常菜谱，帮助规划购物与做饭。本站不销售商品，价格与库存以各超市门店为准。", "h4": "4. 内容责任", "p4": "按德国《媒体国家条约》第 18 条第 2 款（§ 18 Abs. 2 MStV），本站内容责任人为 Chenshun Weng，地址同上。", "h5": "5. 责任与版权", "p5": "本站优惠信息经审慎整理，但不保证准确性、完整性与时效性；促销价格、日期与库存以超市官方宣传册和门店为准。商品图片来自超市公开宣传册，版权归原权利人；本站文字与菜谱内容受版权保护。外部链接网站的内容由其运营者负责。", "h6": "6. 消费者争议解决", "p6": "运营者无义务、也不愿意参加消费者仲裁机构的争议解决程序（§ 36 VSBG）。", "cross": "本站如何处理个人数据，见<a href=\"datenschutz.html\">隐私说明</a>。", "stand": "更新日期：2026-12-12"}, "de": {"title": "Impressum", "intro": "Informationen gemäß § 5 DDG (Digitale-Dienste-Gesetz). Deutsche Fassung maßgeblich, chinesische Hinweise dienen dem Verständnis.", "h1": "1. Verantwortliche Stelle", "h2": "2. Kontakt", "p2": "E-Mail: <a href=\"mailto:chenshunweng.1999@gmail.com\">chenshunweng.1999@gmail.com</a>", "h3": "3. Tätigkeit", "p3": "SparKüche ist eine Informationswebsite für Supermarktangebote und Rezepte: Sie stellt wöchentliche Aktionen deutscher Supermärkte und alltagstaugliche Rezepte zusammen und hilft bei Einkaufs- und Kochplanung. Diese Website verkauft keine Waren; Preise und Verfügbarkeit richten sich nach den jeweiligen Märkten.", "h4": "4. Verantwortlich für den Inhalt", "p4": "Verantwortlich für den Inhalt dieser Website gemäß § 18 Abs. 2 MStV: Chenshun Weng, Anschrift wie oben.", "h5": "5. Haftung und Urheberrecht", "p5": "Die Angebotsinformationen wurden mit Sorgfalt zusammengestellt, eine Gewähr für Richtigkeit, Vollständigkeit und Aktualität wird nicht übernommen; Aktionspreise, Zeiträume und Verfügbarkeit richten sich nach den offiziellen Prospekten und Märkten. Produktbilder stammen aus öffentlich zugänglichen Prospekten, die Rechte liegen bei den jeweiligen Inhabern; Texte und Rezepte dieser Website sind urheberrechtlich geschützt. Für die Inhalte extern verlinkter Websites sind deren Betreiber verantwortlich.", "h6": "6. Verbraucherstreitbeilegung", "p6": "Der Anbieter ist weder verpflichtet noch bereit, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen (§ 36 VSBG).", "cross": "Wie personenbezogene Daten auf dieser Website verarbeitet werden, beschreibt die <a href=\"datenschutz.html\">Datenschutzerklärung</a>.", "stand": "Stand: 12.12.2026"}};
+function setLang(lang){
+  document.documentElement.lang=lang==='zh'?'zh-Hans':'de';
+  document.querySelectorAll('[data-t]').forEach(function(el){el.textContent=T[lang][el.getAttribute('data-t')]||'';});
+  document.querySelectorAll('[data-t-html]').forEach(function(el){el.innerHTML=T[lang][el.getAttribute('data-t-html')]||'';});
+  document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===lang);});
+}
+document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){setLang(b.getAttribute('data-lang'));});});
+setLang('zh');
+</script>
+</body>
+</html>
