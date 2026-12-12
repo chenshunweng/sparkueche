@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-12 · 本站 Impressum 页（不再跳摄影站）
+
+- 改了什么：新增 `impressum.html`，与 Datenschutz 同款浅色卡片风格，中/德切换；内容含 § 5 DDG 运营者信息（c/o Adressgeber #2457）、联系邮箱、业务说明（信息站、不售商品）、§ 18 Abs. 2 MStV 内容责任、责任与版权、§ 36 VSBG。首页页脚 Impressum 改指本站页面，Datenschutz 互链文案同步。
+- 为什么改：用户指出法务页应对应各站风格，省饭 Impressum 此前跳摄影站共用页。
+- 怎么改：基于最新 main `0b601eb`；与在开的优惠 PR #13 无重叠。
+- 如何验证：`tools/check-i18n.mjs` 全绿。未验证：合并后线上双语切换（合并后复查）。
+
 ## 2026-12-12 · 省饭补法务入口与隐私页
 
 - 改了什么：首页页脚新增 Impressum（指向三站共用法律信息页）与 Datenschutz 链接；新增 `datenschutz.html` 隐私页，中/德切换、与本站一致的浅色卡片与绿色强调风格，内容覆盖责任方（c/o Adressgeber #2457）、GitHub Pages 托管、localStorage 本地存储、GoatCounter 匿名统计、外部链接与用户权利，德语版为准。
