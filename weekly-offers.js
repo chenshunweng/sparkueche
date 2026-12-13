@@ -3611,6 +3611,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-prinzessbohnen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8270544/4732580-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "细四季豆",
       "de": "Prinzessbohnen",
       "emoji": "🛒",
@@ -3627,6 +3628,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kiwi",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7998035/31049725-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "绿奇异果",
       "de": "Grüne Kiwi",
       "emoji": "🛒",
@@ -3643,6 +3645,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-orange",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8046610/25089655-3_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "大橙子网袋",
       "de": "Riesenorangen",
       "emoji": "🛒",
@@ -3659,6 +3662,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-romatomaten",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1443729/30888826-1871_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "迷你罗马串番茄",
       "de": "Mini Roma Rispentomaten »Aromatica«",
       "emoji": "🛒",
@@ -3675,6 +3679,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-broccoli",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0726105/26891656-34_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机西兰花",
       "de": "Bio Broccoli",
       "emoji": "🛒",
@@ -3691,6 +3696,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-spitzpaprika",
+      "photo": "https://img.rewe-static.de/REWE_APP51_2026/8106822/50569361-25_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "红色尖椒",
       "de": "Rote Spitzpaprika »Sweet Palermo«",
       "emoji": "🛒",
@@ -3707,6 +3713,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chicoree",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8331951/8569970-23_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "菊苣",
       "de": "Chicorée",
       "emoji": "🛒",
@@ -3723,6 +3730,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-petersilie",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9486710/42197640-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "新鲜欧芹",
       "de": "Frische Kräuter Petersilie",
       "emoji": "🛒",
@@ -3737,6 +3745,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-potato",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3037021/34662234-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "细嫩土豆",
       "de": "Speisekartoffeln »Die Feinen« festkochend",
       "emoji": "🛒",
@@ -3753,6 +3762,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wildkraeuter",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7750912/50568708-13_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "野菜沙拉",
       "de": "Wildkräuter Salat",
       "emoji": "🛒",
@@ -3769,6 +3779,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-schnittlauch",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7002686/27803225-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "新鲜细香葱",
       "de": "Frische Kräuter Schnittlauch",
       "emoji": "🛒",
@@ -3783,6 +3794,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-mango",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8385656/50597421-14_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "熟芒果",
       "de": "Essreife Mango",
       "emoji": "🛒",
@@ -3799,6 +3811,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-lemon",
+      "photo": "https://img.rewe-static.de/REWE_APP51_2026/8052076/11526440-33_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "柠檬网袋",
       "de": "Zitronen",
       "emoji": "🛒",
@@ -3815,6 +3828,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-biotomaten",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2355991/31264784-30_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机迷你串番茄",
       "de": "Bio Mini Rispentomaten",
       "emoji": "🛒",
@@ -3831,6 +3845,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-apple",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8674987/30888510-20_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机红苹果",
       "de": "Rote Bio Tafeläpfel",
       "emoji": "🛒",
@@ -3847,6 +3862,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-avocado",
+      "photo": "https://img.rewe-static.de/REWE_APP51_2026/3738213/33086431-20_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "哈斯牛油果",
       "de": "Avocado »Hass«",
       "emoji": "🛒",
@@ -3861,6 +3877,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-passion",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7982031/50597422-23_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "百香果",
       "de": "Passionsfrucht",
       "emoji": "🛒",
@@ -3877,6 +3894,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-carrot",
+      "photo": "https://img.rewe-static.de/REWE_APP51_2026/8108969/30957401-18_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "胡萝卜袋装",
       "de": "Speisemöhren",
       "emoji": "🛒",
@@ -3893,6 +3911,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-birnen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7391681/30957400-13_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "绿梨",
       "de": "Grüne Tafelbirnen",
       "emoji": "🛒",
@@ -3908,6 +3927,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-tetedemoine",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1386239/27193969-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Tête de Moine 奶酪（柜台）",
       "de": "Tête de Moine",
       "emoji": "🛒",
@@ -3925,6 +3945,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-mammut",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7594740/41340022-10_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Mammut 奶酪（柜台）",
       "de": "Mammut Käse",
       "emoji": "🛒",
@@ -3942,6 +3963,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-beefcounter",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9548682/39731355-3_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "牛肉卷/烤肉/炖肉（柜台）",
       "de": "Rinder-Rouladen, -Braten oder -Gulasch",
       "emoji": "🛒",
@@ -3975,6 +3997,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-vegansalami",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2873924/25310525-91_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "素萨拉米/素火腿切片",
       "de": "Rügenwalder Vegane Mühlen Salami oder Veganer Schinken Spicker Mortadella",
       "emoji": "🛒",
@@ -4008,6 +4031,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-like",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7704499/38443403-26_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Like 素肉替代品",
       "de": "Like vegane Fleischalternative",
       "emoji": "🛒",
@@ -4024,6 +4048,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-butter",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3136225/25952083-37_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Meggle 黄油",
       "de": "Meggle Feine Butter oder Streichzart",
       "emoji": "🛒",
@@ -4040,6 +4065,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-folepi",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9342478/2926570-80_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Fol Epi 奶酪",
       "de": "Fol Epi Classic",
       "emoji": "🛒",
@@ -4056,6 +4082,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-teewurst",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2722550/36808625-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "茶肠/肝肠",
       "de": "Rügenwalder Teewurst oder Leberwurst",
       "emoji": "🛒",
@@ -4070,6 +4097,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cremefine",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0882076/39780862-16_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Rama 烹饪奶油",
       "de": "Rama Cremefine zum Kochen",
       "emoji": "🛒",
@@ -4086,6 +4114,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-alpro",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8489592/41571669-24_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Alpro 杏仁奶/椰奶",
       "de": "Alpro Mandeldrink Ungesüßt oder Barista Kokosdrink",
       "emoji": "🛒",
@@ -4100,6 +4129,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-philadelphia",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9541716/51414117-35_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Philadelphia 奶油奶酪",
       "de": "Philadelphia",
       "emoji": "🛒",
@@ -4114,6 +4144,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-saintalbray",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7220587/29008277-9_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Saint Albray 奶酪",
       "de": "Saint Albray",
       "emoji": "🛒",
@@ -4130,6 +4161,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-ziegenrolle",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7008992/26548405-26_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "山羊奶酪卷",
       "de": "Altenburger Ziegenrolle Natur",
       "emoji": "🛒",
@@ -4144,6 +4176,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cremefraiche",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4531914/22769984-54_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "法式酸奶油",
       "de": "Dr. Oetker Crème fraîche oder Creme Vega",
       "emoji": "🛒",
@@ -4160,6 +4193,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bresso-provence",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4533135/9167380-76_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Bresso 普罗旺斯香草奶酪",
       "de": "Bresso Kräuter der Provence",
       "emoji": "🛒",
@@ -4174,6 +4208,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-smokedsalmon",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3264868/57547963-6_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "烟熏三文鱼",
       "de": "Krone Räucher-Lachs",
       "emoji": "🛒",
@@ -4190,6 +4225,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-milk",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8023985/40601699-21_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Arla 无乳糖鲜牛奶",
       "de": "Arla laktosefreie Frischmilch",
       "emoji": "🛒",
@@ -4206,6 +4242,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-valess-schnitzel",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3227097/26155981-33_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Valess 高达奶酪排",
       "de": "Valess Gouda Schnitzel",
       "emoji": "🛒",
@@ -4222,6 +4259,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-ringsalami",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2152240/2456630-105_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Aoste 环形萨拉米",
       "de": "Aoste Ringsalami",
       "emoji": "🛒",
@@ -4238,6 +4276,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-jogurt",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3495442/48956473-12_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机原味酸奶",
       "de": "Andechser Natur Bio Jogurt mild",
       "emoji": "🛒",
@@ -4254,6 +4293,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pastarustika",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7388818/57241529-10_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "新鲜意面",
       "de": "Steinhaus Pasta Rustika",
       "emoji": "🛒",
@@ -4270,6 +4310,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-limburger",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4485173/942460-205_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "林堡奶酪",
       "de": "St. Mang Allgäuer Limburger",
       "emoji": "🛒",
@@ -4284,6 +4325,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-fruchtbuttermilch",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0584207/10508480-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "水果酪乳",
       "de": "Milram Fruchtbuttermilch",
       "emoji": "🛒",
@@ -4298,6 +4340,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-blaetterteig",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8008857/31237369-17_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "黄油酥皮面团",
       "de": "Tante Fanny Butter Blätterteig",
       "emoji": "🛒",
@@ -4312,6 +4355,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wiltmann-salami",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1955523/31568505-27_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Wiltmann 萨拉米",
       "de": "Wiltmann Salami",
       "emoji": "🛒",
@@ -4328,6 +4372,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-buttermilch",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7623265/41982763-21_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "原味酪乳",
       "de": "Müller Reine Buttermilch",
       "emoji": "🛒",
@@ -4342,6 +4387,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bacon",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7182604/28545731-16_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "培根 XXL",
       "de": "Tulip Bacon XXL",
       "emoji": "🛒",
@@ -4356,6 +4402,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-sanella",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7746013/36719716-18_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Sanella 涂抹油脂",
       "de": "Sanella Streichfett",
       "emoji": "🛒",
@@ -4372,6 +4419,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-hausmacher",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4972635/57333635-6_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "葛缕子奶酪",
       "de": "Loose Hausmacher mit Kümmel",
       "emoji": "🛒",
@@ -4386,6 +4434,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-fage",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9478874/54173437-14_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "希腊酸奶",
       "de": "Fage Total griechischer Joghurt",
       "emoji": "🛒",
@@ -4402,6 +4451,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-almighurt",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/5881480/1440570-23_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Ehrmann 酸奶",
       "de": "Ehrmann Almighurt",
       "emoji": "🛒",
@@ -4418,6 +4468,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kabanos",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0147757/1513960-138_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Kabanos 香肠",
       "de": "Houdek Kabanos",
       "emoji": "🛒",
@@ -4434,6 +4485,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-griebenschmalz",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2948582/27014861-35_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "油渣猪油",
       "de": "Laru Griebenschmalz",
       "emoji": "🛒",
@@ -4448,6 +4500,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rollmops",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9978397/44533532-11_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "腌鲱鱼卷/俾斯麦鲱鱼",
       "de": "Fischers Ecke Rollmops oder Bismarckhering",
       "emoji": "🛒",
@@ -4462,6 +4515,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-parma",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3017150/2598150-35_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "帕尔马火腿",
       "de": "Citterio Prosciutto di Parma",
       "emoji": "🛒",
@@ -4478,6 +4532,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wiener",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9969496/23547606-12_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "维也纳香肠",
       "de": "Havelländer Wiener Würstchen",
       "emoji": "🛒",
@@ -4494,6 +4549,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chavroux",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/6304044/4773150-50_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "山羊鲜奶酪",
       "de": "Chavroux Ziegenfrischkäse",
       "emoji": "🛒",
@@ -4508,6 +4564,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chickenbreast",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2207025/33333241-19_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "散养鸡胸肉柳",
       "de": "Nature & Respect Frisches Freiland-Hähnchen-Brustfilet",
       "emoji": "🛒",
@@ -4526,6 +4583,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-gefluegelaufschnitt",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8286718/29237813-14_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "禽肉冷切片",
       "de": "Gutfried Geflügel-Aufschnitt",
       "emoji": "🛒",
@@ -4542,6 +4600,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-beefmince",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2969246/57601462-12_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "牛肉馅",
       "de": "Rinder-Hackfleisch",
       "emoji": "🛒",
@@ -4558,6 +4617,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chickenwings",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8689219/36836078-6_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "裹粉鸡翅",
       "de": "Chicken Wings paniert",
       "emoji": "🛒",
@@ -4574,6 +4634,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bresso-kraeuter",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0396707/3684540-47_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Bresso 香草奶酪小份装",
       "de": "Bresso Feine Kräuter",
       "emoji": "🛒",
@@ -4605,6 +4666,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cremefine-vegan",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8455146/39781021-16_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Rama 植物烹饪奶油",
       "de": "Rama Cremefine 100% Pflanzlich",
       "emoji": "🛒",
@@ -4621,6 +4683,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-prosciutto",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1424192/20481189-45_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "生火腿",
       "de": "REWE Feine Welt Prosciutto Crudo",
       "emoji": "🛒",
@@ -4637,6 +4700,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kesselschinken",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2429065/36348790-4_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "波兰釜煮火腿",
       "de": "Tarczynski Polnischer Kesselschinken",
       "emoji": "🛒",
@@ -4653,6 +4717,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-gaenseschmalz",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7730872/37345175-20_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "鹅油",
       "de": "Laru Gänse Schmaus",
       "emoji": "🛒",
@@ -4667,6 +4732,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-stilfser",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/5743206/23389728-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Stilfser 奶酪",
       "de": "Stilfser",
       "emoji": "🛒",
@@ -4683,6 +4749,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-picksalami",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/5006066/52285337-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "匈牙利萨拉米/辣椒肠",
       "de": "Pick Original ungarische Salami oder Paprika Kolbasz",
       "emoji": "🛒",
@@ -4699,6 +4766,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kernrauchschinken",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9433892/29103420-5_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "烟熏火腿",
       "de": "Zimmermann Kernrauchschinken",
       "emoji": "🛒",
@@ -4715,6 +4783,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-aspik",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/5008867/22258919-9_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "鸡肉冻",
       "de": "Metten Hähnchen in Aspik",
       "emoji": "🛒",
@@ -4729,6 +4798,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-brandenburg-salami",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7394850/57624873-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "萨拉米切片",
       "de": "Wilhelm Brandenburg Salami",
       "emoji": "🛒",
@@ -4745,6 +4815,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cambozola",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4495195/38917274-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Cambozola/Rougette 奶酪",
       "de": "Käserei Champignon Cambozola oder Rougette",
       "emoji": "🛒",
@@ -4759,6 +4830,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rotehexe",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7034861/50771652-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Rote Hexe 奶酪",
       "de": "Rote Hexe",
       "emoji": "🛒",
@@ -4775,6 +4847,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wildlachs",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9375588/57832732-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "科迪亚克野生三文鱼",
       "de": "Krone Kodiak Wildlachs",
       "emoji": "🛒",
@@ -4791,6 +4864,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-valess-sticks",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8157573/28744034-26_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Valess 脆条",
       "de": "Valess Crispy Sticks",
       "emoji": "🛒",
@@ -4807,6 +4881,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bratwurst",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1287110/51007235-11_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机猪肉烤肠",
       "de": "REWE Bio Schweine-Bratwurst",
       "emoji": "🛒",
@@ -4824,6 +4899,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kaeserebellen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1472812/47803494-10_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "坚果/胡椒奶酪",
       "de": "Käserebellen Nuss oder Pfeffer Rebell",
       "emoji": "🛒",
@@ -4840,6 +4916,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-farmerschinken",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9464385/55505190-11_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "农夫火腿",
       "de": "Wilhelm Brandenburg Farmerschinken",
       "emoji": "🛒",
@@ -4856,6 +4933,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-mailaender",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/5310075/23629963-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "米兰萨拉米",
       "de": "Citterio Mailänder Salami Strafino",
       "emoji": "🛒",
@@ -4872,6 +4950,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cordonbleu",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7661204/41514315-25_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "鸡肉蓝带排",
       "de": "Hähnchen Schnitte »Cordon bleu«",
       "emoji": "🛒",
@@ -4888,6 +4967,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-quaese",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7408409/58364962-8_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Quäse 奶酪",
       "de": "Loose Quäse mild",
       "emoji": "🛒",
@@ -4902,6 +4982,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kasseler-nacken",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2024958/23576800-35_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机 Kasseler 猪颈片",
       "de": "REWE Bio Kasseler-Nackenscheiben",
       "emoji": "🛒",
@@ -4917,6 +4998,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-turkey",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9185490/57633426-12_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "火鸡内柳",
       "de": "Frisches Puten-Innenfilet",
       "emoji": "🛒",
@@ -4933,6 +5015,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-porkminutensteaks",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1287057/19750840-57_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机猪肉薄片牛排",
       "de": "REWE Bio Schweine-Minutensteaks",
       "emoji": "🛒",
@@ -4951,6 +5034,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-cevapcici",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8405213/31022150-11_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "乳猪 Cevapcici 肉肠",
       "de": "Spanferkel-Cevapcici",
       "emoji": "🛒",
@@ -4965,6 +5049,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rouladen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7615733/54579181-18_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "牛肉卷",
       "de": "Rinder-Rouladen",
       "emoji": "🛒",
@@ -4983,6 +5068,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-maishaehnchen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2558401/25079440-65_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "玉米鸡排",
       "de": "REWE Feine Welt Mais-Hähnchen-Schnitzel",
       "emoji": "🛒",
@@ -5001,6 +5087,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-crevetten",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7848614/34193972-21_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "熟虾配鸡尾酒蘸酱",
       "de": "Deutsche See Crevetten mit Cocktail Dip",
       "emoji": "🛒",
@@ -5017,6 +5104,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pastete",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9490076/56909156-3_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "甜椒肉派",
       "de": "Landstolz Filetpastete mit Paprika",
       "emoji": "🛒",
@@ -5031,6 +5119,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kasseler-lachs",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2024967/23361567-36_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机 Kasseler 里脊片",
       "de": "REWE Bio Kasseler-Lachsscheiben",
       "emoji": "🛒",
@@ -5046,6 +5135,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-beefballs",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9465192/56374704-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "牛肉丸",
       "de": "Rinder Beef Balls",
       "emoji": "🛒",
@@ -5060,6 +5150,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-legrand",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9383689/29970592-10_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Le Grand Rustique 奶酪",
       "de": "Le Grand Rustique",
       "emoji": "🛒",
@@ -5074,6 +5165,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-comte",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2508067/28772218-6_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Comté 奶酪",
       "de": "Fromi Comté",
       "emoji": "🛒",
@@ -5090,6 +5182,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rumpsteak",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8728379/37096972-14_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "小母牛臀腰肉排",
       "de": "REWE Feine Welt Rumpsteak von der Färse",
       "emoji": "🛒",
@@ -5108,6 +5201,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-trueffelbutter",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2850260/25367083-39_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "松露黄油",
       "de": "REWE Feine Welt Trüffelbutter",
       "emoji": "🛒",
@@ -5124,6 +5218,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kodiak",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7323920/28063229-48_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "科迪亚克野生/腌制三文鱼",
       "de": "REWE Feine Welt Kodiak Wildlachs oder Graved Wildlachs",
       "emoji": "🛒",
@@ -5140,6 +5235,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-salamisticks",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1182029/18220330-55_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "萨拉米条",
       "de": "Wilhelm Brandenburg Salami Sticks",
       "emoji": "🛒",
@@ -5156,6 +5252,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-smoothie",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0119447/2353260-48_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "True Fruits 果昔",
       "de": "True Fruits Smoothie",
       "emoji": "🛒",
@@ -5170,6 +5267,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-hummus",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2875700/26807651-30_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "鹰嘴豆泥",
       "de": "Noa Hummus",
       "emoji": "🛒",
@@ -5184,6 +5282,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-spaetzle",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0536083/20324003-39_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "土豆面疙瘩/施瓦本蛋面",
       "de": "Bürger Kartoffel-Schupfnudeln oder Schwäbische Eierspätzle",
       "emoji": "🛒",
@@ -5200,6 +5299,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-kimchi",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7707326/42490079-21_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "有机温和泡菜",
       "de": "Complete Organics Bio Mildes Kimchi",
       "emoji": "🛒",
@@ -5214,6 +5314,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-babyspinat",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9507019/27054888-10_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "嫩菠菜/冬季沙拉",
       "de": "Florette Babyspinat oder Salat Wintergenuss",
       "emoji": "🛒",
@@ -5231,6 +5332,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-allioli",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7195463/27958666-30_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "蒜味蛋黄酱",
       "de": "Chovi Allioli",
       "emoji": "🛒",
@@ -5245,6 +5347,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-melonenmix",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7822438/35601700-17_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "蜜瓜混合切块",
       "de": "Melonen-Mix",
       "emoji": "🛒",
@@ -5259,6 +5362,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-weisskohl",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8014179/31240691-19_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "切丝白卷心菜",
       "de": "Weisskohl geschnitten",
       "emoji": "🛒",
@@ -5275,6 +5379,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chickenstripes",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9531477/52754750-11_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻鸡肉条",
       "de": "Iglo Chicken Stripes",
       "emoji": "🛒",
@@ -5291,6 +5396,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rahmgemuese",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0531068/20883725-40_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻奶油蔬菜",
       "de": "Iglo Rahm-Königsgemüse",
       "emoji": "🛒",
@@ -5341,6 +5447,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pilzpfanne",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0529483/36785813-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻蘑菇蔬菜",
       "de": "Iglo Gemüse-Ideen Pilz-Pfanne",
       "emoji": "🛒",
@@ -5358,6 +5465,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-chickennuggets",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9096258/43858252-19_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻鸡块",
       "de": "Iglo Chicken Nuggets Safari",
       "emoji": "🛒",
@@ -5374,6 +5482,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-erdbeeren",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7144888/27349423-45_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻草莓",
       "de": "REWE Beste Wahl Erdbeeren",
       "emoji": "🛒",
@@ -5390,6 +5499,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-knusperente",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7883267/34648565-25_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "冷冻脆皮鸭",
       "de": "REWE Beste Wahl Knusperente",
       "emoji": "🛒",
@@ -5406,6 +5516,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-baguette",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0560929/2313200-49_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "石烤法棍",
       "de": "Ibis Steinofen-Baguette",
       "emoji": "🛒",
@@ -5422,6 +5533,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-dinkelbrot",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7565774/44278934-7_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "斯佩尔特胡萝卜面包",
       "de": "Dinkel-Karotten-Brot",
       "emoji": "🛒",
@@ -5438,6 +5550,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wasa-sesam",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8830904/36987085-29_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Wasa 芝麻全麦脆饼",
       "de": "Wasa Sesam & Vollkorn",
       "emoji": "🛒",
@@ -5454,6 +5567,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wasa-roggen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1994794/6072800-96_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Wasa 全麦黑麦脆饼",
       "de": "Wasa Vollkorn Roggen",
       "emoji": "🛒",
@@ -5487,6 +5601,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pasta",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7905005/32879874-27_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Barilla 特色意面",
       "de": "Barilla Pasta Spezialitäten Collezione oder Al Bronzo",
       "emoji": "🛒",
@@ -5503,6 +5618,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-hollandaise",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4819039/1149770-360_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "荷兰酱",
       "de": "Thomy Les Sauces Hollandaise",
       "emoji": "🛒",
@@ -5517,6 +5633,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-oliveoil",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8104730/28768542-71_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "De Cecco 橄榄油",
       "de": "De Cecco Olivenöl",
       "emoji": "🛒",
@@ -5533,6 +5650,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-thunfisch-natur",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2071371/2519210-56_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "水浸金枪鱼罐头",
       "de": "Saupiquet Thunfisch Naturale ohne Öl",
       "emoji": "🛒",
@@ -5547,6 +5665,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-heinz",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0332369/6896160-87_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Heinz 酱料",
       "de": "Heinz Sauce",
       "emoji": "🛒",
@@ -5563,6 +5682,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-knoedel",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0184730/1861810-41_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Pfanni 土豆丸子",
       "de": "Pfanni Knödel",
       "emoji": "🛒",
@@ -5577,6 +5697,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-thunfisch-oel",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8703562/35463664-25_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "橄榄油浸金枪鱼",
       "de": "Deutsche See Thunfisch in nativem Olivenöl extra",
       "emoji": "🛒",
@@ -5591,6 +5712,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-heringsfilets",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8648160/33102496-22_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "鲱鱼柳罐头",
       "de": "Appel Zarte Filets vom Hering",
       "emoji": "🛒",
@@ -5605,6 +5727,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-suesssauer",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2675781/2505550-227_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "酸甜酱",
       "de": "Ben’s Original Sauce Süss-Sauer",
       "emoji": "🛒",
@@ -5619,6 +5742,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-mayonnaise",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0401137/2084640-127_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "蛋黄酱/雷穆拉德酱",
       "de": "Thomy Delikatess Mayonnaise oder Remoulade",
       "emoji": "🛒",
@@ -5633,6 +5757,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-saladcreme",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/3719120/2989120-156_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Miracel Whip 沙拉酱",
       "de": "Miracel Whip Salatcreme Original",
       "emoji": "🛒",
@@ -5647,6 +5772,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rotkohl",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0283240/24243753-73_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "红卷心菜罐头",
       "de": "Kühne Rotkohl",
       "emoji": "🛒",
@@ -5663,6 +5789,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-deutschlaender",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7582587/3776950-60_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "德式维也纳香肠罐装",
       "de": "Meica Deutschländer Würstchen",
       "emoji": "🛒",
@@ -5679,6 +5806,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-schlemmertoepfchen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0422223/1249960-422_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "腌黄瓜小罐",
       "de": "Kühne Schlemmertöpfchen",
       "emoji": "🛒",
@@ -5695,6 +5823,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-sauerkraut",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0145629/1741210-117_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "葡萄酒酸菜",
       "de": "Hengstenberg Mildessa Mildes Weinsauerkraut",
       "emoji": "🛒",
@@ -5711,6 +5840,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-preiselbeeren",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7363862/56025183-12_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "野生蔓越莓",
       "de": "Odenwald Wild-Preiselbeeren",
       "emoji": "🛒",
@@ -5725,6 +5855,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-senf",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9085249/43809391-25_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "中辣芥末酱",
       "de": "Bautz’ner Senf mittelscharf",
       "emoji": "🛒",
@@ -5741,6 +5872,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pastasauce",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/6653723/1635920-168_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Barilla 罗勒意面酱",
       "de": "Barilla Pasta Sauce Basilico",
       "emoji": "🛒",
@@ -5755,6 +5887,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-expressreis",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8989616/40989968-124_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "即食米饭",
       "de": "Ben’s Original Express-Reis",
       "emoji": "🛒",
@@ -5771,6 +5904,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-sauerkraut2",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2163989/22387960-45_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "2分钟酸菜",
       "de": "Hengstenberg Mildessa 2 Minuten Mild feines Sauerkraut",
       "emoji": "🛒",
@@ -5787,6 +5921,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pfeffer",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7279307/28063346-39_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Tellicherry 黑胡椒",
       "de": "REWE Feine Welt Tellicherry Pfeffer",
       "emoji": "🛒",
@@ -5803,6 +5938,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-thunfisch-aufguss",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8704086/36304974-15_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "盐水金枪鱼罐头",
       "de": "Deutsche See Thunfisch in Aufguss",
       "emoji": "🛒",
@@ -5817,6 +5953,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-fond",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/1019454/7962030-165_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "高汤",
       "de": "REWE Feine Welt Fond",
       "emoji": "🛒",
@@ -5831,6 +5968,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-miniwini",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7447078/1745400-34_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "迷你香肠罐装",
       "de": "Meica Mini Wini",
       "emoji": "🛒",
@@ -5847,6 +5985,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-birnenbaellchen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9087455/43612212-28_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "梨球罐头",
       "de": "REWE Feine Welt Birnenbällchen",
       "emoji": "🛒",
@@ -5861,6 +6000,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-feigensenf",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/2850259/25367382-68_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "无花果芥末酱",
       "de": "REWE Feine Welt Feigen-Senfsauce",
       "emoji": "🛒",
@@ -5877,6 +6017,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-wildpreiselbeeren",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9056800/40082670-18_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "香草野生蔓越莓",
       "de": "REWE Feine Welt Wildpreiselbeeren mit Bourbon Vanille",
       "emoji": "🛒",
@@ -5891,6 +6032,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-trueffeloel",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7075794/28063377-68_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "松露油",
       "de": "REWE Feine Welt Trüffelöl",
       "emoji": "🛒",
@@ -5905,6 +6047,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-saft",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/7826260/57264067-14_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Valensina 果汁",
       "de": "Valensina Saft",
       "emoji": "🛒",
@@ -5919,6 +6062,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-rotbaeckchen",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0331671/1661850-19_digital-image.png?impolicy=s-offers&imwidth=400",
       "n": "Rotbäckchen 果汁",
       "de": "Rotbäckchen",
       "emoji": "🛒",
