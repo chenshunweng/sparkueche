@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-13 · 修复新一期优惠 legacy 产品图不显示
+
+- 改了什么：`index.html` 的 `assumePhoto` 改为按商品 `legacyPhoto` 标记加载 `assets/products/{id}.txt`（内嵌旧一期数据仍走原 LEGACY_PHOTO_IDS 名单）；`weekly-offers.js?v=` 版本串更新为 `20261214-photo-fix` 防缓存混版。
+- 为什么改：2026-12-14 一期上线后，8 条带 legacyPhoto 的商品（salmon、smokedsalmon、oliveoil、mozzarella、salt、turkey、spaetzle、milk）因门控 `data===initialData` 全部显示 emoji 占位；其余 363 条无图数据本轮未动，待图片采集。
+- 怎么改：基于最新 main `795ccf8` 定点修改一处条件。
+- 如何验证：`node tools/check-offers.mjs` 与 `node tools/check-i18n.mjs` 全绿；合并后线上验证 8 条 txt 可达且首页含新条件。
+
 ## 2026-12-12 · 协作规则
 
 更新 AGENTS.md，明确项目约束、发布检查和验证记录，减少重复工作。对照原维护要求检查文档，未修改业务代码，未做线上功能测试。
