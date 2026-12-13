@@ -25,6 +25,23 @@
 - 怎么改：基于最新 main `af02e32`；与在开的优惠 PR #13（weekly-offers.js + index 版本号一行）无重叠文件段，页脚改动与版本号行互不冲突；CHANGELOG 顶部条目如与 PR #13 冲突，合并时保留两条。
 - 如何验证：本地 HTTP 首页与 datenschutz 200；`tools/check-i18n.mjs` 结果见 PR。未验证：合并后线上页脚与双语切换（合并后复查）。
 
+## 2026-12-12 · 每周优惠更新：2026-12-14 至 2026-12-19（三家 371 条）
+
+基于 main `af02e32`（PR #12 合并后）复核后组装。Lidl 101 条（常备 7 条按用户 2026-12-12 拍板下架，只留本周促销）与 EDEKA 120 条沿用 2026-12-11 已提取并校验的草稿，REWE Müllerstr. 141 于 2026-12-12 提取下周（商品卡标注 14.12.–19.12.）150 条（另有 2 条无售价、Maggi 蔬菜高汤无净重、Ostmann 调味品种未标明，均跳过未猜）。三家合计 371 条，`checkedAt=2026-12-12`。
+
+### 改了什么 / 为什么 / 怎么改
+
+- `weekly-offers.js` 整期替换为 2026-12-14–19：markets 三家同步更新 `source` 与 `flyer`（Lidl 用稳定总页、REWE/EDEKA 用门店优惠页）与 `checkedAt`；价格均为欧分整数，会员价填 `plusPrice`，按公斤/100g 计价用 `variable:true`，液体与按个计价用 `qty` 字符串。REWE 本期无单独 App 会员价（仅 Bonus 返额，未编码为会员价）。
+- 商品图审计：Lidl 中 8 条复用已有 `assets/products/{id}.txt`（salmon、smokedsalmon、oliveoil、mozzarella、salt、turkey、spaetzle、milk）；其余 93 条无确切图源，删除 `legacyPhoto` 走 emoji 兜底，避免 fetch 不存在的 txt。未内联任何 base64，`assets/bv-covers.js` 未动。
+- `index.html` 仅 bump `weekly-offers.js?v=20261209-review` → `weekly-offers.js?v=20261214` 防 GitHub Pages 缓存混版，无文案改动。
+- 菜谱页「本期优惠匹配」块：2026-12-12 晚补跑完成——389 个菜谱页全部按本期 371 条重生成（301 页有匹配优惠、88 页暂无匹配），周标签更新为 12月14日–12月19日、复核于 2026-12-12；生成方式同 PR #4（菜谱食材 key 对新一期商品匹配、含替代标注），仅替换优惠块，封面/分类/CTA 不变。补跑前先把最新 main `b85146c`（法务页 PR #14/#15/#16 与协作规则）合并进本分支并解决 CHANGELOG 冲突，`index.html` 自动合并同时保留法务页脚与 `?v=20261214`。
+
+### 如何验证
+
+- 数据校验（等价复刻 `tools/check-offers.mjs` 逻辑并加严）：id 无重复、价格/会员价为正整数、日期在 2026-12-14–19 内、分类合法、ingredientKeys 均为已知 key、qty 为字符串、flyer 为 https 且域名与超市匹配、legacyPhoto 均有对应 txt——全部通过（371 条）；2026-12-12 推送前实跑仓库 tools/check-offers.mjs 与 tools/check-i18n.mjs 均全绿。
+- `tools/check-i18n.mjs` 与 `tools/check-offers.mjs`：2026-12-12 补跑菜谱块后在合并最新 main 的工作树上实跑，两道校验均全绿（见 PR 描述）。
+- 待用户拍板：Lidl 香蕉计价单位等（常备 7 条已按用户拍板下架）、EDEKA 酸菜克数、四种浆果合并条目、Minus L 三条重叠，详见 PR 描述。
+
 ## 2026-12-11 · 首屏加载速度优化：1.87 MB 内联图片外置、整页隐藏解除、计算索引化
 
 基于 main `4ccc5c8`（PR #11 合并后）。用户反馈 SparKüche 打开时一开始非常慢。根因量化后确认：`index.html` 1,873,999 字节中约 1.55 MB 是内联 base64 图片（`<template id="legacyProductPhotos">` 里 70 张商品图约 1.2 MB + 脚本 `covers` 对象里 14 张 B 站封面约 340 KB），且首行 `html[data-booting] body{visibility:hidden}` 让整页在全部脚本跑完前不可见，首屏被全量下载+解析卡住。优惠数据与价格数值未改动。
