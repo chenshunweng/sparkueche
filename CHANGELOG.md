@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-13 · 开源通用图补齐 Lidl/EDEKA 无图商品（owner 拍板）
+
+- 改了什么：`weekly-offers.js` 为 Lidl 93 条 + EDEKA 120 条无图商品填入 Wikimedia Commons 开源通用食材图 `photo`（CC0/CC BY/CC BY-SA/Public domain，不冒充品牌包装）；逐张来源、作者与许可记录在 `assets/open-image-credits.json`，首页页脚加署名说明与链接；`weekly-offers.js?v=` 更新为 `20261214-open-images`。图片覆盖率由 158/371 升至 371/371。
+- 为什么改：EDEKA 官方图因条款 §2/§5 已撤（PR #22），Lidl 宣传册裁图同类无授权；owner 拍板用开源图库替代，避免整站 emoji 占位。
+- 怎么改：基于最新 main `1232431`，按品类/食材词匹配 Commons 通用图，只填 photo，未动价格/规格/品名；REWE 150 条官方图与 Lidl 8 条 legacy 图未动。
+- 如何验证：`node tools/check-offers.mjs` 与 `node tools/check-i18n.mjs` 全绿；合并后线上验证 photo 字段、版本串与署名链接。
+
 ## 2026-12-13 · 撤下 EDEKA 官方图并改人工录入（owner 选 B）
 
 - 改了什么：`weekly-offers.js` 撤下 89 条 EDEKA 官方 CDN 图片 `photo`（offer-images.api.edeka），保留本期商品与价格数据作为人工录入过渡；`weekly-offers.js?v=` 更新为 `20261214-edeka-photo-removed`。图片覆盖率由 247/371 降至 158/371（42.6%），低于过半门槛，不报就绪。

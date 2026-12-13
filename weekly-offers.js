@@ -42,7 +42,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "butter",
@@ -59,7 +60,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "sahnejoghurt",
@@ -75,7 +77,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/500px-Joghurt.jpg"
     },
     {
       "id": "whippingcream",
@@ -92,7 +95,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/And_some_whipped_cream_%284315201282%29.jpg/500px-And_some_whipped_cream_%284315201282%29.jpg"
     },
     {
       "id": "rama",
@@ -106,7 +110,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "patros",
@@ -123,7 +128,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Feta_Greece_2.jpg/500px-Feta_Greece_2.jpg"
     },
     {
       "id": "barillapesto",
@@ -139,7 +145,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ingredienti_per_il_pesto_Genovese_%28Ingridients_for_Pesto_Genovese%29.jpg/500px-Ingredienti_per_il_pesto_Genovese_%28Ingridients_for_Pesto_Genovese%29.jpg"
     },
     {
       "id": "geramont",
@@ -153,7 +160,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "deutschlaender",
@@ -169,7 +177,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "heinzsauce",
@@ -185,7 +194,8 @@ window.SPARK_WEEKLY = {
       "market": "Lidl",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "220 ml"
+      "qty": "220 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "babybel",
@@ -201,7 +211,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "barillasauce",
@@ -215,7 +226,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "gutfriedchicken",
@@ -229,7 +241,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Raw_chicken_slices.jpg/500px-Raw_chicken_slices.jpg"
     },
     {
       "id": "obazda",
@@ -243,7 +256,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "baguette",
@@ -259,7 +273,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "buttercroissant",
@@ -274,7 +289,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Croissants_au_beurre_%2818953292873%29.jpg/500px-Croissants_au_beurre_%2818953292873%29.jpg"
     },
     {
       "id": "wienerlecroissant",
@@ -289,7 +305,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Croissants_au_beurre_%2818953292873%29.jpg/500px-Croissants_au_beurre_%2818953292873%29.jpg"
     },
     {
       "id": "weltmeister",
@@ -305,7 +322,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "beefmince",
@@ -321,7 +339,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ground_beef_USDA.jpg/500px-Ground_beef_USDA.jpg"
     },
     {
       "id": "salmon",
@@ -356,7 +375,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Steak_Tartare_in_Dresden.jpg/500px-Steak_Tartare_in_Dresden.jpg"
     },
     {
       "id": "chickenwings",
@@ -373,7 +393,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Raw_chicken_slices.jpg/500px-Raw_chicken_slices.jpg"
     },
     {
       "id": "chickenbreast",
@@ -389,7 +410,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Raw_chicken_slices.jpg/500px-Raw_chicken_slices.jpg"
     },
     {
       "id": "porkbelly",
@@ -406,7 +428,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sliced_pork_belly_-_Bo_Ssam_Boiled_Pork_Belly_-_Sydney_Madang_Restaurant_AUD27_small.jpg/500px-Sliced_pork_belly_-_Bo_Ssam_Boiled_Pork_Belly_-_Sydney_Madang_Restaurant_AUD27_small.jpg"
     },
     {
       "id": "bratwurst",
@@ -423,7 +446,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "wholelobster",
@@ -439,7 +463,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg/500px-Stacks_of_lobster_traps_in_Norra_Grundsund_7.jpg"
     },
     {
       "id": "zander",
@@ -455,7 +480,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pan-fried_white_fish_fillet_with_vegetables.jpg/500px-Pan-fried_white_fish_fillet_with_vegetables.jpg"
     },
     {
       "id": "caviar",
@@ -469,7 +495,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Caviar_spoons.jpg/500px-Caviar_spoons.jpg"
     },
     {
       "id": "wildsalmon",
@@ -485,7 +512,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "smokedtrout",
@@ -499,7 +527,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "whitetiger",
@@ -515,7 +544,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "shellshrimp",
@@ -531,7 +561,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "rotgarnelen",
@@ -548,7 +579,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "smokedsalmon",
@@ -581,7 +613,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "hotsmokedsalmon",
@@ -597,7 +630,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "octopus",
@@ -611,7 +645,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Octopus_vulgaris_Merculiano.jpg/500px-Octopus_vulgaris_Merculiano.jpg"
     },
     {
       "id": "wholegoose",
@@ -625,7 +660,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Laoling_%22JiaoXiangMei%22_Roast_goose%28KaoE%29.jpg/500px-Laoling_%22JiaoXiangMei%22_Roast_goose%28KaoE%29.jpg"
     },
     {
       "id": "venison",
@@ -640,7 +676,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chop_neck_meat_of_venison-01.jpg/500px-Chop_neck_meat_of_venison-01.jpg"
     },
     {
       "id": "chickenlegs",
@@ -656,7 +693,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Raw_chicken_slices.jpg/500px-Raw_chicken_slices.jpg"
     },
     {
       "id": "lambfilet",
@@ -673,7 +711,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Raw_lamb_cutlets_with_shredded_ginger_and_rosemary.jpg/500px-Raw_lamb_cutlets_with_shredded_ginger_and_rosemary.jpg"
     },
     {
       "id": "vealkotelett",
@@ -690,7 +729,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MIN_Rungis_viandes_de_boucherie_veau.jpg/500px-MIN_Rungis_viandes_de_boucherie_veau.jpg"
     },
     {
       "id": "prinzessbohnen",
@@ -706,7 +746,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Four_Different_Varieties_of_Green_Beans_%28Phaseolus_vulgaris%29.jpg/500px-Four_Different_Varieties_of_Green_Beans_%28Phaseolus_vulgaris%29.jpg"
     },
     {
       "id": "frozenveg",
@@ -722,7 +763,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Frozen_Vegetables.jpg/500px-Frozen_Vegetables.jpg"
     },
     {
       "id": "cheeseplatte",
@@ -736,7 +778,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "gourmetcheese",
@@ -750,7 +793,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "racletteplatte",
@@ -766,7 +810,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Raclette_20090716_180126.jpg/500px-Raclette_20090716_180126.jpg"
     },
     {
       "id": "raclette",
@@ -782,7 +827,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Raclette_20090716_180126.jpg/500px-Raclette_20090716_180126.jpg"
     },
     {
       "id": "fondue",
@@ -796,7 +842,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Full_cheese_fondue_set_-_in_Switzerland.JPG/500px-Full_cheese_fondue_set_-_in_Switzerland.JPG"
     },
     {
       "id": "tetedemoine",
@@ -810,7 +857,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "salami",
@@ -824,7 +872,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg/500px-%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg"
     },
     {
       "id": "leberpastete",
@@ -838,7 +887,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Liverwurst_02.jpg/500px-Liverwurst_02.jpg"
     },
     {
       "id": "salzvariationen",
@@ -854,7 +904,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Marakkanam_Salt_Pans.JPG/500px-Marakkanam_Salt_Pans.JPG"
     },
     {
       "id": "saucenbox",
@@ -868,7 +919,8 @@ window.SPARK_WEEKLY = {
       "market": "Lidl",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "5 × 130 ml"
+      "qty": "5 × 130 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "pumpkinoil",
@@ -884,7 +936,8 @@ window.SPARK_WEEKLY = {
       "market": "Lidl",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "250 ml"
+      "qty": "250 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flat_toothed_salad_oil_bottle_filter.jpg/500px-Flat_toothed_salad_oil_bottle_filter.jpg"
     },
     {
       "id": "oliveoil",
@@ -915,7 +968,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Orange_002_2014_03_19.jpg/500px-Orange_002_2014_03_19.jpg"
     },
     {
       "id": "ajvar",
@@ -929,7 +983,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "olives",
@@ -943,7 +998,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Air_Olive_1.JPG/500px-Air_Olive_1.JPG"
     },
     {
       "id": "salumi",
@@ -957,7 +1013,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg/500px-%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg"
     },
     {
       "id": "burrata",
@@ -973,7 +1030,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Burrata2.jpg/500px-Burrata2.jpg"
     },
     {
       "id": "ovenkaese",
@@ -989,7 +1047,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "mozzarella",
@@ -1023,7 +1082,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Cheese_salad_roll_at_The_Original_Tea_Hut_at_High_Beach%2C_Essex%2C_England_02_higher_dynamic_range.jpg/500px-Cheese_salad_roll_at_The_Original_Tea_Hut_at_High_Beach%2C_Essex%2C_England_02_higher_dynamic_range.jpg"
     },
     {
       "id": "gorgonzola",
@@ -1039,7 +1099,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Two_eggs_with_blue_cheese_on_a_plate.jpg/500px-Two_eggs_with_blue_cheese_on_a_plate.jpg"
     },
     {
       "id": "backkaese",
@@ -1056,7 +1117,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "goatcheese",
@@ -1072,7 +1134,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Goat_cheese_with_thymus.JPG/500px-Goat_cheese_with_thymus.JPG"
     },
     {
       "id": "frischkaese",
@@ -1086,7 +1149,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Composition_of_cream_cheese_-_Sugarologie.png/500px-Composition_of_cream_cheese_-_Sugarologie.png"
     },
     {
       "id": "kaesescheiben",
@@ -1102,7 +1166,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "schmelzkaese",
@@ -1119,7 +1184,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "biolandkaese",
@@ -1136,7 +1202,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "milbonakaese",
@@ -1153,7 +1220,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "kashkaval",
@@ -1169,7 +1237,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Kashkaval_Albania.jpg/500px-Kashkaval_Albania.jpg"
     },
     {
       "id": "salmontrio",
@@ -1185,7 +1254,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "salmonspecial",
@@ -1201,7 +1271,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "camembert",
@@ -1215,7 +1286,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Milk_bottle_and_two_doughnuts.jpg/500px-Milk_bottle_and_two_doughnuts.jpg"
     },
     {
       "id": "sansibaroliven",
@@ -1229,7 +1301,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Air_Olive_1.JPG/500px-Air_Olive_1.JPG"
     },
     {
       "id": "tapasgarnelen",
@@ -1245,7 +1318,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "truffle",
@@ -1259,7 +1333,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Truffle_4.jpg/500px-Truffle_4.jpg"
     },
     {
       "id": "salt",
@@ -1290,7 +1365,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "turkey",
@@ -1323,7 +1399,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Raw_pork_skin.jpg/500px-Raw_pork_skin.jpg"
     },
     {
       "id": "rabbit",
@@ -1338,7 +1415,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Lapin_blanc.jpg/500px-Lapin_blanc.jpg"
     },
     {
       "id": "seelachs",
@@ -1354,7 +1432,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "basmati",
@@ -1370,7 +1449,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Grano_de_arroz_basmati_integral%2C_2020-06-12%2C_DD_01-11_FS.jpg/500px-Grano_de_arroz_basmati_integral%2C_2020-06-12%2C_DD_01-11_FS.jpg"
     },
     {
       "id": "bruehe",
@@ -1384,7 +1464,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Maggi_Bouillon_gras_bo%C3%AEte_fer_de_112_%C3%A9tuis_-_Maggi_France_-.jpg/500px-Maggi_Bouillon_gras_bo%C3%AEte_fer_de_112_%C3%A9tuis_-_Maggi_France_-.jpg"
     },
     {
       "id": "biooliveoil",
@@ -1400,7 +1481,8 @@ window.SPARK_WEEKLY = {
       "market": "Lidl",
       "start": "2026-12-17",
       "end": "2026-12-19",
-      "qty": "750 ml"
+      "qty": "750 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Air_Olive_1.JPG/500px-Air_Olive_1.JPG"
     },
     {
       "id": "fischstaebchen",
@@ -1416,7 +1498,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pan-fried_white_fish_fillet_with_vegetables.jpg/500px-Pan-fried_white_fish_fillet_with_vegetables.jpg"
     },
     {
       "id": "muelleryogurt",
@@ -1430,7 +1513,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/500px-Joghurt.jpg"
     },
     {
       "id": "ranapasta",
@@ -1446,7 +1530,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "gruenlaender",
@@ -1462,7 +1547,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "maggifix",
@@ -1477,7 +1563,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Khmeli_suneli_%28Georgian_spice_mix%29_of_Leis_brand.jpg/500px-Khmeli_suneli_%28Georgian_spice_mix%29_of_Leis_brand.jpg"
     },
     {
       "id": "rapsoel",
@@ -1494,7 +1581,8 @@ window.SPARK_WEEKLY = {
       "market": "Lidl",
       "start": "2026-12-17",
       "end": "2026-12-19",
-      "qty": "1 L"
+      "qty": "1 L",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flat_toothed_salad_oil_bottle_filter.jpg/500px-Flat_toothed_salad_oil_bottle_filter.jpg"
     },
     {
       "id": "philadelphia",
@@ -1508,7 +1596,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Composition_of_cream_cheese_-_Sugarologie.png/500px-Composition_of_cream_cheese_-_Sugarologie.png"
     },
     {
       "id": "miniwuerstchen",
@@ -1524,7 +1613,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "spaetzle",
@@ -1556,7 +1646,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Liverwurst_02.jpg/500px-Liverwurst_02.jpg"
     },
     {
       "id": "activia",
@@ -1570,7 +1661,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "Lidl",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/500px-Joghurt.jpg"
     },
     {
       "id": "turkeyroll",
@@ -1586,7 +1678,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "Lidl",
       "start": "2026-12-18",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Smoked_Turkey_meat_01.jpg/500px-Smoked_Turkey_meat_01.jpg"
     },
     {
       "id": "milk",
@@ -1618,7 +1711,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-venison",
@@ -1633,7 +1727,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Chop_neck_meat_of_venison-01.jpg/500px-Chop_neck_meat_of_venison-01.jpg"
     },
     {
       "id": "edeka-roulade",
@@ -1649,7 +1744,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DoughnDolce_Beef_Sandwich.jpg/500px-DoughnDolce_Beef_Sandwich.jpg"
     },
     {
       "id": "edeka-schinkengulasch",
@@ -1665,7 +1761,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-schnitzel",
@@ -1683,7 +1780,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Raw_pork_skin.jpg/500px-Raw_pork_skin.jpg"
     },
     {
       "id": "edeka-haxe",
@@ -1697,7 +1795,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Raw_pork_skin.jpg/500px-Raw_pork_skin.jpg"
     },
     {
       "id": "edeka-beeffilet",
@@ -1715,7 +1814,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Steak_Tartare_in_Dresden.jpg/500px-Steak_Tartare_in_Dresden.jpg"
     },
     {
       "id": "edeka-vealcheek",
@@ -1732,7 +1832,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/MIN_Rungis_viandes_de_boucherie_veau.jpg/500px-MIN_Rungis_viandes_de_boucherie_veau.jpg"
     },
     {
       "id": "edeka-beinscheibe",
@@ -1749,7 +1850,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DoughnDolce_Beef_Sandwich.jpg/500px-DoughnDolce_Beef_Sandwich.jpg"
     },
     {
       "id": "edeka-lambleg",
@@ -1767,7 +1869,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Raw_lamb_cutlets_with_shredded_ginger_and_rosemary.jpg/500px-Raw_lamb_cutlets_with_shredded_ginger_and_rosemary.jpg"
     },
     {
       "id": "edeka-fruehstueck",
@@ -1781,7 +1884,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-kohlroulade",
@@ -1795,7 +1899,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DoughnDolce_Beef_Sandwich.jpg/500px-DoughnDolce_Beef_Sandwich.jpg"
     },
     {
       "id": "edeka-bratwurst",
@@ -1812,7 +1917,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "edeka-parma",
@@ -1829,7 +1935,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-ham",
@@ -1847,7 +1954,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-hartwurst",
@@ -1862,7 +1970,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg/500px-%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg"
     },
     {
       "id": "edeka-pastete",
@@ -1877,7 +1986,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Liverwurst_02.jpg/500px-Liverwurst_02.jpg"
     },
     {
       "id": "edeka-gefluegelwurst",
@@ -1894,7 +2004,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hmong_sausage_spicy_at_Como_Meats_Hmongtown_Marketplace.jpg/500px-Hmong_sausage_spicy_at_Como_Meats_Hmongtown_Marketplace.jpg"
     },
     {
       "id": "edeka-aspik",
@@ -1909,7 +2020,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-serrano",
@@ -1925,7 +2037,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-leberwurst",
@@ -1939,7 +2052,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Liverwurst_02.jpg/500px-Liverwurst_02.jpg"
     },
     {
       "id": "edeka-bacon",
@@ -1953,7 +2067,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-salami",
@@ -1967,7 +2082,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg/500px-%D0%A2%D1%80%D0%B0%D0%B4%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%B0%D0%BB%D0%BD%D0%BE_%D1%81%D0%B5%D1%80%D0%B2%D0%B8%D1%80%D0%B0%D0%BD_%D0%B0%D1%98%D0%B2%D0%B0%D1%80.jpg"
     },
     {
       "id": "edeka-sausage",
@@ -1983,7 +2099,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "edeka-deutschlaender",
@@ -1999,7 +2116,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Sausage_making-H-5-edited2.jpg/500px-Sausage_making-H-5-edited2.jpg"
     },
     {
       "id": "edeka-parmaschinken",
@@ -2015,7 +2133,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-beefcounter",
@@ -2034,7 +2153,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/DoughnDolce_Beef_Sandwich.jpg/500px-DoughnDolce_Beef_Sandwich.jpg"
     },
     {
       "id": "edeka-schinkenwuerfel",
@@ -2050,7 +2170,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-veganmeat",
@@ -2067,7 +2188,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-like",
@@ -2082,7 +2204,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Broil_is_my_favorite_cut_to_cook_on_the_grill-_it_comes_off_juicy%2C_and_leftovers_are_yummy_cold._%289014143888%29.jpg/500px-London_Broil_is_my_favorite_cut_to_cook_on_the_grill-_it_comes_off_juicy%2C_and_leftovers_are_yummy_cold._%289014143888%29.jpg"
     },
     {
       "id": "edeka-chicken",
@@ -2100,7 +2223,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Raw_chicken_slices.jpg/500px-Raw_chicken_slices.jpg"
     },
     {
       "id": "edeka-wings",
@@ -2117,7 +2241,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Buffalo_Burgers_Buffalo_Chicken_Wings_%2836082467922%29.jpg/500px-Buffalo_Burgers_Buffalo_Chicken_Wings_%2836082467922%29.jpg"
     },
     {
       "id": "edeka-duck",
@@ -2134,7 +2259,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Chicken_Egg_without_Eggshell_5859.jpg/500px-Chicken_Egg_without_Eggshell_5859.jpg"
     },
     {
       "id": "edeka-rotbarsch",
@@ -2152,7 +2278,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Pan-fried_white_fish_fillet_with_vegetables.jpg/500px-Pan-fried_white_fish_fillet_with_vegetables.jpg"
     },
     {
       "id": "edeka-makrele",
@@ -2167,7 +2294,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Maquereaux_etal.jpg/500px-Maquereaux_etal.jpg"
     },
     {
       "id": "edeka-garnelen",
@@ -2184,7 +2312,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "edeka-salmonfilet",
@@ -2200,7 +2329,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "edeka-hering",
@@ -2215,7 +2345,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/American_Herring_Gull_with_dead_fish%2C_New_York_%2864436%29.jpg/500px-American_Herring_Gull_with_dead_fish%2C_New_York_%2864436%29.jpg"
     },
     {
       "id": "edeka-lachscarpaccio",
@@ -2229,7 +2360,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Orange_002_2014_03_19.jpg/500px-Orange_002_2014_03_19.jpg"
     },
     {
       "id": "edeka-prawns",
@@ -2246,7 +2378,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg/500px-A_heap_of_shrimp_shells_on_a_plate_in_Tuntorp_1.jpg"
     },
     {
       "id": "edeka-costasalmon",
@@ -2262,7 +2395,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-19",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Grilled_plated_salmon_fillet_%28cropped%29.jpg/500px-Grilled_plated_salmon_fillet_%28cropped%29.jpg"
     },
     {
       "id": "edeka-cabbage",
@@ -2280,7 +2414,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pieris_brassicae_auf_Centaurea_jacea_01.jpg/500px-Pieris_brassicae_auf_Centaurea_jacea_01.jpg"
     },
     {
       "id": "edeka-tomato",
@@ -2296,7 +2431,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tomato_plant_2026_G2.jpg/500px-Tomato_plant_2026_G2.jpg"
     },
     {
       "id": "edeka-basilikum",
@@ -2310,7 +2446,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ocimum_Basilicum_leaf_lighted_by_the_left.jpg/500px-Ocimum_Basilicum_leaf_lighted_by_the_left.jpg"
     },
     {
       "id": "edeka-cucumber",
@@ -2327,7 +2464,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cucumber_in_jaffna.JPG/500px-Cucumber_in_jaffna.JPG"
     },
     {
       "id": "edeka-endivie",
@@ -2343,7 +2481,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lactuca_sativa_%27Ashbrook%27.jpg/500px-Lactuca_sativa_%27Ashbrook%27.jpg"
     },
     {
       "id": "edeka-schalotten",
@@ -2359,7 +2498,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/500px-Mixed_onions.jpg"
     },
     {
       "id": "edeka-mushroom",
@@ -2375,7 +2515,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Glazed_Christmas_ham_with_orange_slices_1.jpg/500px-Glazed_Christmas_ham_with_orange_slices_1.jpg"
     },
     {
       "id": "edeka-onion",
@@ -2391,7 +2532,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Mixed_onions.jpg/500px-Mixed_onions.jpg"
     },
     {
       "id": "edeka-eisberg",
@@ -2407,7 +2549,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Lactuca_sativa_%27Ashbrook%27.jpg/500px-Lactuca_sativa_%27Ashbrook%27.jpg"
     },
     {
       "id": "edeka-potato",
@@ -2423,7 +2566,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Raclette_20090716_180126.jpg/500px-Raclette_20090716_180126.jpg"
     },
     {
       "id": "edeka-sauerkraut",
@@ -2439,7 +2583,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pieris_brassicae_auf_Centaurea_jacea_01.jpg/500px-Pieris_brassicae_auf_Centaurea_jacea_01.jpg"
     },
     {
       "id": "edeka-kraeuter",
@@ -2453,7 +2598,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fresh_Herbs_%28Unsplash%29.jpg/500px-Fresh_Herbs_%28Unsplash%29.jpg"
     },
     {
       "id": "edeka-koriander",
@@ -2467,7 +2613,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Fresh_Herbs_%28Unsplash%29.jpg/500px-Fresh_Herbs_%28Unsplash%29.jpg"
     },
     {
       "id": "edeka-frostaveg",
@@ -2483,7 +2630,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Frozen_Vegetables.jpg/500px-Frozen_Vegetables.jpg"
     },
     {
       "id": "edeka-apfelrotkohl",
@@ -2497,7 +2645,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Pieris_brassicae_auf_Centaurea_jacea_01.jpg/500px-Pieris_brassicae_auf_Centaurea_jacea_01.jpg"
     },
     {
       "id": "edeka-roesti",
@@ -2513,7 +2662,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Potato_flowers_2016_G1.jpg/500px-Potato_flowers_2016_G1.jpg"
     },
     {
       "id": "edeka-mccain",
@@ -2530,7 +2680,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Potato_flowers_2016_G1.jpg/500px-Potato_flowers_2016_G1.jpg"
     },
     {
       "id": "edeka-kroketten",
@@ -2546,7 +2697,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Potato_flowers_2016_G1.jpg/500px-Potato_flowers_2016_G1.jpg"
     },
     {
       "id": "edeka-reibekuchen",
@@ -2562,7 +2714,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Potato_flowers_2016_G1.jpg/500px-Potato_flowers_2016_G1.jpg"
     },
     {
       "id": "edeka-mandarin",
@@ -2579,7 +2732,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Clementines_%2801014%29s.jpg/500px-Clementines_%2801014%29s.jpg"
     },
     {
       "id": "edeka-grapes",
@@ -2593,7 +2747,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Grapes%2C_Dry_Creek_Valley-7705.jpg/500px-Grapes%2C_Dry_Creek_Valley-7705.jpg"
     },
     {
       "id": "edeka-orange",
@@ -2610,7 +2765,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/500px-Oranges_-_whole-halved-segment.jpg"
     },
     {
       "id": "edeka-berries",
@@ -2630,7 +2786,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mixed_berries_with_sour_cream_and_brown_sugar.jpg/500px-Mixed_berries_with_sour_cream_and_brown_sugar.jpg"
     },
     {
       "id": "edeka-kiwi",
@@ -2646,7 +2803,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg/500px-Kiwi_%28Actinidia_chinensis%29_1_Luc_Viatour.jpg"
     },
     {
       "id": "edeka-avocado",
@@ -2660,7 +2818,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Avocado_Hass_-_single_and_halved.jpg/500px-Avocado_Hass_-_single_and_halved.jpg"
     },
     {
       "id": "edeka-mango",
@@ -2676,7 +2835,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/500px-Mangos_-_single_and_halved.jpg"
     },
     {
       "id": "edeka-banana",
@@ -2693,7 +2853,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Cavendish_banana_from_Maracaibo.jpg/500px-Cavendish_banana_from_Maracaibo.jpg"
     },
     {
       "id": "edeka-lemon",
@@ -2709,7 +2870,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lemon.jpg/500px-Lemon.jpg"
     },
     {
       "id": "edeka-mandarinen",
@@ -2725,7 +2887,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Clementines_%2801014%29s.jpg/500px-Clementines_%2801014%29s.jpg"
     },
     {
       "id": "edeka-frozenraspberry",
@@ -2741,7 +2904,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Raspberries_%28Rubus_Idaeus%29.jpg/500px-Raspberries_%28Rubus_Idaeus%29.jpg"
     },
     {
       "id": "edeka-milram",
@@ -2758,7 +2922,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "edeka-maxx",
@@ -2775,7 +2940,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "edeka-gruyere",
@@ -2792,7 +2958,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Gruyere_suisse_meules_MIN_Rungis.jpg/500px-Gruyere_suisse_meules_MIN_Rungis.jpg"
     },
     {
       "id": "edeka-gouda",
@@ -2810,7 +2977,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Winterswijk_%28NL%29%2C_Wochenmarkt_--_2024_--_4337.jpg/500px-Winterswijk_%28NL%29%2C_Wochenmarkt_--_2024_--_4337.jpg"
     },
     {
       "id": "edeka-trueffelbrie",
@@ -2825,7 +2993,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blue_brie_cheese_and_Manchego.jpg/500px-Blue_brie_cheese_and_Manchego.jpg"
     },
     {
       "id": "edeka-ortolan",
@@ -2840,7 +3009,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "edeka-burrata",
@@ -2857,7 +3027,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Burrata2.jpg/500px-Burrata2.jpg"
     },
     {
       "id": "edeka-camembert",
@@ -2871,7 +3042,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/1.Camembert_cheese_made_in_Vietnam%2C_Dalat_region_%282022%29.jpg/500px-1.Camembert_cheese_made_in_Vietnam%2C_Dalat_region_%282022%29.jpg"
     },
     {
       "id": "edeka-bergader",
@@ -2888,7 +3060,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Two_eggs_with_blue_cheese_on_a_plate.jpg/500px-Two_eggs_with_blue_cheese_on_a_plate.jpg"
     },
     {
       "id": "edeka-granapadano",
@@ -2904,7 +3077,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Parmigiano_Reggiano_meules_MIN_Rungis.jpg/500px-Parmigiano_Reggiano_meules_MIN_Rungis.jpg"
     },
     {
       "id": "edeka-tetedemoine",
@@ -2918,7 +3092,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg/500px-Belper_M%C3%BCrggel_B%2C_WikiCheese_Lausanne.jpg"
     },
     {
       "id": "edeka-parmigiano",
@@ -2934,7 +3109,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Parmigiano_Reggiano_meules_MIN_Rungis.jpg/500px-Parmigiano_Reggiano_meules_MIN_Rungis.jpg"
     },
     {
       "id": "edeka-brie",
@@ -2949,7 +3125,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Blue_brie_cheese_and_Manchego.jpg/500px-Blue_brie_cheese_and_Manchego.jpg"
     },
     {
       "id": "edeka-philadelphia",
@@ -2963,7 +3140,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Composition_of_cream_cheese_-_Sugarologie.png/500px-Composition_of_cream_cheese_-_Sugarologie.png"
     },
     {
       "id": "edeka-laetta",
@@ -2977,7 +3155,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-butter",
@@ -2993,7 +3172,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-herbbutter",
@@ -3009,7 +3189,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-trueffelbutter",
@@ -3025,7 +3206,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-kaergarden",
@@ -3042,7 +3224,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-cream",
@@ -3058,7 +3241,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "500 ml"
+      "qty": "500 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/And_some_whipped_cream_%284315201282%29.jpg/500px-And_some_whipped_cream_%284315201282%29.jpg"
     },
     {
       "id": "edeka-schlagrahm",
@@ -3074,7 +3258,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-19",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/And_some_whipped_cream_%284315201282%29.jpg/500px-And_some_whipped_cream_%284315201282%29.jpg"
     },
     {
       "id": "edeka-baerenmarke",
@@ -3091,7 +3276,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "1 L"
+      "qty": "1 L",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Milk_bottle_and_two_doughnuts.jpg/500px-Milk_bottle_and_two_doughnuts.jpg"
     },
     {
       "id": "edeka-almighurt",
@@ -3106,7 +3292,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Joghurt.jpg/500px-Joghurt.jpg"
     },
     {
       "id": "edeka-minusl",
@@ -3122,7 +3309,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "1 L"
+      "qty": "1 L",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Milk_bottle_and_two_doughnuts.jpg/500px-Milk_bottle_and_two_doughnuts.jpg"
     },
     {
       "id": "edeka-milk",
@@ -3138,7 +3326,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "1 L"
+      "qty": "1 L",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Milk_bottle_and_two_doughnuts.jpg/500px-Milk_bottle_and_two_doughnuts.jpg"
     },
     {
       "id": "edeka-minusl-h",
@@ -3154,7 +3343,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "1 L"
+      "qty": "1 L",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Milk_bottle_and_two_doughnuts.jpg/500px-Milk_bottle_and_two_doughnuts.jpg"
     },
     {
       "id": "edeka-barillapasta",
@@ -3171,7 +3361,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "edeka-lasagne",
@@ -3188,7 +3379,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "edeka-proteinpasta",
@@ -3204,7 +3396,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "edeka-kloesse",
@@ -3220,7 +3413,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-17",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Roast_pork_and_Silesian_dumplings%2C_Pod_Si%C3%B3demk%C4%85%2C_Katowice%2C_2024_%2801%29.jpg/500px-Roast_pork_and_Silesian_dumplings%2C_Pod_Si%C3%B3demk%C4%85%2C_Katowice%2C_2024_%2801%29.jpg"
     },
     {
       "id": "edeka-walnussbroetchen",
@@ -3236,7 +3430,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-kuerbiskernbrot",
@@ -3252,7 +3447,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-chiabrot",
@@ -3269,7 +3465,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-dinkelbroetchen",
@@ -3285,7 +3482,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-toast",
@@ -3301,7 +3499,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-herzberger",
@@ -3317,7 +3516,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Healthy_eating_pyramid.jpg/500px-Healthy_eating_pyramid.jpg"
     },
     {
       "id": "edeka-blockhouse",
@@ -3333,7 +3533,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-goldstuecke",
@@ -3349,7 +3550,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Home_made_sour_dough_bread.jpg/500px-Home_made_sour_dough_bread.jpg"
     },
     {
       "id": "edeka-bertolli",
@@ -3366,7 +3568,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "500 ml"
+      "qty": "500 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Air_Olive_1.JPG/500px-Air_Olive_1.JPG"
     },
     {
       "id": "edeka-oliveoil",
@@ -3382,7 +3585,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "500 ml"
+      "qty": "500 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Air_Olive_1.JPG/500px-Air_Olive_1.JPG"
     },
     {
       "id": "edeka-walnussoel",
@@ -3398,7 +3602,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "100 ml"
+      "qty": "100 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flat_toothed_salad_oil_bottle_filter.jpg/500px-Flat_toothed_salad_oil_bottle_filter.jpg"
     },
     {
       "id": "edeka-butterschmalz",
@@ -3414,7 +3619,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2023_Mas%C5%82o_w_maselniczce.jpg/500px-2023_Mas%C5%82o_w_maselniczce.jpg"
     },
     {
       "id": "edeka-barillapesto",
@@ -3431,7 +3637,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Ingredienti_per_il_pesto_Genovese_%28Ingridients_for_Pesto_Genovese%29.jpg/500px-Ingredienti_per_il_pesto_Genovese_%28Ingridients_for_Pesto_Genovese%29.jpg"
     },
     {
       "id": "edeka-barillasauce",
@@ -3446,7 +3653,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg/500px-%28Pasta%29_by_David_Adam_Kess_%28pic.2%29.jpg"
     },
     {
       "id": "edeka-papajoe",
@@ -3460,7 +3668,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "500 ml"
+      "qty": "500 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "edeka-heinz",
@@ -3474,7 +3683,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "400 ml"
+      "qty": "400 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "edeka-senfsauce",
@@ -3490,7 +3700,8 @@ window.SPARK_WEEKLY = {
       ],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "edeka-zaziki",
@@ -3504,7 +3715,8 @@ window.SPARK_WEEKLY = {
       "ingredientKeys": [],
       "market": "EDEKA",
       "start": "2026-12-14",
-      "end": "2026-12-19"
+      "end": "2026-12-19",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ketchup_bottle_over_some_grass.jpg/500px-Ketchup_bottle_over_some_grass.jpg"
     },
     {
       "id": "edeka-fonds",
@@ -3518,7 +3730,8 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-14",
       "end": "2026-12-19",
-      "qty": "400 ml"
+      "qty": "400 ml",
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Maggi_Bouillon_gras_bo%C3%AEte_fer_de_112_%C3%A9tuis_-_Maggi_France_-.jpg/500px-Maggi_Bouillon_gras_bo%C3%AEte_fer_de_112_%C3%A9tuis_-_Maggi_France_-.jpg"
     },
     {
       "id": "rewe-prinzessbohnen",
