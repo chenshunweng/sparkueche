@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-13 · REWE 产品图补图第一批（6 条）
+
+- 改了什么：`weekly-offers.js` 为 6 条 REWE 商品填入官方产品图 `photo`（Barilla Pesto Rosso、Oatly Haferdrink Barista、Herta Finesse Aufschnitt、Leerdammer Original、Costa Pacific Prawns、Followfood Bio Lachs Filets，均为 img.rewe-static.de 官方图）；`weekly-offers.js?v=` 更新为 `20261214-rewe-photo1` 防缓存混版。
+- 为什么改：2026-12-14 一期 363 条无图商品显示 emoji 占位；本批 12 条 REWE 官方图中 6 条与在售商品确切匹配，其余 6 条（Kinder Riegel、Ritter Sport、Funny-frisch Chipsfrisch、Dr. Oetker Ristorante Pizza、Jacobs Krönung、Coca-Cola）不在本期 REWE 优惠名单内，未填。
+- 怎么改：基于最新 main `dc41878` 定点插入 photo 字段，未动价格与其他数据。
+- 如何验证：`node tools/check-offers.mjs` 与 `node tools/check-i18n.mjs` 全绿；合并后线上验证 photo 字段与新版本串。
+
 ## 2026-12-13 · 修复新一期优惠 legacy 产品图不显示
 
 - 改了什么：`index.html` 的 `assumePhoto` 改为按商品 `legacyPhoto` 标记加载 `assets/products/{id}.txt`（内嵌旧一期数据仍走原 LEGACY_PHOTO_IDS 名单）；`weekly-offers.js?v=` 版本串更新为 `20261214-photo-fix` 防缓存混版。

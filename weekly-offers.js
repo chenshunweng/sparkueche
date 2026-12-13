@@ -3871,6 +3871,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-oatly",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9562991/50488192-21_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "Oatly 燕麦奶 Barista",
       "de": "Oatly Haferdrink Barista",
       "emoji": "🛒",
@@ -3901,6 +3902,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-aufschnitt",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/9035676/43797415-25_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "Herta 冷切片",
       "de": "Herta Finesse Aufschnitt",
       "emoji": "🛒",
@@ -4497,6 +4499,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-leerdammer",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/4508467/44227023-14_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "Leerdammer 切片奶酪",
       "de": "Leerdammer Original",
       "emoji": "🛒",
@@ -5215,6 +5218,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-prawns",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/8901429/38714028-20_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "冷冻太平洋虾",
       "de": "Costa Pacific Prawns",
       "emoji": "🛒",
@@ -5231,6 +5235,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-lachsfilets",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/0760540/6797910-75_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "冷冻有机三文鱼柳",
       "de": "Followfood Bio Lachs Filets",
       "emoji": "🛒",
@@ -5376,6 +5381,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-pesto-rosso",
+      "photo": "https://img.rewe-static.de/Rewe51_2026/6485383/1435870-93_digital-image.png?impolicy=s-sod-offers&imwidth=400",
       "n": "Barilla 红青酱",
       "de": "Barilla Pesto Rosso",
       "emoji": "🛒",
