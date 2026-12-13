@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-13 · 撤下 EDEKA 官方图并改人工录入（owner 选 B）
+
+- 改了什么：`weekly-offers.js` 撤下 89 条 EDEKA 官方 CDN 图片 `photo`（offer-images.api.edeka），保留本期商品与价格数据作为人工录入过渡；`weekly-offers.js?v=` 更新为 `20261214-edeka-photo-removed`。图片覆盖率由 247/371 降至 158/371（42.6%），低于过半门槛，不报就绪。
+- 为什么改：EDEKA.de 内容条款 §2/§5 禁止未经事先同意自动化提取与再发布图片、价格与优惠信息（2026-12-13 核实 https://www.edeka.de/services/nutzungsbedingungen/）。owner 拍板 B：撤图 + EDEKA 改人工录入（人看宣传册手填，不跑自动抓取），技能同步修订。
+- 怎么改：基于最新 main `b13533e` 定点删除 89 个 photo 字段，未动价格/规格/品名。
+- 如何验证：`node tools/check-offers.mjs` 与 `node tools/check-i18n.mjs` 全绿；合并后线上验证无 offer-images 链接且版本串更新。
+
 ## 2026-12-13 · 补齐 12/14–19 REWE 商品图
 
 - 门店初始 HTML 仅有少量图，余下为动态卡片。按门店 1765982、2026/51、名称、补充描述、售价及单位核对渲染后的官方链接，含组合包装和按件计价。weekly-offers.js 仅补 144 个 photo，index.html 更新缓存版本。沿用官方 CDN，未托管图片，无新增运行依赖。
