@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-13 · 产品图补图第二批（89 条，EDEKA 为主）
+
+- 改了什么：`weekly-offers.js` 为 89 条商品填入官方产品图 `photo`（协作表「SparKüche 图片候选 1214」116 条候选中规格可直接对账的 89 条，图片为 EDEKA 官方 CDN 外链）；`weekly-offers.js?v=` 更新为 `20261214-photo-batch2` 防缓存混版。图片覆盖率由 14/371 升至 103/371（27.8%），仍低于过半门槛，不报就绪。
+- 为什么改：2026-12-14 一期提取未采集图片，大量商品显示 emoji 占位；本批按 ID 匹配、只填图片 URL，不改价格/规格/品名。27 条按个/盆计价或规格对不上的候选跳过待目检；多款商品图均与站内品名所指款式一致才填。
+- 怎么改：基于最新 main `74f9605` 定点插入 photo 字段。
+- 如何验证：`node tools/check-offers.mjs` 与 `node tools/check-i18n.mjs` 全绿；合并后线上验证 photo 字段与新版本串。
+
 ## 2026-12-13 · REWE 产品图补图第一批（6 条）
 
 - 改了什么：`weekly-offers.js` 为 6 条 REWE 商品填入官方产品图 `photo`（Barilla Pesto Rosso、Oatly Haferdrink Barista、Herta Finesse Aufschnitt、Leerdammer Original、Costa Pacific Prawns、Followfood Bio Lachs Filets，均为 img.rewe-static.de 官方图）；`weekly-offers.js?v=` 更新为 `20261214-rewe-photo1` 防缓存混版。

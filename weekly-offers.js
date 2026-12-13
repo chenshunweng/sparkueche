@@ -1607,6 +1607,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kasseler",
+      "photo": "https://offer-images.api.edeka/3a06ee2f-18a9-4286-97e7-bdffa490bd36_BG_LL_Kasselernacken_m_Knochen_HaFo_III_468.png?imwidth=360",
       "n": "烟熏腌猪颈肉",
       "de": "Bauerngut Kasselernacken/-kamm vom Schwein",
       "emoji": "🛒",
@@ -1622,6 +1623,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-venison",
+      "photo": "https://offer-images.api.edeka/403ae3e0-2c17-4e6a-8767-696875f15a89_hirschsteakfleisch.png?imwidth=360",
       "n": "鹿肉（柜台）",
       "de": "Neuseeländisches Hirschsteak, -braten oder -gulasch",
       "emoji": "🛒",
@@ -1637,6 +1639,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-roulade",
+      "photo": "https://offer-images.api.edeka/f5eda246-74c4-489c-b8d7-24e5988b376c_Rouladen_v_Rind_3_St.png?imwidth=360",
       "n": "牛肉卷用薄片",
       "de": "GUT&GÜNSTIG Rinderroulade",
       "emoji": "🛒",
@@ -1653,6 +1656,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-schinkengulasch",
+      "photo": "https://offer-images.api.edeka/c3fadac1-0087-432e-ba34-c5eccb5887cf_gg_schinkengulasch.png?imwidth=360",
       "n": "猪肉炖煮块",
       "de": "GUT&GÜNSTIG Schinkengulasch vom Schwein",
       "emoji": "🛒",
@@ -1669,6 +1673,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-schnitzel",
+      "photo": "https://offer-images.api.edeka/66fa1152-ad2c-40f5-96dd-f138908bb195_9366_Bauerngut_Schweineschnitzel_aus_der_Oberschale_HZ_Stack_827.png?imwidth=360",
       "n": "猪肉炸排用肉片",
       "de": "Bauerngut Schweineschnitzel aus der Oberschale",
       "emoji": "🛒",
@@ -1701,6 +1706,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-beeffilet",
+      "photo": "https://offer-images.api.edeka/11baac0f-007c-4380-af9c-776ac68777d6_Bauerngut_zartes_Rinderfilet_oder_Filetsteak_HZ_24.png?imwidth=360",
       "n": "牛菲力（柜台）",
       "de": "Bauerngut Zartes Rinderfilet oder Filetsteak",
       "emoji": "🛒",
@@ -1719,6 +1725,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-vealcheek",
+      "photo": "https://offer-images.api.edeka/819fa3d4-a9b7-4d7d-ad4c-d610b68109c5_60176_BG_Kalbsbaeckchen_2000g.png?imwidth=360",
       "n": "小牛脸颊肉（柜台）",
       "de": "Kalbsbäckchen",
       "emoji": "🛒",
@@ -1736,6 +1743,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-beinscheibe",
+      "photo": "https://offer-images.api.edeka/fb03cc40-2b81-4eaa-9e04-bae58c646b2e_bg_rinderbeinscheibe.png?imwidth=360",
       "n": "牛腱片（带骨）",
       "de": "Bauerngut Rinder-Beinscheibe",
       "emoji": "🛒",
@@ -1753,6 +1761,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-lambleg",
+      "photo": "https://offer-images.api.edeka/9244f84f-30fa-4fcc-9dfe-c97ad1a70a11_4008533060061.png?imwidth=360",
       "n": "带骨羊腿（柜台）",
       "de": "Neuseeländische Lammkeule mit Knochen",
       "emoji": "🛒",
@@ -1771,6 +1780,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-fruehstueck",
+      "photo": "https://offer-images.api.edeka/444c1c3e-7186-4d46-a1af-230f401dd6b9_4008533210589.png?imwidth=360",
       "n": "农夫早餐冷切",
       "de": "Bauerngut Bauern- oder Jägerfrühstück",
       "emoji": "🛒",
@@ -1785,6 +1795,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kohlroulade",
+      "photo": "https://offer-images.api.edeka/8284ba8c-fce1-4b4c-9a00-9a039fd8fa03_4008533210282.png?imwidth=360",
       "n": "卷心菜肉卷",
       "de": "Tischfertig Wirsingkohlroulade oder Kohlroulade",
       "emoji": "🛒",
@@ -1799,6 +1810,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-bratwurst",
+      "photo": "https://offer-images.api.edeka/88223882-48d0-4d58-8e2a-6fe5f1b1b43a_20995_bauerngut_weisse_bratwurst.png?imwidth=360",
       "n": "白烤肠",
       "de": "Bauerngut Weiße Bratwurst",
       "emoji": "🛒",
@@ -1816,6 +1828,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-parma",
+      "photo": "https://offer-images.api.edeka/b23b023a-dc5b-44bf-a010-6db3634e3a09_4047126050362_02.png?imwidth=360",
       "n": "帕尔马火腿（柜台）",
       "de": "Casa Modena Italienischer Prosciutto di Parma",
       "emoji": "🛒",
@@ -1833,6 +1846,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-ham",
+      "photo": "https://offer-images.api.edeka/4e029526-a1ca-4f50-a50e-c36a7ebb8578_100056_Bauerngut_Premium_Kochschinken_Hero_171.png?imwidth=360",
       "n": "熟火腿（柜台）",
       "de": "Bauerngut Premium-Kochschinken",
       "emoji": "🛒",
@@ -1851,6 +1865,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-hartwurst",
+      "photo": "https://offer-images.api.edeka/ba1b363f-e8de-40a8-b75e-4b7a3f3659c5_BG_Knoblauchmettwurst_grob_im_Ring_54.png?imwidth=360",
       "n": "硬香肠（柜台）",
       "de": "Bauerngut Hartwurstspezialitäten im Ring",
       "emoji": "🛒",
@@ -1866,6 +1881,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-pastete",
+      "photo": "https://offer-images.api.edeka/7b2a859d-4557-4299-a6c5-2e4e61f72ee8_21325.png?imwidth=360",
       "n": "圣诞肉派（柜台）",
       "de": "Happy Christmas-Pastete",
       "emoji": "🛒",
@@ -1881,6 +1897,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-gefluegelwurst",
+      "photo": "https://offer-images.api.edeka/412d320c-956b-4648-a180-cd26195728b4_Gefluegelwurst_m_B5BD3.png?imwidth=360",
       "n": "禽肉香肠（柜台）",
       "de": "Mago Geflügelwurst mit Dill und Gurke",
       "emoji": "🛒",
@@ -1898,6 +1915,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-aspik",
+      "photo": "https://offer-images.api.edeka/8f320997-83d4-40fe-b6ae-413e29de9eb9_4001956454271.png?imwidth=360",
       "n": "皮冻鸡胸肉（柜台）",
       "de": "Wiltmann Hähnchenbrustfilet in Aspik",
       "emoji": "🛒",
@@ -1913,6 +1931,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-serrano",
+      "photo": "https://offer-images.api.edeka/310887e0-b4d8-447a-a4d4-fb8ec55d108a_4034167706648_VOR.png?imwidth=360",
       "n": "塞拉诺火腿",
       "de": "Abraham Serrano Reserva oder Prosciutto Crudo hauchfein",
       "emoji": "🛒",
@@ -1929,6 +1948,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-leberwurst",
+      "photo": "https://offer-images.api.edeka/eca80a52-5754-459f-9a5b-2de25df54e89_4000405002063_VOR.png?imwidth=360",
       "n": "肝肠",
       "de": "Rügenwalder Mühle Pommersche Gutsleberwurst oder Geflügelleberwurst",
       "emoji": "🛒",
@@ -1943,6 +1963,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-bacon",
+      "photo": "https://offer-images.api.edeka/91af87fd-09e9-49ee-9377-dba3c4b87ed3_5762385038218_VOR.png?imwidth=360",
       "n": "培根片",
       "de": "Tulip Bacon in Scheiben",
       "emoji": "🛒",
@@ -1971,6 +1992,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-sausage",
+      "photo": "https://offer-images.api.edeka/eff9a7d0-2f1d-462f-975e-76474a508443_4008533207121_02.png?imwidth=360",
       "n": "维也纳香肠",
       "de": "Bauerngut Wiener Würstchen",
       "emoji": "🛒",
@@ -2003,6 +2025,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-parmaschinken",
+      "photo": "https://offer-images.api.edeka/08840678-8269-4ed7-b2ef-1f3ef67757ce_4311501792544_PER.png?imwidth=360",
       "n": "帕尔马火腿",
       "de": "EDEKA Genussmomente Parmaschinken",
       "emoji": "🛒",
@@ -2019,6 +2042,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-beefcounter",
+      "photo": "https://offer-images.api.edeka/ee6a23d1-490b-460a-8607-93fb0592e971_charolais_rouladen_schieferplatte.png?imwidth=360",
       "n": "牛肉卷/炖牛肉/牛肉块（柜台）",
       "de": "Rinderrouladen, Rinderschmorbraten oder Rindergulasch",
       "emoji": "🛒",
@@ -2086,6 +2110,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-chicken",
+      "photo": "https://offer-images.api.edeka/c7c0c8df-8845-4881-b620-af59d5071e45_Haehnchenbrustfilet_HZ_Stack_66.png?imwidth=360",
       "n": "鸡胸肉（柜台）",
       "de": "Bauerngut Hähnchenbrustfilet Teilstück",
       "emoji": "🛒",
@@ -2104,6 +2129,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-wings",
+      "photo": "https://offer-images.api.edeka/78270926-f308-4286-a682-27dc3dfd4f0a_11182_haehnchenfluegel_gewuerzt.png?imwidth=360",
       "n": "鸡翅",
       "de": "Bauerngut Hähnchenflügel natur oder gewürzt",
       "emoji": "🛒",
@@ -2121,6 +2147,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-duck",
+      "photo": "https://offer-images.api.edeka/771fbd33-54c1-4178-a3ae-2bebbc55a759_5996383301061.png?imwidth=360",
       "n": "整鸭（冷冻）",
       "de": "EDEKA Herzstücke Junge Ente",
       "emoji": "🛒",
@@ -2138,6 +2165,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-rotbarsch",
+      "photo": "https://offer-images.api.edeka/c16656e6-a683-4838-8d12-682d81aa71a9_44854_rotbarschfilet_hz_2_quer.png?imwidth=360",
       "n": "红鱼柳（柜台）",
       "de": "Island Rotbarschfilet",
       "emoji": "🛒",
@@ -2156,6 +2184,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-makrele",
+      "photo": "https://offer-images.api.edeka/fc473a34-3f5e-4c76-a741-01ddc9da29d6_41247_Makrele_geraeuchert_92719.png?imwidth=360",
       "n": "烟熏鲭鱼（柜台）",
       "de": "Makrele geräuchert",
       "emoji": "🛒",
@@ -2171,6 +2200,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-garnelen",
+      "photo": "https://offer-images.api.edeka/8a659cbd-a0cd-4edf-a8cd-3a8faef7f23a_45534_lauenroth_garnelen_kapern_deluxe.png?imwidth=360",
       "n": "虾仁（柜台）",
       "de": "Garnelen Kapern Deluxe",
       "emoji": "🛒",
@@ -2188,6 +2218,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-salmonfilet",
+      "photo": "https://offer-images.api.edeka/90014c4e-728d-4dc0-964c-f3f2238c5785_4311501668993_PER.png?imwidth=360",
       "n": "三文鱼柳",
       "de": "GUT&GÜNSTIG Lachsfilet mit Haut",
       "emoji": "🛒",
@@ -2204,6 +2235,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-hering",
+      "photo": "https://offer-images.api.edeka/9b81cf35-c3c8-42ad-b6cb-d10ec044b0f3_4021900124869.png?imwidth=360",
       "n": "腌鲱鱼柳",
       "de": "Nadler Heringsfilets",
       "emoji": "🛒",
@@ -2219,6 +2251,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-lachscarpaccio",
+      "photo": "https://offer-images.api.edeka/18b99c27-3ab4-4dde-8ff4-c3441e83a435_4311501064993_PER.png?imwidth=360",
       "n": "三文鱼薄片",
       "de": "EDEKA Genussmomente Lachs-Carpaccio",
       "emoji": "🛒",
@@ -2250,6 +2283,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-costasalmon",
+      "photo": "https://offer-images.api.edeka/ad6eb0e0-7612-45f8-a583-7ba493681797_4008467094248_VOR.png?imwidth=360",
       "n": "冷冻三文鱼柳",
       "de": "Costa Lachsfilets",
       "emoji": "🛒",
@@ -2266,6 +2300,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-cabbage",
+      "photo": "https://offer-images.api.edeka/fecd96d2-9ec3-47f9-a1d7-821149765f38_kohl_rotkohl.png?imwidth=360",
       "n": "红/白卷心菜",
       "de": "Rot- oder Weißkohl",
       "emoji": "🛒",
@@ -2284,6 +2319,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-tomato",
+      "photo": "https://offer-images.api.edeka/73025716-c72b-424f-b92f-bece64509141_4311527108817_OUG_02.png?imwidth=360",
       "n": "有机串番茄",
       "de": "EDEKA Bio Rispentomaten",
       "emoji": "🛒",
@@ -2347,6 +2383,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-schalotten",
+      "photo": "https://offer-images.api.edeka/fae07c17-a0f6-47ea-b005-d8f43d098353_P999991623049443255.png?imwidth=360",
       "n": "红葱头",
       "de": "Schalotten",
       "emoji": "🛒",
@@ -2363,6 +2400,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-mushroom",
+      "photo": "https://offer-images.api.edeka/4b0fd799-3303-40c4-9b06-9b589a49577c_champignon_mix.png?imwidth=360",
       "n": "口蘑混合装",
       "de": "Champignons-Mix braun und weiß",
       "emoji": "🛒",
@@ -2411,6 +2449,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-potato",
+      "photo": "https://offer-images.api.edeka/cb1cc01a-07fd-420c-acd1-d5e63e3747f2_4311532526286_OUG.png?imwidth=360",
       "n": "土豆",
       "de": "EDEKA Herzstücke Speisekartoffeln Raclette",
       "emoji": "🛒",
@@ -2427,6 +2466,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-sauerkraut",
+      "photo": "https://offer-images.api.edeka/3bfb63cc-15d4-42bb-bace-5cfd1bfe295a_4311501412541_PER.png?imwidth=360",
       "n": "酸菜/苹果红甘蓝",
       "de": "EDEKA Herzstücke Gourmet-Sauerkraut oder -Apfelrotkohl",
       "emoji": "🛒",
@@ -2487,6 +2527,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-apfelrotkohl",
+      "photo": "https://offer-images.api.edeka/c2370000-fbf8-43a8-8315-10ee18a7c91e_4311501421185_PER.png?imwidth=360",
       "n": "冷冻苹果红甘蓝",
       "de": "EDEKA Herzstücke Apfelrotkohl",
       "emoji": "🛒",
@@ -2501,6 +2542,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-roesti",
+      "photo": "https://offer-images.api.edeka/f555d7fa-5699-4595-a950-81912013c19e_4006934070207_VOR.png?imwidth=360",
       "n": "冷冻土豆饼/可乐饼",
       "de": "Schwarmsiedter Rösti-Sterne oder Knusper-Kroketten",
       "emoji": "🛒",
@@ -2534,6 +2576,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kroketten",
+      "photo": "https://offer-images.api.edeka/c866cf17-b44e-47fb-b8d2-647c772ecd86_4311501398678_PER.png?imwidth=360",
       "n": "节日土豆可乐饼",
       "de": "EDEKA Genussmomente Festtags-Kroketten",
       "emoji": "🛒",
@@ -2566,6 +2609,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-mandarin",
+      "photo": "https://offer-images.api.edeka/09e3ea8f-452f-4078-bd18-ff57579ba529_4311532527887_OUG.png?imwidth=360",
       "n": "小柑橘",
       "de": "GUT&GÜNSTIG Clementinen",
       "emoji": "🛒",
@@ -2583,6 +2627,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-grapes",
+      "photo": "https://offer-images.api.edeka/15565bf7-9ef8-4cb5-9b19-5d0f3e769647_tafeltrauben.png?imwidth=360",
       "n": "无籽葡萄",
       "de": "GUT&GÜNSTIG Tafeltrauben hell oder rot, kernlos",
       "emoji": "🛒",
@@ -2597,6 +2642,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-orange",
+      "photo": "https://offer-images.api.edeka/14fdab03-2f0f-4d5a-bb9c-78f9fbe80186_4311527151400_OUG.png?imwidth=360",
       "n": "橙子",
       "de": "EDEKA Herzstücke Orangen",
       "emoji": "🛒",
@@ -2680,6 +2726,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-banana",
+      "photo": "https://offer-images.api.edeka/ee02b791-abba-4dfa-8851-364d91198da7_4311527668007_OUG.png?imwidth=360",
       "n": "香蕉",
       "de": "GUT&GÜNSTIG WWF-Bananen",
       "emoji": "🛒",
@@ -2697,6 +2744,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-lemon",
+      "photo": "https://offer-images.api.edeka/cf84677b-dc5c-4b71-a588-3d93a457c444_4311527721870_OUG.png?imwidth=360",
       "n": "有机柠檬",
       "de": "EDEKA Bio Zitronen",
       "emoji": "🛒",
@@ -2713,6 +2761,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-mandarinen",
+      "photo": "https://offer-images.api.edeka/28afeb7b-4903-44c1-80c1-35f8bda0982b_4311527902705_OUG.png?imwidth=360",
       "n": "橘子",
       "de": "EDEKA Genussmomente Mandarinen",
       "emoji": "🛒",
@@ -2729,6 +2778,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-frozenraspberry",
+      "photo": "https://offer-images.api.edeka/ff0a0223-3ced-46be-92b1-c427a295bb1e_4311501443835_PER.png?imwidth=360",
       "n": "冷冻覆盆子",
       "de": "EDEKA Herzstücke Himbeeren",
       "emoji": "🛒",
@@ -2745,6 +2795,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-milram",
+      "photo": "https://offer-images.api.edeka/39b6e010-c997-4a18-b159-b47a9eb58ab6_4036300005311_VOR.png?imwidth=360",
       "n": "切片/擦丝奶酪",
       "de": "Milram Schnittkäsescheiben oder Reibekäse",
       "emoji": "🛒",
@@ -2762,6 +2813,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-maxx",
+      "photo": "https://offer-images.api.edeka/6baad2d9-0fb7-4977-802c-6b22d19bec80_61656.png?imwidth=360",
       "n": "瑞士奶酪（柜台）",
       "de": "Emmi Der scharfe oder freche Maxx",
       "emoji": "🛒",
@@ -2779,6 +2831,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-gruyere",
+      "photo": "https://offer-images.api.edeka/f2e15a1b-d44c-4a9f-8901-6d3a0e96f649_61619_PER.png?imwidth=360",
       "n": "格鲁耶尔奶酪（柜台）",
       "de": "Kaltbach Le Gruyère",
       "emoji": "🛒",
@@ -2796,6 +2849,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-gouda",
+      "photo": "https://offer-images.api.edeka/b6e2bb8c-040e-4309-b484-95cbaa68c073_60523.png?imwidth=360",
       "n": "高达奶酪（柜台）",
       "de": "Huizer Gouda jung",
       "emoji": "🛒",
@@ -2814,6 +2868,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-trueffelbrie",
+      "photo": "https://offer-images.api.edeka/5a7d9917-3fd0-4620-a610-4fc8237d325c_61036.png?imwidth=360",
       "n": "松露布里（柜台）",
       "de": "La Leyenda Trüffelbrie",
       "emoji": "🛒",
@@ -2829,6 +2884,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-ortolan",
+      "photo": "https://offer-images.api.edeka/d6f922ed-2d76-4003-821d-f64728f1e751_3272320012118_PER.png?imwidth=360",
       "n": "松露奶酪",
       "de": "L'Ortolan Truffe",
       "emoji": "🛒",
@@ -2844,6 +2900,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-burrata",
+      "photo": "https://offer-images.api.edeka/5927ee42-d3a9-4215-9f77-bda852cc97a4_8014745016730_VOR.png?imwidth=360",
       "n": "布拉塔奶酪（柜台）",
       "de": "Burrata",
       "emoji": "🛒",
@@ -2861,6 +2918,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-camembert",
+      "photo": "https://offer-images.api.edeka/99d024c8-0a7e-4f8a-b650-a62bad93b7cc_13254550038127.png?imwidth=360",
       "n": "卡门贝尔奶酪",
       "de": "Petit Camembert Calvados",
       "emoji": "🛒",
@@ -2875,6 +2933,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-bergader",
+      "photo": "https://offer-images.api.edeka/103dfe56-9bce-49f2-a973-3c7984232c51_4006402020413_VOR.png?imwidth=360",
       "n": "蓝纹/软质奶酪",
       "de": "Bergader Bavaria blu oder Almzeit",
       "emoji": "🛒",
@@ -2892,6 +2951,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-granapadano",
+      "photo": "https://offer-images.api.edeka/e6a86a71-717a-4c9b-9867-110170bd29cb_8003518100622_VOR.png?imwidth=360",
       "n": "格拉纳帕达诺奶酪",
       "de": "Grana Padano fein",
       "emoji": "🛒",
@@ -2908,6 +2968,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-tetedemoine",
+      "photo": "https://offer-images.api.edeka/d4f16301-c1ff-4403-aef9-88fd008f9bb3_4311501096581_PER.png?imwidth=360",
       "n": "Tête de Moine 奶酪花",
       "de": "EDEKA Genussmomente Tête de Moine Rosetten",
       "emoji": "🛒",
@@ -2922,6 +2983,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-parmigiano",
+      "photo": "https://offer-images.api.edeka/cdfb00be-3e2c-47b7-a36b-3c04cc5389bb_8001230001302.png?imwidth=360",
       "n": "帕玛森奶酪",
       "de": "Giovanni Ferrari Parmigiano Reggiano",
       "emoji": "🛒",
@@ -2938,6 +3000,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-brie",
+      "photo": "https://offer-images.api.edeka/7cf69d62-bf0d-4c10-8ad5-44ee6cdad4c2_61253.png?imwidth=360",
       "n": "布里奶酪（柜台）",
       "de": "Brie de Meaux",
       "emoji": "🛒",
@@ -2953,6 +3016,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-philadelphia",
+      "photo": "https://offer-images.api.edeka/17307c77-f6cc-448b-9671-0efd699811f0_7622202356797.png?imwidth=360",
       "n": "奶油奶酪",
       "de": "Philadelphia Frischkäsezubereitung",
       "emoji": "🛒",
@@ -2967,6 +3031,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-laetta",
+      "photo": "https://offer-images.api.edeka/987a5525-3e21-48cb-a032-3bdea027dab8_8719200282612_PER.png?imwidth=360",
       "n": "Lätta 涂抹酱",
       "de": "Lätta",
       "emoji": "🛒",
@@ -2981,6 +3046,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-butter",
+      "photo": "https://offer-images.api.edeka/5d303657-4f2b-4e1d-8d63-52c8f7d5353a_40349558_VOR.png?imwidth=360",
       "n": "黄油",
       "de": "Meggle Butter oder Streichzart",
       "emoji": "🛒",
@@ -2997,6 +3063,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-herbbutter",
+      "photo": "https://offer-images.api.edeka/c8d286bf-f5f6-40ff-84bb-dbc61494ce0c_4001954000142_PER.png?imwidth=360",
       "n": "香草/蒜香黄油",
       "de": "Kerrygold Kräuter- oder Knoblauchbutter",
       "emoji": "🛒",
@@ -3013,6 +3080,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-trueffelbutter",
+      "photo": "https://offer-images.api.edeka/ede65179-8fc4-4d7b-8933-169bd255fd46_4311501491553_PER.png?imwidth=360",
       "n": "松露黄油",
       "de": "EDEKA Genussmomente Trüffelbutter",
       "emoji": "🛒",
@@ -3029,6 +3097,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kaergarden",
+      "photo": "https://offer-images.api.edeka/92787707-bdb8-4647-bf17-7e20cd0f9c98_5711953127779_PER.png?imwidth=360",
       "n": "混合涂抹黄油",
       "de": "Arla Kærgården Mischstreichfett",
       "emoji": "🛒",
@@ -3046,6 +3115,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-cream",
+      "photo": "https://offer-images.api.edeka/cec0bd61-ade3-4624-851e-7090601b2820_4046700004265_VOR.png?imwidth=360",
       "n": "有机淡奶油",
       "de": "Schwarzwaldmilch Bio-Schlagsahne",
       "emoji": "🛒",
@@ -3062,6 +3132,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-schlagrahm",
+      "photo": "https://offer-images.api.edeka/96a93a67-1a3a-4386-8733-1dd6c56af5ad_4008452025530_VOR.png?imwidth=360",
       "n": "淡奶油",
       "de": "Weihenstephan Frischer Alpen-Schlagrahm",
       "emoji": "🛒",
@@ -3078,6 +3149,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-baerenmarke",
+      "photo": "https://offer-images.api.edeka/8590d3e7-a85e-4426-999f-2274c4df1e5d_4045317058050_VOR.png?imwidth=360",
       "n": "牛奶",
       "de": "Bärenmarke Die frische oder haltbare Milch",
       "emoji": "🛒",
@@ -3110,6 +3182,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-minusl",
+      "photo": "https://offer-images.api.edeka/ddc1a77a-923b-48f8-9168-15934ed435f6_4062800008675_VOR.png?imwidth=360",
       "n": "无乳糖牛奶",
       "de": "Minus L Frische Milch oder H-Milch",
       "emoji": "🛒",
@@ -3126,6 +3199,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-milk",
+      "photo": "https://offer-images.api.edeka/4869ea5d-f7e2-4f1d-88c0-a9f22fb25b03_4062800008651_VOR.png?imwidth=360",
       "n": "无乳糖鲜奶",
       "de": "Minus L Frische Milch 1,5% Fett",
       "emoji": "🛒",
@@ -3142,6 +3216,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-minusl-h",
+      "photo": "https://offer-images.api.edeka/cba01373-7a5d-4177-8c82-44ebf5cb497a_4062800001959_VOR.png?imwidth=360",
       "n": "无乳糖常温奶",
       "de": "Minus L H-Milch 3,5% Fett",
       "emoji": "🛒",
@@ -3158,6 +3233,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-barillapasta",
+      "photo": "https://offer-images.api.edeka/f47eae5b-a31e-4475-84c0-b3eb804e5c77_8076802085981_PER.png?imwidth=360",
       "n": "Barilla 意面",
       "de": "Barilla Klassische Pasta",
       "emoji": "🛒",
@@ -3175,6 +3251,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-lasagne",
+      "photo": "https://offer-images.api.edeka/bc46ecb9-7457-4d07-8f45-beba710d51a8_4311501765678_PER.png?imwidth=360",
       "n": "千层面/宽面",
       "de": "EDEKA Herzstücke Lasagne oder Tagliatelle",
       "emoji": "🛒",
@@ -3208,6 +3285,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kloesse",
+      "photo": "https://offer-images.api.edeka/f6309d80-d800-4feb-a22b-d748c79c165e_4014795000110_VOR.png?imwidth=360",
       "n": "土豆团子面团",
       "de": "Henglein Klöße",
       "emoji": "🛒",
@@ -3240,6 +3318,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-kuerbiskernbrot",
+      "photo": "https://offer-images.api.edeka/bf24090a-6c43-4b07-9c3f-ebf7574a3eec_BO_Kuerbiskernbrot_750g_HZ_41.png?imwidth=360",
       "n": "南瓜籽面包",
       "de": "Kürbiskernbrot",
       "emoji": "🛒",
@@ -3256,6 +3335,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-chiabrot",
+      "photo": "https://offer-images.api.edeka/d2d090ce-c898-4c24-9367-940cadfbf278_Chia_Brot_500g_PLU_FS_939.png?imwidth=360",
       "n": "奇亚籽面包",
       "de": "Schäfer's Chia-Brot",
       "emoji": "🛒",
@@ -3289,6 +3369,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-toast",
+      "photo": "https://offer-images.api.edeka/4c9ff2a6-b48a-4089-b05b-8c31915f69e0_4009249019916_VOR.png?imwidth=360",
       "n": "吐司面包",
       "de": "Golden Toast/Harry Toastbrot",
       "emoji": "🛒",
@@ -3337,6 +3418,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-goldstuecke",
+      "photo": "https://offer-images.api.edeka/8c222e20-b611-4b2c-94a3-673f1fa77ae2_4008577006216_VOR.png?imwidth=360",
       "n": "冷冻面包卷",
       "de": "Coppenrath & Wiese Unsere Goldstücke XXL",
       "emoji": "🛒",
@@ -3353,6 +3435,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-bertolli",
+      "photo": "https://offer-images.api.edeka/dd0ae2ce-d604-45e7-b53d-9bdbd5656c58_8002470031920_VOR.png?imwidth=360",
       "n": "橄榄油",
       "de": "Bertolli Olivenöl",
       "emoji": "🛒",
@@ -3402,6 +3485,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-butterschmalz",
+      "photo": "https://offer-images.api.edeka/a9bb5d7c-7b73-42f4-b966-75c42ff10a3a_4003514001002_VOR.png?imwidth=360",
       "n": "澄清黄油",
       "de": "Butaris feines Butterschmalz",
       "emoji": "🛒",
@@ -3450,6 +3534,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-papajoe",
+      "photo": "https://offer-images.api.edeka/d30002a7-57db-456b-abca-a824df012e26_4311596022465_PER.png?imwidth=360",
       "n": "番茄酱/蛋黄酱",
       "de": "Papa Joe's Tomatenketchup oder Mayonnaise",
       "emoji": "🛒",
@@ -3464,6 +3549,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-heinz",
+      "photo": "https://offer-images.api.edeka/8aa999b3-f841-47df-84dd-e9bc7a41c7a6_87157246.png?imwidth=360",
       "n": "Heinz 番茄酱/蛋黄酱",
       "de": "Heinz Tomato Ketchup oder Mayonnaise",
       "emoji": "🛒",
@@ -3478,6 +3564,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-senfsauce",
+      "photo": "https://offer-images.api.edeka/cc339de9-e968-45d2-9e04-b44aad56dfd6_4007835898624_VOR.png?imwidth=360",
       "n": "有机芥末酱",
       "de": "Ideal Bio-Senfsaucen",
       "emoji": "🛒",
@@ -3494,6 +3581,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-zaziki",
+      "photo": "https://offer-images.api.edeka/b1bdb255-9e35-431d-a79c-e63aa70d954e_4000832220009_PER.png?imwidth=360",
       "n": "酸奶黄瓜酱",
       "de": "Apostels Zaziki",
       "emoji": "🛒",
@@ -3508,6 +3596,7 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "edeka-fonds",
+      "photo": "https://offer-images.api.edeka/63e529c6-5193-48d3-b447-83eb3e77926c_4311501210918_PER.png?imwidth=360",
       "n": "高汤",
       "de": "EDEKA Herzstücke Fonds von Johann Lafer",
       "emoji": "🛒",
