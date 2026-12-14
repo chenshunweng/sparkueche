@@ -1,5 +1,11 @@
 # 变更记录
 
+## 2026-12-14 · GoatCounter 自测排除（owner 批准）
+- 改了什么：analytics.js 补统一 opt-out 入口：?selftest=1 或 utm_source=selftest 写入 localStorage 标记（gc-opt-out 及三站旧键，同域共享），当次与此后页面/事件均不发送；?selftest=0 清除。原有 DNT/GPC/本地 opt-out 逻辑保留。首页/菜谱索引 analytics.js 加版本串 ?v=20261214-selftest。
+- 为什么改：自测流量污染三站统计，SparKüche 原只有无入口的旧键检查。
+- 怎么改：基于最新 main 23a5a3c，无在开 PR；GitHub API 文本编辑。389 菜谱页 ../analytics.js 未逐页加版本串，靠 Pages 缓存沉降与旧键拦截覆盖。
+- 如何验证：本地 stub 三态断言；合并后线上抓取 analytics.js 核对 optKeys。无可见 UI/文案变更。
+
 ## 2026-12-13 · 恢复官方商品图（owner 改判，知情承担条款风险）
 
 - 改了什么：EDEKA 115 条恢复官方 CDN 图 `photo`（协作表候选按 ID 匹配，含 27 条目检项）；Lidl 90 条官方图（18 条宣传册链接坐标裁图 + 72 条视觉定位裁图，webp base64 存 `assets/products/{id}.txt` 并标 `legacyPhoto`）；替换上一批开源通用图。官方图覆盖 363/371，剩余 8 条保留开源图（Lidl 3、EDEKA 5）。`weekly-offers.js?v=` 更新为 `20261214-official-images`。
