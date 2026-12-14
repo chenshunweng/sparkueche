@@ -1,5 +1,12 @@
 # 变更记录
 
+## 2026-12-14 · 法务页地址更换为私人地址（待撤回确认后合并，勿先合并）
+
+- 改了什么：`impressum.html` 与 `datenschutz.html` 运营者/责任方地址由原 c/o 转址地址换为用户确认的私人地址（只进网站法务页，本文不重复）；两页中/德词典更新日期同步为 2026-12-14 / 14.12.2026；首页页脚与两法务页互链加版本串 `?v=20261214-legal-address` 防 Pages 缓存混版；CHANGELOG 历史条目中的旧 c/o 提及同步脱敏，全仓不再残留旧地址。
+- 为什么改：用户指令撤回转址服务、法务页改用私人地址；SparKüche 虽冻结只维护优惠，法务地址替换照用户指令执行。
+- 怎么改：基于最新 main `f7d05a3`（无在开 PR）定点替换；地址块为两页共用硬编码（中/德同显），词典内无旧地址字符串。
+- 如何验证：全仓文本搜索旧转址服务名、编号、旧街道与旧城市均为 0 处；新地址仅出现在两法务页。未合并，待用户撤回确认后再合并，合并后线上复查两法务页。
+
 ## 2026-12-14 · GoatCounter 自测排除（owner 批准）
 - 改了什么：analytics.js 补统一 opt-out 入口：?selftest=1 或 utm_source=selftest 写入 localStorage 标记（gc-opt-out 及三站旧键，同域共享），当次与此后页面/事件均不发送；?selftest=0 清除。原有 DNT/GPC/本地 opt-out 逻辑保留。首页/菜谱索引 analytics.js 加版本串 ?v=20261214-selftest。
 - 为什么改：自测流量污染三站统计，SparKüche 原只有无入口的旧键检查。
@@ -66,15 +73,15 @@
 
 ## 2026-12-12 · 本站 Impressum 页（不再跳摄影站）
 
-- 改了什么：新增 `impressum.html`，与 Datenschutz 同款浅色卡片风格，中/德切换；内容含 § 5 DDG 运营者信息（c/o Adressgeber #2457）、联系邮箱、业务说明（信息站、不售商品）、§ 18 Abs. 2 MStV 内容责任、责任与版权、§ 36 VSBG。首页页脚 Impressum 改指本站页面，Datenschutz 互链文案同步。
+- 改了什么：新增 `impressum.html`，与 Datenschutz 同款浅色卡片风格，中/德切换；内容含 § 5 DDG 运营者信息（c/o 转址地址，后已更换）、联系邮箱、业务说明（信息站、不售商品）、§ 18 Abs. 2 MStV 内容责任、责任与版权、§ 36 VSBG。首页页脚 Impressum 改指本站页面，Datenschutz 互链文案同步。
 - 为什么改：用户指出法务页应对应各站风格，省饭 Impressum 此前跳摄影站共用页。
 - 怎么改：基于最新 main `0b601eb`；与在开的优惠 PR #13 无重叠。
 - 如何验证：`tools/check-i18n.mjs` 全绿。未验证：合并后线上双语切换（合并后复查）。
 
 ## 2026-12-12 · 省饭补法务入口与隐私页
 
-- 改了什么：首页页脚新增 Impressum（指向三站共用法律信息页）与 Datenschutz 链接；新增 `datenschutz.html` 隐私页，中/德切换、与本站一致的浅色卡片与绿色强调风格，内容覆盖责任方（c/o Adressgeber #2457）、GitHub Pages 托管、localStorage 本地存储、GoatCounter 匿名统计、外部链接与用户权利，德语版为准。
-- 为什么改：用户复查法务页风格时发现省饭是三站中唯一无法务入口的站；Adressgeber Premium 本就覆盖本项目。
+- 改了什么：首页页脚新增 Impressum（指向三站共用法律信息页）与 Datenschutz 链接；新增 `datenschutz.html` 隐私页，中/德切换、与本站一致的浅色卡片与绿色强调风格，内容覆盖责任方（c/o 转址地址，后已更换）、GitHub Pages 托管、localStorage 本地存储、GoatCounter 匿名统计、外部链接与用户权利，德语版为准。
+- 为什么改：用户复查法务页风格时发现省饭是三站中唯一无法务入口的站；转址服务本就覆盖本项目。
 - 怎么改：基于最新 main `af02e32`；与在开的优惠 PR #13（weekly-offers.js + index 版本号一行）无重叠文件段，页脚改动与版本号行互不冲突；CHANGELOG 顶部条目如与 PR #13 冲突，合并时保留两条。
 - 如何验证：本地 HTTP 首页与 datenschutz 200；`tools/check-i18n.mjs` 结果见 PR。未验证：合并后线上页脚与双语切换（合并后复查）。
 
