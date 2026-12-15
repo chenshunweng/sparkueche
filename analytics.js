@@ -8,14 +8,22 @@
   // current visit is not counted either. ?selftest=0 clears the mark.
   try {
     const q = new URLSearchParams(location.search);
-    if (q.get('selftest') === '1' || (q.get('utm_source') || '').toLowerCase() === 'selftest')
-      optKeys.forEach(k => localStorage.setItem(k, '1'));
-    else if (q.get('selftest') === '0')
-      optKeys.forEach(k => localStorage.removeItem(k));
+    const marking = q.get('selftest') === '1' || (q.get('utm_source') || '').toLowerCase() === 'selftest';
+    const clearing = q.get('selftest') === '0';
+    if (marking) optKeys.forEach(k => localStorage.setItem(k, '1'));
+    else if (clearing) optKeys.forEach(k => localStorage.removeItem(k));
+    if (marking || clearing) {
+      q.delete('selftest');
+      if ((q.get('utm_source') || '').toLowerCase() === 'selftest') q.delete('utm_source');
+      const rest = q.toString();
+      history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+    }
   } catch (e) {}
+  const automated = navigator.webdriver === true || /HeadlessChrome|Playwright|Puppeteer/i.test(navigator.userAgent || '');
+  if (automated) return;
   try { if (optKeys.some(k => localStorage.getItem(k) === '1')) return; } catch (e) {}
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
-  if (!['www.chenshunweng.com', 'chenshunweng.com', 'chenshunweng.github.io'].includes(location.hostname)) return;
+  if (!['www.chenshunweng.com', 'chenshunweng.com'].includes(location.hostname)) return;
 
   const sourceNames = {instagram:'Instagram', ig:'Instagram', pinterest:'Pinterest', xiaohongshu:'Xiaohongshu', rednote:'Xiaohongshu', wechat:'WeChat', weixin:'WeChat', facebook:'Facebook', google:'Google', bing:'Bing'};
   const source = new URLSearchParams(location.search).get('utm_source')?.toLowerCase();
