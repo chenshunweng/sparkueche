@@ -84,8 +84,7 @@
   }
   $('saveBudget').value=Number(state.budget)||40;
   for(const item of [...section.querySelectorAll('[disabled]'),...nav.querySelectorAll('[disabled]')])item.disabled=false;
-  /* Design tokens/components live once in index.html (#spark-design); the former in-JS duplicate stylesheet was dead code and is deleted. Moving the element to the end of <head> is kept to preserve the existing cascade order in this round. */
-  const css=document.getElementById('spark-design');document.head.append(css);
+  /* Design tokens/components live once in index.html (#spark-design); the former in-JS duplicate stylesheet and the DOM move that made it win the cascade are both deleted. Later first-screen/pantry layers now apply in their intended order. */
   let current=null;
   const labelKey=k=>{const value=ingredientLabel(k);return de?(deText[value]||data.products.find(p=>p.ingredientKeys?.includes(k))?.de||value):value;};
   const labelRecipe=r=>de?(r.nameDe||r.name+' (chinesischer Name)'):r.name;
