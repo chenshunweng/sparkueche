@@ -6,21 +6,22 @@
   // Self-test opt-out: ?selftest=1 or utm_source=selftest marks this browser
   // (all legacy keys, shared same-origin across the three sites) and the
   // current visit is not counted either. ?selftest=0 clears the mark.
-  try {
-    const q = new URLSearchParams(location.search);
-    const marking = q.get('selftest') === '1' || (q.get('utm_source') || '').toLowerCase() === 'selftest';
-    const clearing = q.get('selftest') === '0';
-    if (marking) optKeys.forEach(k => localStorage.setItem(k, '1'));
-    else if (clearing) optKeys.forEach(k => localStorage.removeItem(k));
-    if (marking || clearing) {
-      q.delete('selftest');
-      if ((q.get('utm_source') || '').toLowerCase() === 'selftest') q.delete('utm_source');
-      const rest = q.toString();
-      history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
-    }
-  } catch (e) {}
+  const query = new URLSearchParams(location.search);
+  const marking = query.get('selftest') === '1' || (query.get('utm_source') || '').toLowerCase() === 'selftest';
+  const clearing = query.get('selftest') === '0';
+  if (marking || clearing) {
+    try {
+      if (marking) optKeys.forEach(k => localStorage.setItem(k, '1'));
+      else optKeys.forEach(k => localStorage.removeItem(k));
+    } catch (e) {}
+    const q = new URLSearchParams(query);
+    q.delete('selftest');
+    if ((q.get('utm_source') || '').toLowerCase() === 'selftest') q.delete('utm_source');
+    const rest = q.toString();
+    history.replaceState(null, '', location.pathname + (rest ? '?' + rest : '') + location.hash);
+  }
   const automated = navigator.webdriver === true || /HeadlessChrome|Playwright|Puppeteer/i.test(navigator.userAgent || '');
-  if (automated) return;
+  if (marking || automated) return;
   try { if (optKeys.some(k => localStorage.getItem(k) === '1')) return; } catch (e) {}
   if (navigator.globalPrivacyControl === true || navigator.doNotTrack === '1' || window.doNotTrack === '1') return;
   if (!['www.chenshunweng.com', 'chenshunweng.com'].includes(location.hostname)) return;
