@@ -1971,7 +1971,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-schweine-lachsbraten",
       "n": "无骨猪里脊烤肉",
-      "de": "Schweine-Lachsbraten ohne Knochen",
+      "de": "Schweine Lachsbraten ohne Knochen",
       "emoji": "🥩",
       "g": 100,
       "price": 79,
@@ -2040,7 +2040,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-raclette-le-rustique",
       "n": "Le Rustique Raclette 奶酪",
-      "de": "Le Rustique Raclette ohne Rinde / Raclette Classique",
+      "de": "Le Rustique Raclette ohne Rinde",
       "emoji": "🧀",
       "g": 360,
       "price": 444,
@@ -2071,7 +2071,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-followfood-thunfisch",
       "n": "Followfood 金枪鱼罐头",
-      "de": "Followfood Thunfisch",
+      "de": "Followfood Thunfisch Filets in nativem Bio Olivenöl extra",
       "emoji": "🐟",
       "g": 160,
       "price": 279,
@@ -2320,7 +2320,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-el-pozo-chorizo",
       "n": "El Pozo 乔利佐香肠",
-      "de": "El Pozo Chorizo",
+      "de": "El Pozo Chorizo extra pikante",
       "emoji": "🥩",
       "g": 100,
       "price": 159,
@@ -2338,7 +2338,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-wilhelm-brandenburg-eintopf",
       "n": "Wilhelm Brandenburg 炖菜",
-      "de": "Wilhelm Brandenburg Gulaschsuppe / Grünkohl-Eintopf",
+      "de": "Wilhelm Brandenburg Gulaschsuppe",
       "emoji": "🛒",
       "g": 500,
       "price": 333,
@@ -2353,7 +2353,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-deutsche-see-garnelen",
       "n": "Deutsche See 虾仁小锅",
-      "de": "Deutsche See Garnelen-Pfännchen",
+      "de": "Deutsche See ASC Garnelen Pfännchen",
       "emoji": "🐟",
       "g": 150,
       "price": 399,
@@ -2370,7 +2370,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-butchers-haehnchen-schnitzel",
       "n": "Butcher's 鸡肉快煎排",
-      "de": "Butcher's Hähnchen-Minuten-Schnitzel",
+      "de": "Butchers Barbecue Hähnchen Minuten Schnitzel",
       "emoji": "🥩",
       "g": 1000,
       "price": 1199,
@@ -2389,7 +2389,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-butchers-beef-rib",
       "n": "Butcher's 单根牛肋排",
-      "de": "Butcher's Single Beef Rib",
+      "de": "Butchers Barbecue Single Beef Rib",
       "emoji": "🥩",
       "g": 430,
       "price": 799,
@@ -2425,7 +2425,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-burgerpatties",
       "n": "Butcher's 压扁汉堡肉饼",
-      "de": "Butcher's Smash Burger Patties",
+      "de": "Butchers Smash Burger Patties",
       "emoji": "🥩",
       "g": 400,
       "price": 599,
@@ -2443,7 +2443,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-butchers-wagyu",
       "n": "Butcher's 和牛肉",
-      "de": "Butcher's Wagyu",
+      "de": "Butchers Wagyu Beef Burger Patties",
       "emoji": "🥩",
       "g": 230,
       "price": 499,
@@ -2460,7 +2460,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-butchers-crispy-chicken",
       "n": "Butcher's 脆皮鸡",
-      "de": "Butcher's Crispy Chicken",
+      "de": "Butchers Crispy Chicken Burger Patties",
       "emoji": "🥩",
       "g": 200,
       "price": 199,
@@ -2477,7 +2477,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-bergader-bergbauern",
       "n": "Bergader 奶酪",
-      "de": "Bergader Bergbauern / Protein Käse",
+      "de": "Bergader Bergbauern Käse",
       "emoji": "🧀",
       "g": 150,
       "price": 159,
@@ -2511,7 +2511,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-bergader-almzeit",
       "n": "Bergader Almzeit 奶酪",
-      "de": "Bergader Almzeit / Bavaria Blu",
+      "de": "Bergader Almzeit",
       "emoji": "🧀",
       "g": 175,
       "price": 199,
@@ -2528,7 +2528,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-kaeserebellen-heublumen",
       "n": "Käserebellen 干草花奶酪",
-      "de": "Käserebellen Heublumen",
+      "de": "Käserebellen Heublumen Rebell",
       "emoji": "🧀",
       "g": 100,
       "price": 199,
@@ -2578,7 +2578,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-chaumes-saint-albray",
       "n": "Chaumes 软奶酪",
-      "de": "Chaumes / Saint Albray",
+      "de": "Chaumes",
       "emoji": "🧀",
       "g": 100,
       "price": 179,
@@ -2596,7 +2596,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-hot-dog-rolls",
       "n": "热狗面包",
-      "de": "Hot Dog Rolls",
+      "de": "REWE Beste Wahl Hot Dog Rolls Brioche",
       "emoji": "🍞",
       "g": 270,
       "price": 199,
@@ -2613,7 +2613,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-arla-buko",
       "n": "Arla Buko 奶油奶酪",
-      "de": "Arla Buko Natur / Der Sahnige",
+      "de": "Arla Buko Natur",
       "emoji": "🧀",
       "g": 150,
       "price": 88,
@@ -2646,7 +2646,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-salat-winter",
       "n": "REWE 冬季沙拉菜",
-      "de": "REWE Salat Winter",
+      "de": "REWE Beste Wahl Salat Winter Edition",
       "emoji": "🥦",
       "g": 120,
       "price": 99,
@@ -2786,16 +2786,15 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bonduelle-mais-kidneybohnen",
-      "n": "Bonduelle 玉米或红腰豆罐头",
-      "de": "Bonduelle Goldmais / Kidneybohnen",
+      "n": "Bonduelle 甜玉米罐头",
+      "de": "Bonduelle Goldmais",
       "emoji": "🥦",
       "g": 300,
       "price": 111,
       "page": 12,
       "cat": "蔬菜",
       "ingredientKeys": [
-        "corn",
-        "kidneybeans"
+        "corn"
       ],
       "market": "REWE",
       "start": "2026-12-28",
@@ -2804,7 +2803,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-green-force",
       "n": "Green Force 素肉粉",
-      "de": "Green Force",
+      "de": "Green Force Wiener Art",
       "emoji": "🛒",
       "g": 180,
       "price": 249,
@@ -2820,8 +2819,8 @@ window.SPARK_WEEKLY = {
     },
     {
       "id": "rewe-bio-tofu",
-      "n": "REWE 有机豆腐",
-      "de": "REWE Bio Tofu",
+      "n": "REWE 有机烟熏豆腐",
+      "de": "REWE Bio pflanzlich Tofu Geräuchert",
       "emoji": "🛒",
       "g": 360,
       "price": 179,
@@ -2838,7 +2837,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-vegane-nuggets",
       "n": "REWE 素鸡块",
-      "de": "REWE Vegane Nuggets",
+      "de": "REWE Beste Wahl pflanzlich Nuggets",
       "emoji": "🛒",
       "g": 300,
       "price": 159,
@@ -2855,7 +2854,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-max-pistazien",
       "n": "Max 开心果",
-      "de": "Max Pistazien",
+      "de": "Max Premium Pistazienkerne",
       "emoji": "🛒",
       "g": 150,
       "price": 499,
@@ -2872,7 +2871,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-garnelen",
       "n": "REWE 虾仁",
-      "de": "REWE Garnelen",
+      "de": "REWE Beste Wahl Garnelen",
       "emoji": "🐟",
       "g": 100,
       "price": 159,
@@ -2889,7 +2888,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-guacamole",
       "n": "牛油果酱",
-      "de": "Guacamole",
+      "de": "REWE Beste Wahl Guacamole",
       "emoji": "🛒",
       "g": 200,
       "price": 189,
@@ -2903,7 +2902,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-hummus",
       "n": "鹰嘴豆泥",
-      "de": "Hummus",
+      "de": "REWE Beste Wahl Hummus",
       "emoji": "🛒",
       "g": 200,
       "price": 129,
@@ -2917,7 +2916,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-oliven-trio",
       "n": "三色橄榄",
-      "de": "Oliven Trio",
+      "de": "REWE Beste Wahl Oliven Trio",
       "emoji": "🛒",
       "g": 300,
       "price": 299,
@@ -2932,7 +2931,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-delverde-pasta-eliche",
       "n": "Delverde 螺旋意面",
-      "de": "Delverde Pasta Eliche",
+      "de": "Delverde Pasta",
       "emoji": "🍞",
       "g": 500,
       "price": 75,
@@ -2949,7 +2948,7 @@ window.SPARK_WEEKLY = {
     {
       "id": "rewe-thomy-oel",
       "n": "Thomy 食用油",
-      "de": "Thomy",
+      "de": "Thomy Reines Sonnenblumenöl",
       "emoji": "🧂",
       "qty": "750 ml",
       "price": 222,
@@ -5252,6 +5251,683 @@ window.SPARK_WEEKLY = {
       "market": "EDEKA",
       "start": "2026-12-28",
       "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-bio-suppengruen",
+      "n": "有机汤菜包",
+      "de": "Bio Suppengrün",
+      "emoji": "🥦",
+      "g": 400,
+      "price": 179,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-frische-minze",
+      "n": "新鲜薄荷",
+      "de": "Frische Minze",
+      "emoji": "🥦",
+      "g": 25,
+      "price": 69,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-mini-roma-rubi",
+      "n": "Mini Roma 串番茄",
+      "de": "Mini Roma Rispentomate Rubi Sol",
+      "emoji": "🥦",
+      "g": 200,
+      "price": 179,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "tomato"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-kohlrabi",
+      "n": "苤蓝",
+      "de": "Kohlrabi",
+      "emoji": "🥦",
+      "qty": "1 Stück",
+      "price": 55,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-honigtomaten",
+      "n": "蜂蜜番茄",
+      "de": "Honigtomaten",
+      "emoji": "🥦",
+      "g": 180,
+      "price": 349,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "tomato"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-helle-tafeltrauben",
+      "n": "无籽白葡萄",
+      "de": "Helle Tafeltrauben kernlos",
+      "emoji": "🍎",
+      "g": 500,
+      "price": 189,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-suesse-speisezwiebeln",
+      "n": "甜洋葱",
+      "de": "Süße Speisezwiebeln",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 249,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-roemersalat",
+      "n": "罗马生菜",
+      "de": "Römersalat Extra fein",
+      "emoji": "🥦",
+      "qty": "4 Stück",
+      "price": 199,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "salad",
+        "lettuce"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-arla-buko-sahnige",
+      "n": "Arla Buko 奶油奶酪",
+      "de": "Arla Buko Der Sahnige",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 88,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bauer-erdbeere",
+      "n": "Bauer 草莓酸奶",
+      "de": "Bauer Der Große Bauer Erdbeere",
+      "emoji": "🧀",
+      "g": 250,
+      "price": 44,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bauer-stracciatella",
+      "n": "Bauer 巧克力碎酸奶",
+      "de": "Bauer Der Große Bauer Stracciatella",
+      "emoji": "🧀",
+      "g": 225,
+      "price": 44,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-zottarella",
+      "n": "Zottarella 马苏里拉",
+      "de": "Zott Zottarella",
+      "emoji": "🧀",
+      "g": 330,
+      "price": 199,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "mozzarella",
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-graved-lachs",
+      "n": "腌三文鱼",
+      "de": "Meine Lieblinge Bio Graved Lachs",
+      "emoji": "🐟",
+      "g": 80,
+      "price": 369,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "smokedsalmon",
+        "salmon"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-violife-greek",
+      "n": "Violife 植物希腊奶酪",
+      "de": "Violife Greek white",
+      "emoji": "🛒",
+      "g": 172,
+      "price": 199,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-raclette-classique",
+      "n": "Le Rustique Raclette 经典奶酪",
+      "de": "Le Rustique Raclette Classique",
+      "emoji": "🧀",
+      "g": 400,
+      "price": 444,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-becel-gold",
+      "n": "Becel Gold 涂抹油脂",
+      "de": "Becel Gold",
+      "emoji": "🧀",
+      "g": 225,
+      "price": 129,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "spreadbutter"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-krone-raeucherlachs",
+      "n": "Krone 烟熏三文鱼",
+      "de": "Krone Schottischer Räucherlachs",
+      "emoji": "🐟",
+      "g": 100,
+      "price": 359,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "smokedsalmon"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-steinhaus-bergische-salami",
+      "n": "Steinhaus 萨拉米",
+      "de": "Steinhaus Bergische Salami",
+      "emoji": "🥩",
+      "g": 400,
+      "price": 359,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-blockhouse-knoblauchbrot",
+      "n": "Block House 蒜香面包",
+      "de": "Block House Brot Knoblauch",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 199,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-kasseler-lachs",
+      "n": "Kasseler 猪里脊",
+      "de": "Kasseler Lachs",
+      "emoji": "🥩",
+      "g": 500,
+      "price": 449,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham",
+        "porklean"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-abraham-rohschinken",
+      "n": "Abraham 生火腿",
+      "de": "Abraham Leichter Genuss Rohschinken",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 179,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bettine-ziegenkaese",
+      "n": "Bettine 山羊奶酪",
+      "de": "Bettine Ziegenkäse",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 189,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-corned-beef",
+      "n": "咸牛肉罐头",
+      "de": "Müllers Deutsches Corned Beef",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 169,
+      "cat": "肉类",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-knoblauchsalami",
+      "n": "蒜味萨拉米",
+      "de": "Schiller Knoblauchsalami Zehe",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 179,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-paprikapastete",
+      "n": "辣椒肉酱",
+      "de": "Thüringer Landstolz Paprikapastete",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 149,
+      "cat": "肉类",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-tofu-natur",
+      "n": "REWE 有机原味豆腐",
+      "de": "REWE Bio pflanzlich Tofu natur",
+      "emoji": "🛒",
+      "g": 400,
+      "price": 179,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "tofu"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-wilhelm-gruenkohl",
+      "n": "Wilhelm 羽衣甘蓝炖菜",
+      "de": "Wilhelm Brandenburg Grünkohl Eintopf",
+      "emoji": "🛒",
+      "g": 750,
+      "price": 333,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-schweinefilet-sauce",
+      "n": "酱汁猪里脊",
+      "de": "Schweinefilet in Sauce",
+      "emoji": "🥩",
+      "g": 700,
+      "price": 899,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porklean"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-chicken-nuggets-xxl",
+      "n": "鸡块大包装",
+      "de": "Chicken Nuggets XXL",
+      "emoji": "🧊",
+      "g": 1000,
+      "price": 599,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-homann-kartoffelsalat",
+      "n": "Homann 土豆沙拉",
+      "de": "Homann Kartoffelsalat",
+      "emoji": "🛒",
+      "g": 400,
+      "price": 179,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-coppenrath-weizenbroetchen",
+      "n": "冷冻小麦面包卷",
+      "de": "Coppenrath und Wiese Unsere Goldstücke Weizenbrötchen",
+      "emoji": "🧊",
+      "g": 450,
+      "price": 149,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-mccain-golden-longs",
+      "n": "McCain 薯条",
+      "de": "McCain Golden Longs",
+      "emoji": "🧊",
+      "g": 1000,
+      "price": 299,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-blockhouse-american-burger",
+      "n": "Block House 牛肉汉堡饼",
+      "de": "Block House American Burger",
+      "emoji": "🧊",
+      "g": 500,
+      "price": 799,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "beef",
+        "ground"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "photo": "https://img.rewe-static.de/REWE_Center_HZ52_2026/7938024/34451609-26_digital-image.png?impolicy=s-sod-offers&imwidth=400"
+    },
+    {
+      "id": "rewe-mccain-frites",
+      "n": "McCain 炸薯条",
+      "de": "McCain Frites Original",
+      "emoji": "🧊",
+      "g": 1500,
+      "price": 299,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-coppenrath-baguette-broetchen",
+      "n": "冷冻法棍面包卷",
+      "de": "Coppenrath und Wiese Unsere Goldstücke Baguette Brötchen",
+      "emoji": "🧊",
+      "g": 540,
+      "price": 149,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-frosta-wildlachs-garnelen",
+      "n": "Frosta 野生三文鱼虾仁",
+      "de": "Frosta à la Carte Wildlachs und Garnelen",
+      "emoji": "🧊",
+      "g": 450,
+      "price": 444,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "salmon",
+        "shrimp"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-frosta-high-protein",
+      "n": "Frosta 鸡肉米饭西兰花",
+      "de": "Frosta High Protein Hähnchen mit Reis und Brokkoli",
+      "emoji": "🧊",
+      "g": 500,
+      "price": 444,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "chicken",
+        "broccoli",
+        "rice"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-blockhouse-block-burger",
+      "n": "Block House 汉堡肉饼",
+      "de": "Block House Block Burger",
+      "emoji": "🧊",
+      "g": 400,
+      "price": 799,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "beef",
+        "ground"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "photo": "https://img.rewe-static.de/REWE_Center_HZ52_2026/7938024/34451609-26_digital-image.png?impolicy=s-sod-offers&imwidth=400"
+    },
+    {
+      "id": "rewe-followfood-thunfisch-saft",
+      "n": "Followfood 原汁金枪鱼",
+      "de": "Followfood Thunfisch Filets in eigenem Saft",
+      "emoji": "🐟",
+      "g": 185,
+      "price": 279,
+      "cat": "海鲜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-knorr-gemuesebouillon",
+      "n": "Knorr 蔬菜高汤块",
+      "de": "Knorr Gemüse Bouillon",
+      "emoji": "🧂",
+      "qty": "für 7 l",
+      "price": 149,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "vegstock"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-develey-aioli",
+      "n": "Develey 蒜香蛋黄酱",
+      "de": "Develey Myo Aioli",
+      "emoji": "🧂",
+      "qty": "235 ml",
+      "price": 169,
+      "cat": "调味品",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-knorr-sauce-pur",
+      "n": "Knorr 烤肉酱",
+      "de": "Knorr Sauce Pur Sauce zu Braten",
+      "emoji": "🧂",
+      "g": 112,
+      "price": 149,
+      "cat": "调味品",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bonduelle-kidneybohnen",
+      "n": "Bonduelle 红腰豆罐头",
+      "de": "Bonduelle Kidney Bohnen",
+      "emoji": "🥦",
+      "g": 400,
+      "price": 111,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "kidneybeans"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02"
+    },
+    {
+      "id": "rewe-max-pistazien-225",
+      "n": "Max 开心果大包装",
+      "de": "Max Premium Pistazien",
+      "emoji": "🛒",
+      "g": 225,
+      "price": 499,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "nuts"
+      ],
+      "market": "REWE",
+      "start": "2026-12-28",
+      "end": "2027-01-02",
+      "legacyPhoto": true
     }
   ]
 };
