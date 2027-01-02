@@ -1,103 +1,135 @@
 window.SPARK_WEEKLY = {
   "schema": 1,
-  "start": "2026-12-28",
-  "end": "2027-01-02",
-  "checkedAt": "2026-12-26",
+  "start": "2027-01-04",
+  "end": "2027-01-09",
+  "checkedAt": "2027-01-02",
   "markets": {
     "Lidl": {
       "address": "柏林地区 · Berlin（HHZ 宣传册）",
       "source": "https://www.lidl.de/c/online-prospekte/s10005610",
       "flyer": "https://www.lidl.de/c/online-prospekte/s10005610",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "coverage": "partial"
     },
     "REWE": {
       "address": "Müllerstr. 141, Berlin-Wedding",
       "source": "https://www.rewe.de/angebote/berlin-wedding/1765982/rewe-muellerstr-141",
       "flyer": "https://www.rewe.de/angebote/berlin-wedding/1765982/rewe-muellerstr-141",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "coverage": "partial"
     },
     "EDEKA": {
       "address": "Müllerstr. 127, Berlin-Wedding",
       "source": "https://www.edeka.de/maerkte/408651/prospekte/",
       "flyer": "https://www.edeka.de/maerkte/408651/prospekte/",
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2027-01-02",
       "coverage": "partial"
     }
   },
   "products": [
     {
-      "id": "bauergurken",
-      "n": "农夫酸黄瓜",
-      "de": "Bauerngurken",
-      "emoji": "🥦",
-      "g": 750,
-      "price": 219,
-      "page": 2,
-      "cat": "蔬菜",
+      "id": "lidl-oatly-barista",
+      "n": "Oatly 燕麦奶",
+      "de": "OATLY Barista Haferdrink",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 159,
+      "page": 1,
+      "cat": "饮品",
       "ingredientKeys": [
-        "cucumber",
-        "pickles"
+        "oats"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "lidl-speisekartoffeln",
-      "n": "食用土豆",
-      "de": "Speisekartoffeln, festkochend",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 179,
-      "page": 2,
-      "cat": "蔬菜",
+      "id": "lidl-actimel-xxxl",
+      "n": "Danone Actimel 乳酸菌饮大包装",
+      "de": "DANONE Actimel Drink XXXL",
+      "emoji": "🧀",
+      "g": 1400,
+      "price": 333,
+      "page": 1,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "potato"
+        "yogurt"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "lidl-schalotten",
-      "n": "红葱头",
-      "de": "Schalotten",
-      "emoji": "🥦",
-      "g": 500,
-      "price": 111,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "shallot"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-honigmelone",
-      "n": "蜜瓜",
-      "de": "Honigmelone",
+      "id": "kiwi",
+      "n": "金奇异果",
+      "de": "Kiwi Gold, lose",
       "emoji": "🍎",
-      "g": 1000,
-      "price": 149,
+      "qty": "1 Stück",
+      "price": 49,
+      "page": 2,
+      "cat": "水果",
+      "ingredientKeys": [
+        "kiwi"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-helle-trauben",
+      "n": "无籽青葡萄",
+      "de": "Helle kernlose Trauben",
+      "emoji": "🍎",
+      "g": 500,
+      "price": 199,
+      "page": 2,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "orangen",
+      "n": "橙子",
+      "de": "Orangen",
+      "emoji": "🍎",
+      "g": 2000,
+      "price": 188,
+      "page": 2,
+      "cat": "水果",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "avocado",
+      "n": "牛油果",
+      "de": "Avocado, lose",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 79,
       "page": 3,
       "cat": "水果",
       "ingredientKeys": [],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "lidl-romanasalat",
-      "n": "罗马生菜",
-      "de": "Romana Salat",
+      "id": "lidl-salatmix",
+      "n": "混合沙拉菜",
+      "de": "Salat-Mix",
       "emoji": "🥦",
-      "qty": "1 Stück",
-      "price": 129,
+      "g": 125,
+      "price": 111,
       "page": 3,
       "cat": "蔬菜",
       "ingredientKeys": [
@@ -105,357 +137,212 @@ window.SPARK_WEEKLY = {
         "lettuce"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-gruene-paprika",
-      "n": "青椒",
-      "de": "Grüne Paprika",
+      "id": "lidl-spitzpaprika-rot",
+      "n": "红色尖椒",
+      "de": "Rote Spitzpaprika",
       "emoji": "🥦",
-      "g": 200,
-      "price": 149,
-      "plusPrice": 129,
+      "g": 500,
+      "price": 179,
       "page": 3,
       "cat": "蔬菜",
       "ingredientKeys": [
         "pepper"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "lidl-minze",
-      "n": "薄荷叶",
-      "de": "Minze, geschnitten",
+      "id": "cherrystrauchtomaten",
+      "n": "樱桃串番茄",
+      "de": "Cherrystrauchtomaten",
       "emoji": "🥦",
-      "g": 40,
-      "price": 79,
+      "g": 300,
+      "price": 199,
       "page": 3,
       "cat": "蔬菜",
-      "ingredientKeys": [],
+      "ingredientKeys": [
+        "tomato",
+        "cocktailtomato"
+      ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-bio-limetten",
-      "n": "有机青柠",
-      "de": "Bio Limetten",
-      "emoji": "🍎",
-      "qty": "4 Stück",
-      "price": 179,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "ananas",
-      "n": "菠萝",
-      "de": "Ananas, lose",
-      "emoji": "🍎",
-      "qty": "1 Stück",
-      "price": 149,
-      "plusPrice": 129,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [
-        "pineapple"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "litschi",
-      "n": "荔枝",
-      "de": "Litschi, lose",
-      "emoji": "🍎",
-      "g": 100,
-      "price": 49,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "lidl-zucchini",
-      "n": "西葫芦",
-      "de": "Zucchini, lose",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 159,
-      "page": 4,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "zucchini"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "lidl-gemueszwiebeln",
-      "n": "大洋葱",
-      "de": "Gemüsezwiebeln",
-      "emoji": "🥦",
-      "g": 750,
-      "price": 129,
-      "page": 4,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-helle-trauben",
-      "n": "无籽青葡萄",
-      "de": "Helle kernlose Trauben, lose",
-      "emoji": "🍎",
-      "g": 1000,
-      "price": 399,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "lidl-walnusshonigbrot",
-      "n": "核桃蜂蜜面包",
-      "de": "Walnuss-Honig-Brot",
+      "id": "lidl-schinken-kaese-croissant",
+      "n": "火腿奶酪可颂",
+      "de": "Schinken-Käse-Croissant",
       "emoji": "🍞",
-      "g": 380,
-      "price": 199,
+      "qty": "3 Stück",
+      "price": 237,
+      "plusPrice": 158,
       "page": 10,
       "cat": "主食",
       "ingredientKeys": [
         "bread",
-        "nuts"
+        "ham",
+        "cheese"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-berliner-mehrfrucht",
-      "n": "多果酱柏林甜甜圈",
-      "de": "Berliner Mehrfrucht",
+      "id": "lidl-bauernmildes",
+      "n": "农夫面包",
+      "de": "Bauernmildes",
       "emoji": "🍞",
-      "qty": "3 Stück",
-      "price": 90,
-      "page": 10,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-berliner",
-      "n": "柏林甜甜圈",
-      "de": "Berliner",
-      "emoji": "🍞",
-      "g": 450,
-      "price": 169,
-      "page": 10,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-crodots",
-      "n": "CroDots 派对甜点",
-      "de": "CroDots Party",
-      "emoji": "🍞",
-      "g": 156,
-      "price": 199,
-      "page": 10,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-ciabatta",
-      "n": "恰巴塔面包",
-      "de": "Ciabatta",
-      "emoji": "🍞",
-      "g": 300,
-      "price": 79,
-      "plusPrice": 59,
+      "g": 1000,
+      "price": 185,
+      "plusPrice": 139,
       "page": 10,
       "cat": "主食",
       "ingredientKeys": [
         "bread"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-schokodonut",
-      "n": "巧克力甜甜圈",
-      "de": "Schoko Donut mit Schokostreuseln",
+      "id": "lidl-doppelbroetchen",
+      "n": "双联小面包",
+      "de": "Doppelbrötchen",
       "emoji": "🍞",
       "qty": "3 Stück",
-      "price": 177,
-      "plusPrice": 118,
+      "price": 58,
       "page": 10,
       "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lammlachse",
-      "n": "香料腌羊里脊",
-      "de": "DELUXE Lammlachse in Gewürzmarinade",
-      "emoji": "🥩",
-      "g": 233,
-      "price": 699,
-      "page": 11,
-      "cat": "肉类",
       "ingredientKeys": [
-        "lamb"
+        "bread"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-lachsfilet-portionen",
-      "n": "挪威三文鱼柳份装",
-      "de": "FISCHERSTOLZ Norwegische Lachsfilet-Portionen mit Haut",
-      "emoji": "🐟",
+      "id": "lidl-haehnchen-minutenschnitzel",
+      "n": "鸡肉薄片排",
+      "de": "METZGERFRISCH Frische Hähnchen-Minutenschnitzel",
+      "emoji": "🥩",
       "g": 1000,
-      "price": 1599,
-      "page": 11,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "salmon",
-        "fishfillet"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-rindersteak-mariniert",
-      "n": "腌制南美牛排",
-      "de": "Südamerikanisches Rinder-Steak, mariniert",
-      "emoji": "🥩",
-      "g": 285,
-      "price": 499,
-      "plusPrice": 399,
+      "price": 949,
       "page": 11,
       "cat": "肉类",
       "ingredientKeys": [
-        "beef"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-putenbrustschnitzel",
-      "n": "火鸡胸肉排",
-      "de": "METZGERFRISCH Frische Puten-Brustschnitzel",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 559,
-      "plusPrice": 469,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "turkey",
+        "chickenmeat",
         "schnitzel"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-schweinenackensteaks",
-      "n": "腌制猪颈排",
-      "de": "METZGERFRISCH Schweine-Nackensteaks, mariniert",
+      "id": "lidl-chuck-eye-steak",
+      "n": "美国 Chuck Eye 牛排",
+      "de": "DELUXE US Chuck-Eye-Steak",
       "emoji": "🥩",
-      "g": 750,
-      "price": 444,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-rinderhack",
-      "n": "新鲜牛肉馅",
-      "de": "METZGERFRISCH Frisches Rinder-Hackfleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 469,
+      "g": 400,
+      "price": 799,
       "page": 11,
       "cat": "肉类",
       "ingredientKeys": [
-        "ground",
         "beef"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-hackfleisch-light",
-      "n": "低脂混合肉馅",
-      "de": "METZGERFRISCH Frisches Hackfleisch Light, gemischt",
+      "id": "lidl-kasseler-minutensteaks",
+      "n": "Kasseler 薄片排",
+      "de": "METZGERFRISCH Kasseler-Minutensteaks",
       "emoji": "🥩",
-      "g": 1000,
-      "price": 649,
+      "g": 400,
+      "price": 379,
+      "plusPrice": 299,
       "page": 11,
       "cat": "肉类",
       "ingredientKeys": [
-        "ground"
+        "ham"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-haehnchenunterkeulen",
-      "n": "鸡下腿大包装",
-      "de": "METZGERFRISCH Frische Hähnchen-Unterkeulen XXL",
+      "id": "whitetiger",
+      "n": "白虎虾仁熟剥壳",
+      "de": "FISCHERSTOLZ ASC White Tiger Garnelen, gekocht und geschält",
+      "emoji": "🐟",
+      "g": 220,
+      "price": 379,
+      "plusPrice": 319,
+      "page": 11,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "shrimp",
+        "cookedshrimp"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-schollenfilet",
+      "n": "太平洋鲽鱼柳",
+      "de": "FISCHERSTOLZ MSC Pazifisches Schollenfilet",
+      "emoji": "🐟",
+      "g": 249,
+      "price": 399,
+      "page": 11,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-rindergulasch",
+      "n": "炖牛肉块",
+      "de": "METZGERFRISCH Rindergulasch",
       "emoji": "🥩",
       "g": 1000,
+      "price": 1399,
+      "page": 11,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "beef",
+        "beefstew"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "chickenlegs",
+      "n": "新鲜鸡腿",
+      "de": "METZGERFRISCH Frische Hähnchen-Schenkel",
+      "emoji": "🥩",
+      "g": 1100,
       "price": 399,
       "page": 11,
       "cat": "肉类",
@@ -464,2555 +351,3667 @@ window.SPARK_WEEKLY = {
         "chicken"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-kerrygold-extra",
-      "n": "Kerrygold 黄油大包装",
-      "de": "KERRYGOLD extra XXL",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 195,
-      "plusPrice": 185,
-      "page": 12,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "butter",
-        "spreadbutter"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-gustavo-pizza",
-      "n": "石炉披萨",
-      "de": "GUSTAVO GUSTO Steinofenpizza",
-      "emoji": "🧊",
-      "g": 410,
-      "price": 369,
-      "plusPrice": 349,
-      "page": 13,
-      "cat": "冷冻食品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-herta-finesse",
-      "n": "Herta 冷切肉片",
-      "de": "HERTA Finesse",
+      "id": "lidl-putenbrustfilet",
+      "n": "火鸡胸柳",
+      "de": "METZGERFRISCH Frisches Putenbrustfilet",
       "emoji": "🥩",
-      "g": 100,
-      "price": 139,
-      "page": 13,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-delverde-pasta",
-      "n": "Delverde 意面",
-      "de": "DELVERDE Pasta",
-      "emoji": "🍞",
       "g": 1000,
-      "price": 169,
-      "page": 13,
-      "cat": "主食",
-      "ingredientKeys": [
-        "pasta"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-mueller-kefir",
-      "n": "Müller 开菲尔/咸酸奶饮",
-      "de": "MÜLLER Kalinka Kefir / Ayran",
-      "emoji": "🧃",
-      "g": 500,
-      "price": 129,
-      "plusPrice": 88,
-      "page": 13,
-      "cat": "饮品",
-      "ingredientKeys": [
-        "milk",
-        "yogurt"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-hitchcock-shots",
-      "n": "Hitchcock 果汁 shot",
-      "de": "HITCHCOCK Shots",
-      "emoji": "🧃",
-      "qty": "500 ml",
-      "price": 379,
-      "page": 13,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-mueller-froop",
-      "n": "Müller Froop 酸奶",
-      "de": "MÜLLER Froop",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 44,
-      "page": 14,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "yogurt"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-arla-butter",
-      "n": "Arla 黄油",
-      "de": "ARLA Kaergarden Butter",
-      "emoji": "🧀",
-      "g": 250,
-      "price": 139,
-      "page": 14,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "butter"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-appel-hering",
-      "n": "Appel 鲱鱼柳",
-      "de": "APPEL Zarte Filets vom Hering",
-      "emoji": "🐟",
-      "g": 200,
-      "price": 111,
-      "page": 14,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-patros-weisskaese",
-      "n": "Patros 白奶酪大包装",
-      "de": "PATROS Weißkäse XXL",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 222,
-      "page": 14,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-aoste-stickado",
-      "n": "Aoste 风干肉条",
-      "de": "AOSTE Stickado / Longhetti / Brot-Duo",
-      "emoji": "🥩",
-      "g": 60,
-      "price": 179,
-      "page": 14,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-babybel",
-      "n": "Babybel 迷你奶酪",
-      "de": "BABYBEL Mini Original",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 299,
-      "page": 15,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-rama-culinesse",
-      "n": "Rama 烹饪奶油大包装",
-      "de": "RAMA Culinesse XXL",
-      "emoji": "🧀",
-      "qty": "700 ml",
-      "price": 199,
-      "page": 15,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cream",
-        "creamfine"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-haferflocken",
-      "n": "细燕麦片大包装",
-      "de": "CROWN-FIELD Zarte Haferflocken XXL",
-      "emoji": "🍞",
-      "g": 1000,
-      "price": 119,
-      "page": 15,
-      "cat": "主食",
-      "ingredientKeys": [
-        "oats"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-schokocreme-xxl",
-      "n": "双色巧克力酱大包装",
-      "de": "MISTER CHOC Duo Schoko Creme XXL",
-      "emoji": "🛒",
-      "g": 1000,
-      "price": 339,
-      "page": 15,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-crepes",
-      "n": "可丽饼大包装",
-      "de": "KUCHENZAUBER Crêpes XXL",
-      "emoji": "🍞",
-      "g": 576,
-      "price": 399,
-      "page": 15,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-grand-dessert",
-      "n": "Ehrmann 甜点杯",
-      "de": "EHRMANN Grand Dessert",
-      "emoji": "🧀",
-      "g": 190,
-      "price": 49,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-bresso",
-      "n": "Bresso 奶油奶酪",
-      "de": "BRESSO Frischkäse",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 129,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-folepi",
-      "n": "Fol Epi 切片奶酪",
-      "de": "FOL EPI Käsescheiben",
-      "emoji": "🧀",
-      "g": 90,
-      "price": 149,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-gouda-xxl",
-      "n": "Milbona 年轻高达奶酪大包装",
-      "de": "MILBONA Gouda Jung XXL",
-      "emoji": "🧀",
-      "g": 700,
-      "price": 479,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-backkaese",
-      "n": "烤奶酪",
-      "de": "ALPENHAIN Back-Käse",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 199,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese",
-        "ovencheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-pfannengnocchi",
-      "n": "平底锅意式土豆团",
-      "de": "HILCONA Pfannen-Gnocchi",
-      "emoji": "🍞",
-      "g": 750,
-      "price": 249,
-      "page": 16,
-      "cat": "主食",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-smarties-joghurt",
-      "n": "Smarties 酸奶",
-      "de": "NESTLÉ Smarties & Joghurt",
-      "emoji": "🧀",
-      "g": 120,
-      "price": 66,
-      "page": 16,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "yogurt"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-sauce-hollandaise",
-      "n": "荷兰酱",
-      "de": "LUKULL Sauce Hollandaise",
-      "emoji": "🧂",
-      "qty": "250 ml",
-      "price": 149,
-      "page": 16,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rinderfondue",
-      "n": "牛肉火锅肉片",
-      "de": "METZGERFRISCH Rinder-Fonduefleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 649,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-racletteplatte-fleisch",
-      "n": "Raclette 混合肉盘",
-      "de": "Racletteplatte, gemischt (Schwein und Rind)",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 549,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-schweinefondue",
-      "n": "猪肉火锅肉片",
-      "de": "Frisches Schweine-Fonduefleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 299,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-kalbsfondue",
-      "n": "小牛肉火锅肉片",
-      "de": "DELUXE Frisches Kalbs-Fonduefleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 1199,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "veal"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "putenfondue",
-      "n": "火鸡火锅肉片",
-      "de": "Frisches Puten-Fonduefleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 449,
-      "page": 18,
+      "price": 849,
+      "page": 11,
       "cat": "肉类",
       "ingredientKeys": [
         "turkey"
       ],
       "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "haehnchenraclette",
-      "n": "鸡肉 Raclette 肉",
-      "de": "Frisches Hähnchen-Raclette",
-      "emoji": "🥩",
-      "g": 800,
-      "price": 749,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chicken"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-haehnchenfondue",
-      "n": "鸡肉火锅肉片",
-      "de": "Frisches Hähnchen-Fonduefleisch",
-      "emoji": "🥩",
-      "g": 500,
-      "price": 499,
-      "page": 18,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chicken"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-bacon-xxl",
-      "n": "培根大包装",
-      "de": "DULANO Delikatess Bacon XXL",
-      "emoji": "🥩",
-      "g": 200,
-      "price": 199,
-      "page": 19,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-milram-quark",
-      "n": "Milram 香草夸克/酸奶油/黄瓜酸奶酱",
-      "de": "MILRAM Frühlingsquark / Sour Cream / Tzatziki",
+      "id": "lidl-arla-skyr",
+      "n": "Arla Skyr 原味",
+      "de": "ARLA Skyr Natur",
       "emoji": "🧀",
-      "g": 379,
-      "price": 199,
-      "page": 19,
-      "cat": "蛋奶",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-knorr-saucen",
-      "n": "Knorr 美食酱汁",
-      "de": "KNORR Schlemmersaucen",
-      "emoji": "🧂",
-      "qty": "250 ml",
-      "price": 99,
-      "page": 19,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-meggle-brot",
-      "n": "Meggle 香草面包大包装",
-      "de": "MEGGLE Brot XXL",
-      "emoji": "🍞",
-      "g": 250,
-      "price": 179,
-      "page": 19,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-meggle-kraeutertube",
-      "n": "Meggle 香草黄油管装",
-      "de": "MEGGLE Kräuter-Tube",
-      "emoji": "🧂",
-      "qty": "80 ml",
-      "price": 149,
-      "page": 19,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "butter"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "emmiraclette",
-      "n": "Emmi Raclette 奶酪",
-      "de": "EMMI Raclette Classic",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 299,
-      "page": 19,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-milbona-raclette-selection",
-      "n": "Milbona Selection Raclette 奶酪",
-      "de": "MILBONA SELECTION Raclette Käse",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 199,
-      "page": 19,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-antipasti-mix",
-      "n": "Antipasti 混合开胃菜",
-      "de": "LET'S HAVE A PARTY Antipasti Mix",
-      "emoji": "🛒",
-      "g": 390,
-      "price": 399,
-      "page": 20,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "mixedpickles",
-      "n": "小银洋葱/混合腌菜",
-      "de": "LET'S HAVE A PARTY Silberzwiebeln / Mixed Pickles",
-      "emoji": "🥦",
-      "g": 580,
-      "price": 119,
-      "page": 20,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "pickles"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-raclette-variation",
-      "n": "Raclette 奶酪拼盘",
-      "de": "LET'S HAVE A PARTY Raclette-Variation",
-      "emoji": "🧀",
-      "g": 600,
-      "price": 649,
-      "page": 20,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-party-raclettekaese",
-      "n": "派对 Raclette 奶酪",
-      "de": "LET'S HAVE A PARTY Raclette Käse",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 449,
-      "page": 20,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "maiskoelbchen",
-      "n": "小玉米笋罐头",
-      "de": "LET'S HAVE A PARTY Maiskölbchen",
-      "emoji": "🥦",
-      "qty": "370 ml",
-      "price": 89,
-      "page": 20,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "corn"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-raclette-speck",
-      "n": "Raclette 培根",
-      "de": "LET'S HAVE A PARTY Raclette Speck",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 229,
-      "page": 20,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-apero-snack",
-      "n": "风干香肠小食",
-      "de": "LET'S HAVE A PARTY Apero Snack Fuet / Jamón / Chorizo",
-      "emoji": "🥩",
-      "g": 70,
-      "price": 199,
-      "page": 20,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-frikadellen-xxl",
-      "n": "肉丸大包装",
-      "de": "LET'S HAVE A PARTY Delikatess Frikadellen XXL",
-      "emoji": "🥩",
-      "g": 600,
-      "price": 299,
-      "page": 20,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ground"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-pizzatasche",
-      "n": "披萨口袋大包装",
-      "de": "TRATTORIA ALFREDO Pizzatasche XXL",
-      "emoji": "🧊",
-      "g": 480,
-      "price": 399,
-      "page": 21,
-      "cat": "冷冻食品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-pommes-xxl",
-      "n": "冷冻波浪薯条大包装",
-      "de": "HARVEST BASKET Wellenschnitt Pommes XXL, tiefgefroren",
-      "emoji": "🧊",
-      "g": 2500,
-      "price": 299,
-      "page": 21,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-chickenwings-xxl",
-      "n": "鸡翅大包装",
-      "de": "CHEF SELECT Chicken Wings XXL",
-      "emoji": "🧊",
-      "g": 1000,
-      "price": 499,
-      "page": 21,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "chickenwing",
-        "chicken"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-kaesemix-xxl",
-      "n": "四种奶酪碎大包装",
-      "de": "MILBONA 4-Käse-Mix XXL",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 299,
-      "page": 21,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-filetroulade",
-      "n": "肉卷冷切大包装",
-      "de": "DULANO Delikatess-Filetroulade XXL",
-      "emoji": "🥩",
-      "g": 200,
-      "price": 229,
-      "page": 21,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-schinkenwuerfel",
-      "n": "火腿丁大包装",
-      "de": "DULANO Delikatess-Schinkenwürfel XXL",
-      "emoji": "🥩",
-      "g": 180,
-      "price": 199,
-      "page": 21,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-erdnuesse-xxl",
-      "n": "花生大包装",
-      "de": "ALESTO Erdnüsse XXL",
-      "emoji": "🛒",
-      "g": 1000,
-      "price": 319,
-      "page": 21,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "peanut",
-        "nuts"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-poffertjes",
-      "n": "荷兰小松饼",
-      "de": "Poffertjes Mini Pfannkuchen",
-      "emoji": "🍞",
-      "g": 625,
-      "price": 279,
-      "page": 21,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-garnelenring",
-      "n": "白虎虾圈",
-      "de": "DELUXE ASC White Tiger Garnelenring",
-      "emoji": "🐟",
-      "g": 300,
-      "price": 499,
-      "page": 22,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "shrimp",
-        "cookedshrimp"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-msc-garnelen",
-      "n": "MSC 虾仁大包装",
-      "de": "DELUXE MSC Garnelen",
-      "emoji": "🐟",
-      "g": 1000,
-      "price": 899,
-      "page": 22,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "shrimp"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-bresaola",
-      "n": "意式风干牛肉",
-      "de": "DELUXE Bresaola della Valtellina g.g.A.",
-      "emoji": "🥩",
-      "g": 80,
-      "price": 299,
-      "page": 22,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "smokedsalmon",
-      "n": "苏格兰烟熏三文鱼",
-      "de": "DELUXE Schottischer Räucherlachs",
-      "emoji": "🐟",
-      "g": 300,
-      "price": 799,
-      "page": 22,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "smokedsalmon",
-        "salmon"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-lachsforelle-geraeuchert",
-      "n": "丹麦冷熏三文鳟",
-      "de": "DELUXE ASC Kaltgeräucherte Dänische Lachsforelle",
-      "emoji": "🐟",
-      "g": 300,
-      "price": 899,
-      "page": 22,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "smokedsalmon",
-        "fishfillet"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-deluxe-raclette",
-      "n": "Deluxe Raclette 奶酪",
-      "de": "DELUXE Raclette",
-      "emoji": "🧀",
-      "g": 200,
-      "price": 319,
-      "page": 22,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "racletteplatte",
-      "n": "瑞士 Raclette 奶酪盘",
-      "de": "DELUXE Schweizer Raclette Platte",
-      "emoji": "🧀",
-      "g": 300,
-      "price": 349,
-      "page": 22,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-ajvar",
-      "n": "手工 Ajvar 辣椒酱",
-      "de": "DELUXE Hausgemachter Ajvar",
-      "emoji": "🧂",
-      "g": 530,
-      "price": 499,
-      "page": 23,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-dessert-spezialitaeten",
-      "n": "Milbona 特色甜点",
-      "de": "MILBONA Dessert Spezialitäten",
-      "emoji": "🧀",
-      "g": 500,
-      "price": 299,
-      "page": 23,
-      "cat": "蛋奶",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "zitronen",
-      "n": "有机柠檬",
-      "de": "Bio Zitronen",
-      "emoji": "🍎",
-      "qty": "1 Stück",
-      "price": 59,
-      "page": 44,
-      "cat": "水果",
-      "ingredientKeys": [
-        "lemon"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_APP51_2026/8052076/11526440-33_digital-image.png?impolicy=s-offers&imwidth=400"
-    },
-    {
-      "id": "lidl-rote-aepfel",
-      "n": "红苹果",
-      "de": "Rote Äpfel",
-      "emoji": "🍎",
-      "g": 2000,
-      "price": 249,
-      "page": 44,
-      "cat": "水果",
-      "ingredientKeys": [
-        "apple"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "cherrytomaten",
-      "n": "枣型樱桃番茄",
-      "de": "Dattelcherrytomaten",
-      "emoji": "🥦",
-      "g": 500,
-      "price": 189,
-      "plusPrice": 169,
-      "page": 44,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "tomato"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-suppengruen",
-      "n": "德式汤菜包",
-      "de": "Deutsches Suppengrün",
-      "emoji": "🥦",
-      "g": 800,
-      "price": 129,
-      "page": 44,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "mixedveg"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-cote-de-boeuf",
-      "n": "带骨肉眼牛排",
-      "de": "SANSIBAR DELUXE Côte de Boeuf",
-      "emoji": "🥩",
-      "g": 1400,
-      "price": 1999,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-lammmedaillons",
-      "n": "盐沼羊肉小排",
-      "de": "Medaillons vom Salzwiesenlamm",
-      "emoji": "🥩",
-      "g": 225,
-      "price": 449,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "lamb"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-cevapcici",
-      "n": "Cevapcici 肉肠大包装",
-      "de": "METZGERFRISCH Cevapcici XXL",
-      "emoji": "🥩",
-      "g": 800,
-      "price": 599,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ground"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-thunfischfilet",
-      "n": "金枪鱼柳",
-      "de": "FISCHERSTOLZ MSC Thunfisch Filetportionen",
-      "emoji": "🐟",
-      "g": 200,
-      "price": 449,
-      "page": 45,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-rinderrouladen",
-      "n": "牛肉卷大包装",
-      "de": "XXL Rinder-Rouladen",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 1499,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef",
-        "roulade"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-putenhacksteaks",
-      "n": "腌制火鸡肉饼大包装",
-      "de": "XXL Putenhacksteaks, mariniert",
-      "emoji": "🥩",
-      "g": 720,
-      "price": 449,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "turkey",
-        "ground"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-chickennuggets",
-      "n": "鸡块配蘸酱大包装",
-      "de": "XXL Chicken Nuggets mit Curry- und Süß-Sauer-Dip",
-      "emoji": "🧊",
-      "g": 1300,
-      "price": 799,
-      "page": 45,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "chicken"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-schweine-minutensteaks",
-      "n": "猪肉薄排大包装",
-      "de": "XXL Frische Schweine-Minutensteaks",
-      "emoji": "🥩",
-      "g": 800,
-      "price": 449,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "cordonbleu",
-      "n": "蓝带鸡排大包装",
-      "de": "XXL Cordon Bleu-Schnitte",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 599,
-      "page": 45,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chicken",
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-piccolinis",
-      "n": "迷你披萨大包装",
-      "de": "WAGNER Piccolinis XXL",
-      "emoji": "🧊",
-      "g": 1200,
-      "price": 699,
-      "page": 46,
-      "cat": "冷冻食品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-frosta-fertiggericht",
-      "n": "Frosta 冷冻即食餐",
-      "de": "FROSTA Fertiggericht",
-      "emoji": "🧊",
       "g": 450,
-      "price": 299,
-      "plusPrice": 249,
-      "page": 47,
-      "cat": "冷冻食品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-erasco-eintopf",
-      "n": "Erasco 炖菜罐头",
-      "de": "ERASCO Eintopf",
-      "emoji": "🛒",
-      "qty": "750 ml",
-      "price": 199,
-      "page": 47,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-backmischung",
-      "n": "Dr. Oetker 烘焙粉",
-      "de": "DR. OETKER Backmischung",
-      "emoji": "🍞",
-      "g": 380,
-      "price": 249,
-      "page": 47,
-      "cat": "主食",
-      "ingredientKeys": [
-        "flour"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-gewuerzmischung",
-      "n": "Just Spices 香料混合",
-      "de": "JUST SPICES Gewürzmischung",
-      "emoji": "🧂",
-      "g": 50,
-      "price": 299,
-      "page": 47,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-hohes-c-shots",
-      "n": "Hohes C 维生素果汁 shot",
-      "de": "HOHES C Vitamin Shots",
-      "emoji": "🧃",
-      "qty": "330 ml",
-      "price": 169,
-      "page": 47,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-nestle-cerealien",
-      "n": "雀巢早餐谷物",
-      "de": "NESTLÉ Cerealien",
-      "emoji": "🍞",
-      "g": 200,
-      "price": 249,
-      "page": 47,
-      "cat": "主食",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-nutella",
-      "n": "Nutella 榛子巧克力酱",
-      "de": "NUTELLA",
-      "emoji": "🛒",
-      "g": 825,
-      "price": 579,
-      "page": 47,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-landliebe-joghurt",
-      "n": "Landliebe 酸奶",
-      "de": "LANDLIEBE Joghurt",
-      "emoji": "🧀",
-      "g": 500,
-      "price": 111,
-      "page": 48,
+      "price": 129,
+      "page": 12,
       "cat": "蛋奶",
       "ingredientKeys": [
         "yogurt"
       ],
       "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-sonnenblumenoel",
-      "n": "纯葵花籽油",
-      "de": "VITA D'OR Reines Sonnenblumenöl",
-      "emoji": "🧂",
-      "qty": "1 l",
-      "price": 159,
-      "page": 48,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "oil"
-      ],
-      "market": "Lidl",
-      "start": "2026-12-30",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "lidl-double-cheeseburger",
-      "n": "双层芝士汉堡",
-      "de": "Double Cheeseburger",
+      "id": "lidl-iglo-filegro",
+      "n": "Iglo 鱼柳",
+      "de": "IGLO Filegro",
       "emoji": "🧊",
-      "g": 1050,
-      "price": 999,
-      "page": 50,
+      "g": 250,
+      "price": 349,
+      "page": 13,
       "cat": "冷冻食品",
       "ingredientKeys": [
-        "beef",
-        "bread",
-        "cheese"
+        "fishfillet"
       ],
       "market": "Lidl",
-      "start": "2027-01-02",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-express-reis",
-      "n": "即食米饭",
-      "de": "BEN'S ORIGINAL Express Reis",
-      "emoji": "🍞",
-      "g": 250,
-      "price": 99,
-      "page": 50,
-      "cat": "主食",
-      "ingredientKeys": [
-        "rice",
-        "cookedrice"
-      ],
-      "market": "Lidl",
-      "start": "2027-01-02",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "lidl-milram-kaesescheiben",
-      "n": "Milram 切片奶酪大包装",
-      "de": "MILRAM Käsescheiben XXL",
-      "emoji": "🧀",
-      "g": 260,
-      "price": 222,
-      "page": 50,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "Lidl",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "lidl-vollmilch",
-      "n": "常温全脂牛奶整箱",
-      "de": "MILBONA Haltbare Vollmilch 3.5% Fett",
+      "id": "lidl-chestrings",
+      "n": "Cheestrings 马苏里拉奶酪条",
+      "de": "CHESTRINGS Original Mozzarella",
       "emoji": "🧀",
-      "qty": "12 x 1 l",
-      "price": 900,
-      "page": 50,
+      "g": 80,
+      "price": 199,
+      "page": 13,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "mozzarella",
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-ehrmann-almighurt",
+      "n": "Ehrmann Almighurt 酸奶",
+      "de": "EHRMANN Almighurt",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 39,
+      "page": 13,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "photo": "https://img.rewe-static.de/Rewe52_2026/6871550/9128910-57_digital-image.png?impolicy=s-sod-offers&imwidth=400"
+    },
+    {
+      "id": "barillapasta",
+      "n": "Barilla 意面",
+      "de": "BARILLA Pasta",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 99,
+      "page": 13,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "milk",
+      "n": "新鲜牛奶 3.8%",
+      "de": "BÄRENMARKE Frische Milch 3,8% Fett",
+      "emoji": "🧀",
+      "qty": "1 l",
+      "price": 99,
+      "page": 13,
       "cat": "蛋奶",
       "ingredientKeys": [
         "milk"
       ],
       "market": "Lidl",
-      "start": "2027-01-02",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-orange",
-      "n": "橙子",
-      "de": "Orangen",
-      "emoji": "🍎",
-      "g": 1000,
-      "price": 229,
-      "page": 1,
-      "cat": "水果",
-      "ingredientKeys": [
-        "orange"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "photo": "https://img.rewe-static.de/Rewe52_2026/4740882/34573407-21_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-schweine-lachsbraten",
-      "n": "无骨猪里脊烤肉",
-      "de": "Schweine Lachsbraten ohne Knochen",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 79,
-      "page": 1,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "porklean"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-gruyere",
-      "n": "Le Gruyère 硬奶酪",
-      "de": "Le Gruyère AOP",
+      "id": "lidl-brunch",
+      "n": "Brunch 涂抹酱",
+      "de": "BRUNCH Brotaufstrich",
       "emoji": "🧀",
-      "g": 100,
-      "price": 249,
-      "page": 2,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "photo": "https://img.rewe-static.de/Rewe52_2026/7259886/28239385-36_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-zitrone",
-      "n": "柠檬",
-      "de": "Zitrone",
-      "emoji": "🍎",
-      "qty": "1 Stück",
-      "price": 59,
-      "page": 2,
-      "cat": "水果",
-      "ingredientKeys": [
-        "lemon"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-lauchzwiebeln",
-      "n": "小葱",
-      "de": "Lauchzwiebeln",
-      "emoji": "🥦",
-      "qty": "1 Bund",
-      "price": 49,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "scallion"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-raclette-le-rustique",
-      "n": "Le Rustique Raclette 奶酪",
-      "de": "Le Rustique Raclette ohne Rinde",
-      "emoji": "🧀",
-      "g": 360,
-      "price": 444,
-      "page": 2,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-wiesenhof-aufschnitt",
-      "n": "Wiesenhof 禽肉冷切片",
-      "de": "Wiesenhof Geflügel Aufschnitt",
-      "emoji": "🥩",
-      "g": 80,
-      "price": 149,
-      "page": 2,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-followfood-thunfisch",
-      "n": "Followfood 金枪鱼罐头",
-      "de": "Followfood Thunfisch Filets in nativem Bio Olivenöl extra",
-      "emoji": "🐟",
-      "g": 160,
-      "price": 279,
-      "page": 3,
-      "cat": "海鲜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-knorr-schlemmersauce",
-      "n": "Knorr 美食酱汁",
-      "de": "Knorr Schlemmersauce",
-      "emoji": "🧂",
-      "qty": "250 ml",
-      "price": 99,
-      "page": 3,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-avocado-hass",
-      "n": "哈斯牛油果",
-      "de": "Avocado Hass",
-      "emoji": "🍎",
-      "qty": "1 Stück",
-      "price": 88,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-clementinen",
-      "n": "带叶克莱门氏小柑橘",
-      "de": "Blattclementinen",
-      "emoji": "🍎",
-      "g": 750,
-      "price": 199,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [
-        "mandarin"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_APP52_2026/9881679/34638539-11_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-granatapfel",
-      "n": "石榴",
-      "de": "Granatapfel",
-      "emoji": "🍎",
-      "qty": "1 Stück",
-      "price": 159,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-honigmelone",
-      "n": "蜜瓜",
-      "de": "Honigmelone",
-      "emoji": "🍎",
-      "g": 1000,
-      "price": 149,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "rewe-limetten",
-      "n": "青柠四件装",
-      "de": "Limetten",
-      "emoji": "🍎",
-      "qty": "4 Stück",
-      "price": 119,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-apple",
-      "n": "红苹果",
-      "de": "Rote Tafeläpfel",
-      "emoji": "🍎",
-      "g": 1000,
-      "price": 179,
-      "page": 4,
-      "cat": "水果",
-      "ingredientKeys": [
-        "apple"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_APP52_2026/8854096/34639317-21_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-strauchtomaten",
-      "n": "串番茄",
-      "de": "Strauchtomaten",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 149,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "tomato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-speisezwiebeln",
-      "n": "食用洋葱",
-      "de": "Speisezwiebeln",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 59,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-salatgurke",
-      "n": "黄瓜",
-      "de": "Salatgurke",
-      "emoji": "🥦",
-      "qty": "1 Stück",
-      "price": 59,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "cucumber"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-mini-rispentomaten",
-      "n": "迷你串番茄",
-      "de": "Mini Rispentomaten",
-      "emoji": "🥦",
-      "g": 400,
-      "price": 129,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "tomato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-raclette-kartoffeln",
-      "n": "Raclette 土豆",
-      "de": "Speisekartoffeln Raclette",
-      "emoji": "🥦",
-      "g": 1500,
-      "price": 159,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-rote-bete",
-      "n": "红甜菜",
-      "de": "Rote Bete",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 99,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-staudensellerie",
-      "n": "西芹",
-      "de": "Staudensellerie",
-      "emoji": "🥦",
-      "qty": "1 Stück",
-      "price": 99,
-      "page": 5,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "celery"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-steinhaus-krustenbraten",
-      "n": "Steinhaus 脆皮烤肉",
-      "de": "Steinhaus Krustenbraten",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 199,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-el-pozo-chorizo",
-      "n": "El Pozo 乔利佐香肠",
-      "de": "El Pozo Chorizo extra pikante",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 159,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-wilhelm-brandenburg-eintopf",
-      "n": "Wilhelm Brandenburg 炖菜",
-      "de": "Wilhelm Brandenburg Gulaschsuppe",
-      "emoji": "🛒",
-      "g": 500,
-      "price": 333,
-      "page": 6,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-deutsche-see-garnelen",
-      "n": "Deutsche See 虾仁小锅",
-      "de": "Deutsche See ASC Garnelen Pfännchen",
-      "emoji": "🐟",
-      "g": 150,
-      "price": 399,
-      "page": 6,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "shrimp"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-butchers-haehnchen-schnitzel",
-      "n": "Butcher's 鸡肉快煎排",
-      "de": "Butchers Barbecue Hähnchen Minuten Schnitzel",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 1199,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chicken",
-        "schnitzel"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-butchers-beef-rib",
-      "n": "Butcher's 单根牛肋排",
-      "de": "Butchers Barbecue Single Beef Rib",
-      "emoji": "🥩",
-      "g": 430,
-      "price": 799,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-butchers-tomahawk",
-      "n": "Butcher's 战斧牛排",
-      "de": "Butcher's Tomahawk Steak",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 2999,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef",
-        "beeftender"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-burgerpatties",
-      "n": "Butcher's 压扁汉堡肉饼",
-      "de": "Butchers Smash Burger Patties",
-      "emoji": "🥩",
-      "g": 400,
-      "price": 599,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef",
-        "ground"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_Center_HZ52_2026/7938024/34451609-26_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-butchers-wagyu",
-      "n": "Butcher's 和牛肉",
-      "de": "Butchers Wagyu Beef Burger Patties",
-      "emoji": "🥩",
-      "g": 230,
-      "price": 499,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-butchers-crispy-chicken",
-      "n": "Butcher's 脆皮鸡",
-      "de": "Butchers Crispy Chicken Burger Patties",
-      "emoji": "🥩",
-      "g": 200,
-      "price": 199,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chicken"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-bergader-bergbauern",
-      "n": "Bergader 奶酪",
-      "de": "Bergader Bergbauern Käse",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 159,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-reinert-schinken-nuggetz",
-      "n": "Reinert 火腿小块",
-      "de": "Reinert Schinken Nuggetz",
-      "emoji": "🥩",
-      "g": 150,
-      "price": 199,
-      "page": 7,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-bergader-almzeit",
-      "n": "Bergader Almzeit 奶酪",
-      "de": "Bergader Almzeit",
-      "emoji": "🧀",
-      "g": 175,
-      "price": 199,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-kaeserebellen-heublumen",
-      "n": "Käserebellen 干草花奶酪",
-      "de": "Käserebellen Heublumen Rebell",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 199,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-zimbo-zwiebelmett",
-      "n": "Zimbo 洋葱生肉酱",
-      "de": "Zimbo Zwiebelmett",
-      "emoji": "🥩",
-      "g": 120,
-      "price": 149,
-      "page": 7,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-wiltmann-salami",
-      "n": "Wiltmann 萨拉米",
-      "de": "Wiltmann Salami",
-      "emoji": "🥩",
-      "g": 80,
-      "price": 139,
-      "page": 7,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-chaumes-saint-albray",
-      "n": "Chaumes 软奶酪",
-      "de": "Chaumes",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 179,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-hot-dog-rolls",
-      "n": "热狗面包",
-      "de": "REWE Beste Wahl Hot Dog Rolls Brioche",
-      "emoji": "🍞",
-      "g": 270,
-      "price": 199,
-      "page": 7,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-arla-buko",
-      "n": "Arla Buko 奶油奶酪",
-      "de": "Arla Buko Natur",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 88,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-sweet-ananas-wuerfel",
-      "n": "甜菠萝块",
-      "de": "Sweet Ananas Würfel",
-      "emoji": "🍎",
-      "g": 200,
-      "price": 179,
-      "page": 8,
-      "cat": "水果",
-      "ingredientKeys": [
-        "pineapple"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-salat-winter",
-      "n": "REWE 冬季沙拉菜",
-      "de": "REWE Beste Wahl Salat Winter Edition",
-      "emoji": "🥦",
-      "g": 120,
-      "price": 99,
-      "page": 8,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "salad"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-true-fruits-smoothie",
-      "n": "True Fruits 果昔",
-      "de": "True Fruits Smoothie",
-      "emoji": "🧃",
-      "qty": "750 ml",
-      "price": 369,
-      "page": 8,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe51_2026/0119447/2353260-48_digital-image.png?impolicy=s-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-obstsalat-classic",
-      "n": "经典水果沙拉",
-      "de": "Obstsalat Classic",
-      "emoji": "🍎",
-      "g": 500,
-      "price": 399,
-      "page": 8,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-alpro-soja-natur",
-      "n": "Alpro 原味大豆酸奶替代",
-      "de": "Alpro Soja Natur",
-      "emoji": "🛒",
-      "g": 400,
-      "price": 179,
-      "page": 10,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-kerrygold",
-      "n": "Kerrygold 无盐黄油",
-      "de": "Kerrygold Extra Ungesalzen",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 229,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "butter"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/0793853/5586440-103_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-alpro-hafer-drink",
-      "n": "Alpro 燕麦饮",
-      "de": "Alpro Hafer Drink",
-      "emoji": "🧃",
-      "qty": "1 l",
-      "price": 149,
-      "page": 10,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-zott-sahne-joghurt",
-      "n": "Zott 奶油酸奶",
-      "de": "Zott Sahne Joghurt",
-      "emoji": "🧀",
-      "g": 140,
-      "price": 44,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "yogurt"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-gutfried-veggie-fleischwurst",
-      "n": "Gutfried 素肉肠",
-      "de": "Gutfried Veggie Fleischwurst",
-      "emoji": "🛒",
-      "g": 200,
-      "price": 249,
-      "page": 10,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "veganmeat"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-happy-day-saft",
-      "n": "Happy Day 果汁",
-      "de": "Happy Day Saft / Nektar",
-      "emoji": "🧃",
-      "qty": "1 l",
+      "g": 185,
       "price": 189,
-      "page": 11,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-bonduelle-mais-kidneybohnen",
-      "n": "Bonduelle 甜玉米罐头",
-      "de": "Bonduelle Goldmais",
-      "emoji": "🥦",
-      "g": 300,
-      "price": 111,
-      "page": 12,
-      "cat": "蔬菜",
+      "plusPrice": 129,
+      "page": 13,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "corn"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-green-force",
-      "n": "Green Force 素肉粉",
-      "de": "Green Force Wiener Art",
+      "id": "walnusskerne",
+      "n": "核桃仁",
+      "de": "ALESTO Walnusskerne",
       "emoji": "🛒",
-      "g": 180,
+      "g": 200,
       "price": 249,
-      "page": 12,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "veganmeat"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-bio-tofu",
-      "n": "REWE 有机烟熏豆腐",
-      "de": "REWE Bio pflanzlich Tofu Geräuchert",
-      "emoji": "🛒",
-      "g": 360,
-      "price": 179,
-      "page": 12,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "tofu"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-vegane-nuggets",
-      "n": "REWE 素鸡块",
-      "de": "REWE Beste Wahl pflanzlich Nuggets",
-      "emoji": "🛒",
-      "g": 300,
-      "price": 159,
-      "page": 12,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "veganmeat"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-max-pistazien",
-      "n": "Max 开心果",
-      "de": "Max Premium Pistazienkerne",
-      "emoji": "🛒",
-      "g": 150,
-      "price": 499,
-      "page": 12,
+      "plusPrice": 189,
+      "page": 13,
       "cat": "其他食材",
       "ingredientKeys": [
         "nuts"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-garnelen",
-      "n": "REWE 虾仁",
-      "de": "REWE Beste Wahl Garnelen",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 159,
-      "page": 13,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "shrimp"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-guacamole",
-      "n": "牛油果酱",
-      "de": "REWE Beste Wahl Guacamole",
-      "emoji": "🛒",
-      "g": 200,
-      "price": 189,
-      "page": 13,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-hummus",
-      "n": "鹰嘴豆泥",
-      "de": "REWE Beste Wahl Hummus",
-      "emoji": "🛒",
-      "g": 200,
-      "price": 129,
-      "page": 13,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-oliven-trio",
-      "n": "三色橄榄",
-      "de": "REWE Beste Wahl Oliven Trio",
-      "emoji": "🛒",
-      "g": 300,
-      "price": 299,
-      "page": 13,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-delverde-pasta-eliche",
-      "n": "Delverde 螺旋意面",
-      "de": "Delverde Pasta",
+      "id": "lidl-hilcona-teigwaren-xxl",
+      "n": "Hilcona 面食大包装",
+      "de": "HILCONA Teigwaren XXL",
       "emoji": "🍞",
-      "g": 500,
-      "price": 75,
+      "g": 750,
+      "price": 329,
       "page": 14,
       "cat": "主食",
       "ingredientKeys": [
         "pasta"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-thomy-oel",
-      "n": "Thomy 食用油",
-      "de": "Thomy Reines Sonnenblumenöl",
+      "id": "lidl-wiltmann-salami-xxl",
+      "n": "Wiltmann 萨拉米大包装",
+      "de": "WILTMANN Salami XXL",
+      "emoji": "🥩",
+      "g": 400,
+      "price": 299,
+      "page": 14,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-old-amsterdam",
+      "n": "Old Amsterdam 奶酪片大包装",
+      "de": "OLD AMSTERDAM Käsescheiben XXL",
+      "emoji": "🧀",
+      "g": 225,
+      "price": 369,
+      "page": 14,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-grana-padano",
+      "n": "Grana Padano 奶酪",
+      "de": "GIOVANNI FERRARI Grana Padano g.U.",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 399,
+      "page": 14,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-heinz-ketchup-mayo",
+      "n": "Heinz 番茄酱或蛋黄酱",
+      "de": "HEINZ Tomato Ketchup / Mayonnaise Das Original",
       "emoji": "🧂",
-      "qty": "750 ml",
-      "price": 222,
+      "qty": "800 ml",
+      "price": 333,
       "page": 14,
       "cat": "调味品",
       "ingredientKeys": [
-        "oil"
+        "tomatopaste"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-erasco-eintopf",
-      "n": "Erasco 罐头炖菜",
-      "de": "Erasco Eintopf",
-      "emoji": "🛒",
-      "g": 400,
+      "id": "lidl-valensina-saft",
+      "n": "Valensina 果汁",
+      "de": "VALENSINA Saft / Nektar",
+      "emoji": "🧃",
+      "qty": "1 l",
       "price": 149,
       "page": 14,
-      "cat": "其他食材",
+      "cat": "饮品",
       "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "edeka-pfannkuchen",
-      "n": "果酱甜甜圈",
-      "de": "Pfannkuchen",
+      "id": "lidl-oro-di-parma",
+      "n": "Oro di Parma 番茄罐头",
+      "de": "ORO DI PARMA Tomaten",
+      "emoji": "🥦",
+      "qty": "425 ml",
+      "price": 99,
+      "page": 16,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cannedtomato",
+        "tomato"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-pfanner-saft",
+      "n": "Pfanner 果汁饮品",
+      "de": "PFANNER Fruchtsaftgetränk",
+      "emoji": "🧃",
+      "qty": "1.5 l",
+      "price": 119,
+      "page": 16,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-flammkuchenteig",
+      "n": "火焰饼面团",
+      "de": "CHEF SELECT Frischer Flammkuchenteig",
       "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 35,
-      "page": 1,
+      "g": 280,
+      "price": 79,
+      "page": 17,
+      "cat": "主食",
+      "ingredientKeys": [
+        "flour"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-kaniasauce",
+      "n": "Kania 轻食酱",
+      "de": "KANIA Light Sauce",
+      "emoji": "🧂",
+      "qty": "300 ml",
+      "price": 179,
+      "page": 17,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-solevita-nektar",
+      "n": "Solevita 果汁",
+      "de": "SOLEVITA Fruchtnektar",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 179,
+      "page": 17,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-bioland-joghurt",
+      "n": "Bioland 酸奶 3.8%",
+      "de": "BIOLAND Cremiger Joghurt 3,8% Fett",
+      "emoji": "🧀",
+      "g": 1000,
+      "price": 159,
+      "page": 17,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-leberwurst",
+      "n": "Vemondo 纯素肝肠酱",
+      "de": "VEMONDO Vegane Leberwurst",
+      "emoji": "🛒",
+      "g": 150,
+      "price": 172,
+      "plusPrice": 154,
+      "page": 18,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-chunks",
+      "n": "Vemondo 纯素肉块替代",
+      "de": "VEMONDO Vegane Chunks-Alternative",
+      "emoji": "🛒",
+      "g": 185,
+      "price": 245,
+      "plusPrice": 220,
+      "page": 18,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat",
+        "tofu"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-teigwaren",
+      "n": "Vemondo 纯素面食",
+      "de": "VEMONDO Vegane Teigwaren",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 169,
+      "plusPrice": 152,
+      "page": 18,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-tortelloni",
+      "n": "Vemondo 纯素意大利饺",
+      "de": "VEMONDO Vegane Tortelloni",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 179,
+      "plusPrice": 161,
+      "page": 18,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta",
+        "dumplings"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-reibegenuss",
+      "n": "Vemondo 纯素芝士碎",
+      "de": "VEMONDO Veganer Reibegenuss",
+      "emoji": "🛒",
+      "g": 200,
+      "price": 129,
+      "plusPrice": 116,
+      "page": 21,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-aufstrich-papaya",
+      "n": "Vemondo 木瓜芒果咖喱涂抹酱",
+      "de": "VEMONDO Papaya-Mango-Curry Veganer Bio Brotaufstrich",
+      "emoji": "🛒",
+      "g": 180,
+      "price": 125,
+      "plusPrice": 112,
+      "page": 18,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-salat-aufstrich",
+      "n": "Vemondo 纯素沙拉涂抹酱",
+      "de": "VEMONDO Veganer Salat-/Brotaufstrich",
+      "emoji": "🛒",
+      "g": 200,
+      "price": 99,
+      "plusPrice": 89,
+      "page": 18,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-haferdrink",
+      "n": "Vemondo 有机燕麦奶",
+      "de": "VEMONDO Bio Barista Haferdrink",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 125,
+      "plusPrice": 112,
+      "page": 19,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "oats"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-matcha",
+      "n": "Vemondo 无奶抹茶饮",
+      "de": "VEMONDO Veganer No Milk Matcha",
+      "emoji": "🧃",
+      "qty": "330 ml",
+      "price": 99,
+      "plusPrice": 89,
+      "page": 19,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vemondo-knusperbrot",
+      "n": "Vemondo 纯素脆面包",
+      "de": "VEMONDO Veganes Knusperbrot Weizen",
+      "emoji": "🍞",
+      "g": 125,
+      "price": 119,
+      "plusPrice": 107,
+      "page": 19,
       "cat": "主食",
       "ingredientKeys": [
         "bread"
       ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "edeka-eisbergsalat",
-      "n": "球生菜",
-      "de": "GUT&GÜNSTIG Eisbergsalat, Klasse I, Spanien",
+      "id": "lidl-vemondo-fleisch-fisch-alt",
+      "n": "Vemondo 纯素肉鱼替代",
+      "de": "VEMONDO Vegane Fleisch-/Fischalternativen",
+      "emoji": "🛒",
+      "g": 200,
+      "price": 199,
+      "plusPrice": 179,
+      "page": 20,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-no-tuna",
+      "n": "Vemondo 纯素金枪鱼",
+      "de": "VEMONDO Veganer Thunfisch No Tuna",
+      "emoji": "🛒",
+      "g": 125,
+      "price": 199,
+      "plusPrice": 179,
+      "page": 20,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-frites-zwiebel",
+      "n": "Vemondo 冷冻牛油果条或洋葱圈",
+      "de": "VEMONDO Vegane Avocado Frites / Zwiebelringe, tiefgefroren",
+      "emoji": "🧊",
+      "g": 250,
+      "price": 249,
+      "plusPrice": 224,
+      "page": 20,
+      "cat": "冷冻食品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-fleischalt-xxl",
+      "n": "Vemondo 纯素肉替代大包装",
+      "de": "VEMONDO Vegane Fleischalternative XXL",
+      "emoji": "🛒",
+      "g": 400,
+      "price": 349,
+      "plusPrice": 314,
+      "page": 20,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-gemuesenuggets",
+      "n": "Vemondo 蔬菜块",
+      "de": "VEMONDO Vegane Gemüsenuggets",
+      "emoji": "🧊",
+      "g": 250,
+      "price": 199,
+      "plusPrice": 179,
+      "page": 20,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "mixedveg"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-falafel",
+      "n": "Vemondo 法拉费大包装",
+      "de": "VEMONDO Falafel XXL",
+      "emoji": "🛒",
+      "g": 240,
+      "price": 179,
+      "plusPrice": 161,
+      "page": 21,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-speckwuerfel",
+      "n": "Vemondo 纯素培根丁替代",
+      "de": "VEMONDO Vegane Speckwürfel-Alternative",
+      "emoji": "🛒",
+      "g": 140,
+      "price": 179,
+      "plusPrice": 161,
+      "page": 21,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-aufschnitt",
+      "n": "Vemondo 纯素冷切",
+      "de": "VEMONDO Veganer Aufschnitt Lachs-/Schinken-Art",
+      "emoji": "🛒",
+      "g": 80,
+      "price": 119,
+      "plusPrice": 107,
+      "page": 21,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vemondo-kokos-soja",
+      "n": "Vemondo 椰子大豆奶",
+      "de": "VEMONDO Barista Kokos mit Soja",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 149,
+      "plusPrice": 134,
+      "page": 21,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-kokosnussoel",
+      "n": "有机椰子油",
+      "de": "VITA D'OR Bio Natives Kokosnussöl",
+      "emoji": "🧂",
+      "qty": "1 l",
+      "price": 799,
+      "page": 21,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "oil"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-sushi-ingwer",
+      "n": "寿司姜",
+      "de": "VITASIA Sushi Ingwer",
+      "emoji": "🧂",
+      "g": 110,
+      "price": 149,
+      "page": 50,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "ginger"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-sashimi-lachs",
+      "n": "刺身三文鱼",
+      "de": "VITASIA Sashimi Lachs",
+      "emoji": "🐟",
+      "g": 80,
+      "price": 349,
+      "plusPrice": 299,
+      "page": 50,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "salmon"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-garnelen-chili",
+      "n": "白虎虾配甜辣酱",
+      "de": "VITASIA ASC White Tiger Garnelen mit Sweet-Chili-Sauce",
+      "emoji": "🐟",
+      "g": 150,
+      "price": 349,
+      "page": 50,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "shrimp",
+        "blacktiger"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-edamame-tief",
+      "n": "冷冻毛豆",
+      "de": "VITASIA Edamame Bohnen, tiefgefroren",
+      "emoji": "🧊",
+      "g": 400,
+      "price": 199,
+      "page": 50,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "bean"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-nori",
+      "n": "海苔片",
+      "de": "VITASIA Nori Blätter",
+      "emoji": "🧂",
+      "qty": "5 Stück",
+      "price": 119,
+      "page": 50,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seaweed"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-sushi-reis",
+      "n": "寿司米",
+      "de": "VITASIA Sushi Reis",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 129,
+      "page": 50,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-gyoza",
+      "n": "煎饺",
+      "de": "VITASIA Gyoza",
+      "emoji": "🧊",
+      "g": 150,
+      "price": 199,
+      "page": 51,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "dumplings"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-kimchi-bio",
+      "n": "有机泡菜",
+      "de": "VITASIA Organic Kimchi",
+      "emoji": "🥦",
+      "g": 300,
+      "price": 299,
+      "page": 51,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-reisessig",
+      "n": "米醋",
+      "de": "VITASIA Reisessig",
+      "emoji": "🧂",
+      "qty": "250 ml",
+      "price": 129,
+      "plusPrice": 99,
+      "page": 51,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "vinegar"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-sesam",
+      "n": "芝麻",
+      "de": "VITASIA Sesam",
+      "emoji": "🧂",
+      "g": 50,
+      "price": 79,
+      "page": 51,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "sesame"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-sweet-chili-700",
+      "n": "甜辣酱大瓶",
+      "de": "VITASIA Sweet Chili Sauce 700 ml",
+      "emoji": "🧂",
+      "qty": "700 ml",
+      "price": 179,
+      "page": 51,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "chili"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-jasmin-reis",
+      "n": "茉莉香米大袋",
+      "de": "VITASIA Jasmin Reis",
+      "emoji": "🍞",
+      "g": 5000,
+      "price": 899,
+      "page": 51,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-knusperente",
+      "n": "冷冻脆皮半鸭无骨",
+      "de": "VITASIA Knusperente, halbe Ente ohne Knochen, tiefgefroren",
+      "emoji": "🧊",
+      "g": 320,
+      "price": 549,
+      "page": 52,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "duck"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-chicken-dippers",
+      "n": "鸡肉条",
+      "de": "VITASIA Chicken Dippers",
+      "emoji": "🧊",
+      "g": 500,
+      "price": 449,
+      "page": 52,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "chicken"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-spare-ribs",
+      "n": "海鲜酱排骨",
+      "de": "VITASIA Spare Ribs Hoisin, gekühlt",
+      "emoji": "🥩",
+      "g": 580,
+      "price": 499,
+      "page": 52,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porkrib"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-wok-gemuse-tief",
+      "n": "炒锅蔬菜",
+      "de": "VITASIA Wok Gemüse",
+      "emoji": "🧊",
+      "g": 600,
+      "price": 249,
+      "page": 52,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "mixedveg"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-wok-nudeln",
+      "n": "炒面",
+      "de": "VITASIA Wok Nudeln",
+      "emoji": "🍞",
+      "g": 300,
+      "price": 99,
+      "plusPrice": 79,
+      "page": 52,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-chow-mein",
+      "n": "炒面面条",
+      "de": "VITASIA Chow Mein Nudeln",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 89,
+      "page": 52,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-konjak",
+      "n": "魔芋面或魔芋米",
+      "de": "VITASIA Konjak Nudeln / Reis",
+      "emoji": "🍞",
+      "g": 200,
+      "price": 99,
+      "page": 52,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-fruehlingsrollen",
+      "n": "春卷",
+      "de": "CHEF SELECT Frühlingsrollen",
+      "emoji": "🧊",
+      "g": 280,
+      "price": 299,
+      "page": 52,
+      "cat": "冷冻食品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-currypaste",
+      "n": "咖喱酱",
+      "de": "VITASIA Currypaste",
+      "emoji": "🧂",
+      "g": 195,
+      "price": 129,
+      "page": 53,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-erdnusssauce",
+      "n": "花生酱料",
+      "de": "VITASIA Erdnusssaucen",
+      "emoji": "🧂",
+      "g": 185,
+      "price": 129,
+      "page": 53,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "peanut"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-sojasauce",
+      "n": "酱油",
+      "de": "VITASIA Soja Sauce",
+      "emoji": "🧂",
+      "qty": "150 ml",
+      "price": 99,
+      "plusPrice": 79,
+      "page": 53,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-bio-kokosnuss",
+      "n": "有机椰子",
+      "de": "Bio Kokosnuss",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 249,
+      "page": 53,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-sticky-rice",
+      "n": "糯米饭",
+      "de": "VITASIA Sticky Rice",
+      "emoji": "🍞",
+      "g": 200,
+      "price": 199,
+      "page": 53,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice",
+        "glutinous"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-bambussprossen",
+      "n": "笋片罐头",
+      "de": "VITASIA Bambussprossen in Scheiben",
+      "emoji": "🥦",
+      "qty": "370 ml",
+      "price": 79,
+      "page": 53,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "bamboo"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-mungobohnen",
+      "n": "绿豆芽罐头",
+      "de": "VITASIA Mungobohnenkeimlinge",
+      "emoji": "🥦",
+      "qty": "370 ml",
+      "price": 79,
+      "page": 53,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "beanSprout"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-wok-gemuse-frisch",
+      "n": "冷藏炒锅蔬菜",
+      "de": "VITASIA Wok Gemüse, gekühlt",
+      "emoji": "🥦",
+      "g": 330,
+      "price": 169,
+      "page": 53,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "mixedveg"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-pangasius",
+      "n": "冷冻巴沙鱼柳",
+      "de": "VITASIA ASC Pangasiusfilets, tiefgefroren",
+      "emoji": "🧊",
+      "g": 600,
+      "price": 399,
+      "page": 54,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-dim-sum",
+      "n": "冷藏点心饺",
+      "de": "VITASIA Teigtaschen / Dim Sum, gekühlt",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 349,
+      "page": 54,
+      "cat": "主食",
+      "ingredientKeys": [
+        "dumplings"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-asia-taste-nudeln",
+      "n": "冷藏亚洲面条",
+      "de": "ASIA TASTE Nudeln, gekühlt",
+      "emoji": "🍞",
+      "g": 1000,
+      "price": 379,
+      "page": 54,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-edamame-frisch",
+      "n": "冷藏毛豆",
+      "de": "VITASIA Edamame, gekühlt",
+      "emoji": "🥦",
+      "g": 150,
+      "price": 149,
+      "page": 54,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "bean"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-glasnudeln",
+      "n": "粉丝",
+      "de": "VITASIA Glasnudeln",
+      "emoji": "🍞",
+      "g": 100,
+      "price": 49,
+      "page": 54,
+      "cat": "主食",
+      "ingredientKeys": [
+        "vermicelli"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-reisnudeln",
+      "n": "米粉",
+      "de": "VITASIA Reisnudeln",
+      "emoji": "🍞",
+      "g": 200,
+      "price": 99,
+      "page": 54,
+      "cat": "主食",
+      "ingredientKeys": [
+        "riceNoodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-mie-nudeln",
+      "n": "鸡蛋面",
+      "de": "VITASIA Mie Nudeln",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 89,
+      "page": 54,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-reisteigplatten",
+      "n": "米纸",
+      "de": "VITASIA Reisteigplatten",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 119,
+      "page": 55,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-ramen-udon",
+      "n": "拉面或乌冬面",
+      "de": "VITASIA Ramen-/Udonnudeln",
+      "emoji": "🍞",
+      "g": 300,
+      "price": 99,
+      "page": 55,
+      "cat": "主食",
+      "ingredientKeys": [
+        "noodle"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-erdnussoel",
+      "n": "花生油",
+      "de": "VITASIA Erdnussöl",
+      "emoji": "🧂",
+      "qty": "500 ml",
+      "price": 299,
+      "page": 55,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "oil",
+        "peanut"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-gewuerzpaste",
+      "n": "调味酱膏",
+      "de": "VITASIA Gewürzpaste",
+      "emoji": "🧂",
+      "g": 120,
+      "price": 149,
+      "page": 55,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vitasia-kimchi",
+      "n": "泡菜",
+      "de": "VITASIA Kimchi",
+      "emoji": "🥦",
+      "qty": "215 ml",
+      "price": 139,
+      "page": 55,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-vitasia-sweet-chili-450",
+      "n": "甜辣酱",
+      "de": "VITASIA Sweet Chili Sauce 450 ml",
+      "emoji": "🧂",
+      "qty": "450 ml",
+      "price": 149,
+      "page": 55,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "chili"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "carrot",
+      "n": "有机胡萝卜",
+      "de": "Bio Möhren",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 111,
+      "page": 58,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "carrot"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-spitzkohl",
+      "n": "尖头卷心菜散装",
+      "de": "Spitzkohl, lose",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 99,
+      "page": 58,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "mandarin",
+      "n": "带叶柑橘",
+      "de": "Mandarinen mit Blatt",
+      "emoji": "🍎",
+      "g": 750,
+      "price": 199,
+      "page": 58,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mandarin"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-birnen",
+      "n": "梨",
+      "de": "Birnen",
+      "emoji": "🍎",
+      "g": 1500,
+      "price": 199,
+      "page": 58,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-kalbs-medaillons",
+      "n": "小牛肉圆片",
+      "de": "DELUXE Frische Kalbs-Medaillons",
+      "emoji": "🥩",
+      "g": 240,
+      "price": 599,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "veal"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-knusper-backfisch",
+      "n": "脆皮烤鱼",
+      "de": "FISCHERSTOLZ MSC Knusper-Backfisch, aufgetaut",
+      "emoji": "🐟",
+      "g": 560,
+      "price": 499,
+      "page": 59,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "gyros",
+      "n": "猪肉 Gyros 配洋葱",
+      "de": "METZGERFRISCH Schweine-Gyros mit Zwiebeln",
+      "emoji": "🥩",
+      "g": 800,
+      "price": 399,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "gyros",
+        "pork"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-putenschnitzel-metaxa",
+      "n": "Metaxa 火鸡排",
+      "de": "METZGERFRISCH Putenschnitzel Metaxa",
+      "emoji": "🥩",
+      "g": 500,
+      "price": 449,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "turkey",
+        "schnitzel"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-schweine-rueckensteaks",
+      "n": "猪里脊排",
+      "de": "METZGERFRISCH Frische Schweine-Rückensteaks",
+      "emoji": "🥩",
+      "g": 800,
+      "price": 499,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porklean",
+        "pork"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-haehnchen-kebab",
+      "n": "鸡肉烤串肉",
+      "de": "METZGERFRISCH Hähnchen Kebab",
+      "emoji": "🥩",
+      "g": 800,
+      "price": 599,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chicken",
+        "chickenkebab"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-schlachtplatte",
+      "n": "猪肉拼盘散装每公斤",
+      "de": "Frische Schweine-Schlachtplatte",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 399,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "pork"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "chickenwings",
+      "n": "新鲜鸡翅",
+      "de": "METZGERFRISCH Frische Hähnchenflügel",
+      "emoji": "🥩",
+      "g": 550,
+      "price": 249,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenwing",
+        "chicken"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-hamburger-patties",
+      "n": "汉堡肉饼",
+      "de": "Hamburger",
+      "emoji": "🥩",
+      "g": 660,
+      "price": 699,
+      "page": 59,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground",
+        "beef"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rama",
+      "n": "Rama 黄油大包装",
+      "de": "RAMA mit Butter XXL",
+      "emoji": "🧀",
+      "g": 400,
+      "price": 199,
+      "page": 61,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "spreadbutter",
+        "butter"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-vollmilch",
+      "n": "常温全脂牛奶整箱",
+      "de": "MILBONA Haltbare Vollmilch 3,5% Fett",
+      "emoji": "🧀",
+      "qty": "12 x 1 l",
+      "price": 950,
+      "page": 61,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "milk"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "ovencheese",
+      "n": "烤奶酪",
+      "de": "ROTKÄPPCHEN Ofenkäse",
+      "emoji": "🧀",
+      "g": 180,
+      "price": 249,
+      "page": 62,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "ovencheese",
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-nothwang-aufschnitt",
+      "n": "Nothwang 冷切大包装",
+      "de": "NOTHWANG Aufschnitt XXL",
+      "emoji": "🥩",
+      "g": 150,
+      "price": 199,
+      "page": 62,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-planted-filet",
+      "n": "Planted 纯素肉块",
+      "de": "PLANTED Vegane Filetwürfel Alternative",
+      "emoji": "🛒",
+      "g": 200,
+      "price": 299,
+      "page": 62,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-exquisa-creme",
+      "n": "Exquisa 夸克酸奶油",
+      "de": "EXQUISA Quark-Joghurt-Creme",
+      "emoji": "🧀",
+      "g": 400,
+      "price": 149,
+      "page": 62,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-innocent-smoothie",
+      "n": "Innocent 果昔",
+      "de": "INNOCENT Smoothie",
+      "emoji": "🧃",
+      "qty": "250 ml",
+      "price": 169,
+      "page": 62,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "lidl-nestle-granola",
+      "n": "Nestlé 格兰诺拉",
+      "de": "NESTLÉ Granola",
+      "emoji": "🍞",
+      "g": 305,
+      "price": 229,
+      "page": 62,
+      "cat": "主食",
+      "ingredientKeys": [
+        "oats",
+        "nuts"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-tafelspitz",
+      "n": "牛臀尖散装每公斤",
+      "de": "METZGERFRISCH Frischer Tafelspitz",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 1199,
+      "page": 64,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "beef",
+        "roastbeef"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "lidl-leerdammer",
+      "n": "Leerdammer 奶酪",
+      "de": "LEERDAMMER Käse",
+      "emoji": "🧀",
+      "g": 125,
+      "price": 149,
+      "plusPrice": 129,
+      "page": 64,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "Lidl",
+      "start": "2027-01-08",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-gruene-kiwi",
+      "n": "绿奇异果",
+      "de": "Grüne Kiwi",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 33,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "kiwi"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-cherry-romatomaten",
+      "n": "有机樱桃罗马番茄",
+      "de": "Bio Cherry Romatomaten",
+      "emoji": "🥦",
+      "g": 250,
+      "price": 149,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "tomato",
+        "cocktailtomato"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-buschbohnen",
+      "n": "四季豆",
+      "de": "Buschbohnen",
+      "emoji": "🥦",
+      "g": 400,
+      "price": 239,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "bean"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-pastinaken",
+      "n": "有机欧洲防风草",
+      "de": "Bio Pastinaken",
+      "emoji": "🥦",
+      "g": 300,
+      "price": 169,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "carrot"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-weisskohl",
+      "n": "白卷心菜每公斤",
+      "de": "Weißkohl",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 77,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-zitronen",
+      "n": "柠檬",
+      "de": "Zitronen",
+      "emoji": "🍎",
+      "g": 500,
+      "price": 99,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "lemon"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-litschies",
+      "n": "荔枝每100克",
+      "de": "Litschies",
+      "emoji": "🍎",
+      "g": 100,
+      "price": 49,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-grapefruit",
+      "n": "葡萄柚",
+      "de": "Grapefruit",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 59,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-bio-orangen",
+      "n": "有机橙子",
+      "de": "Bio Orangen",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 179,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-speisemoehren",
+      "n": "有机胡萝卜每公斤",
+      "de": "Bio Speisemöhren",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 169,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "carrot"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-artischocke",
+      "n": "绿洋蓟",
+      "de": "Grüne Artischocke",
       "emoji": "🥦",
       "qty": "1 Stück",
-      "price": 88,
-      "page": 1,
+      "price": 222,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-mandarinen-kg",
+      "n": "柑橘每公斤",
+      "de": "Mandarinen",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 299,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mandarin"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-fenchel",
+      "n": "茴香每公斤",
+      "de": "Fenchel",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 222,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "celery"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-tafelbirnen",
+      "n": "绿梨每公斤",
+      "de": "REWE Beste Wahl Grüne Tafelbirnen",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 269,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-mini-cherry-rispentomaten",
+      "n": "迷你樱桃串番茄",
+      "de": "Mini Cherry Rispentomaten",
+      "emoji": "🥦",
+      "g": 200,
+      "price": 299,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "tomato",
+        "cocktailtomato"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-papaya",
+      "n": "木瓜",
+      "de": "Papaya",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 229,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mango"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-gold-ananas",
+      "n": "金菠萝每公斤",
+      "de": "Gold Ananas",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 199,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "pineapple"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-gemueszwiebeln",
+      "n": "大洋葱",
+      "de": "Gemüsezwiebeln",
+      "emoji": "🥦",
+      "g": 750,
+      "price": 129,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "shallot",
+        "onion"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-speisekartoffeln-2kg",
+      "n": "食用土豆",
+      "de": "Speisekartoffeln",
+      "emoji": "🥦",
+      "g": 2000,
+      "price": 179,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-bananen-kg",
+      "n": "香蕉每公斤",
+      "de": "Bananen",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 179,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "banana"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "rewe-hackfleisch-gemischt",
+      "n": "混合肉馅每100克",
+      "de": "Hackfleisch gemischt",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 99,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground",
+        "mince"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-oatly-barista",
+      "n": "Oatly 燕麦奶",
+      "de": "Oatly Haferdrink Barista",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 169,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "oats"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-ruegenwalder-cordon-bleu",
+      "n": "纯素蓝带肉排",
+      "de": "Rügenwalder Vegane Mühlen Cordon bleu",
+      "emoji": "🛒",
+      "g": 200,
+      "price": 249,
+      "page": 0,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-actimel",
+      "n": "Actimel 乳酸菌饮",
+      "de": "Danone Actimel Drink",
+      "emoji": "🧀",
+      "g": 800,
+      "price": 222,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-kerrygold-cheddar",
+      "n": "Kerrygold 切达奶酪片",
+      "de": "Kerrygold Cheddar Käse Scheiben",
+      "emoji": "🧀",
+      "g": 130,
+      "price": 159,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-milram-gewuerzquark",
+      "n": "Milram 香草夸克",
+      "de": "Milram Gewürzquark",
+      "emoji": "🧀",
+      "g": 185,
+      "price": 99,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-gervais-huettenkaese",
+      "n": "Gervais 茅屋奶酪",
+      "de": "Gervais Hüttenkäse",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 129,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cottagecheese",
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "almette",
+      "n": "Almette 奶油奶酪",
+      "de": "Almette Frischkäse",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 111,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-arla-skyr",
+      "n": "Arla Skyr",
+      "de": "Arla Skyr",
+      "emoji": "🧀",
+      "g": 450,
+      "price": 149,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-arla-kaergarden",
+      "n": "Arla Kaergården 黄油",
+      "de": "Arla Kaergården",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 129,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "butter",
+        "spreadbutter"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-mueller-joghurt-ecke",
+      "n": "Müller 角杯酸奶",
+      "de": "Müller Joghurt mit der Ecke",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 33,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "activia",
+      "n": "Danone Activia 酸奶",
+      "de": "Danone Activia Joghurt",
+      "emoji": "🧀",
+      "g": 460,
+      "price": 149,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-landliebe-landkaese",
+      "n": "Landliebe 奶酪",
+      "de": "Landliebe Landkäse sanft-aromatisch",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 169,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "laetta",
+      "n": "Lätta 人造黄油",
+      "de": "Lätta Original",
+      "emoji": "🧀",
+      "g": 450,
+      "price": 129,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "spreadbutter"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-krone-raeucherlachs",
+      "n": "Krone 烟熏三文鱼",
+      "de": "Krone Räucher-Lachs",
+      "emoji": "🐟",
+      "g": 150,
+      "price": 419,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "smokedsalmon",
+        "salmon"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-steinhaus-pasta-rustica",
+      "n": "Steinhaus 乡村意面",
+      "de": "Steinhaus Pasta Rustica",
+      "emoji": "🍞",
+      "g": 400,
+      "price": 299,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-gutfried-aufschnitt",
+      "n": "Gutfried 禽肉冷切",
+      "de": "Gutfried Geflügel-Aufschnitt",
+      "emoji": "🥩",
+      "g": 80,
+      "price": 129,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-weihenstephan-rahmjoghurt",
+      "n": "Weihenstephan 奶油酸奶",
+      "de": "Weihenstephan Rahmjoghurt",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 55,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-limburger",
+      "n": "Limburger 奶酪",
+      "de": "St. Mang Allgäuer Limburger",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 199,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-weisswuerste",
+      "n": "慕尼黑白香肠",
+      "de": "Zimmermann 5 Münchner Weißwürste",
+      "emoji": "🥩",
+      "g": 300,
+      "price": 269,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-blaetterteig",
+      "n": "黄油酥皮",
+      "de": "Tante Fanny Butter Blätterteig",
+      "emoji": "🍞",
+      "g": 280,
+      "price": 199,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "flour",
+        "butter"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-nadler-heringsfilets",
+      "n": "Nadler 奶油鲱鱼柳",
+      "de": "Nadler Sahne Heringsfilets",
+      "emoji": "🐟",
+      "g": 380,
+      "price": 249,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-becel-pro-activ",
+      "n": "Becel 低脂人造黄油",
+      "de": "Becel Pro Activ Halbfettmargarine",
+      "emoji": "🧀",
+      "g": 225,
+      "price": 229,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "spreadbutter"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-berger-cottage",
+      "n": "Züger 茅屋奶酪珍珠",
+      "de": "Züger Cottage Pearls",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 199,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cottagecheese",
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-houdek-kabanos",
+      "n": "Houdek Kabanos 香肠",
+      "de": "Houdek Kabanos",
+      "emoji": "🥩",
+      "g": 150,
+      "price": 199,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-pizza-kit",
+      "n": "披萨面团套装",
+      "de": "Knack & Back Pizza-Kit",
+      "emoji": "🍞",
+      "g": 600,
+      "price": 199,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "flour"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-prosciutto-parma",
+      "n": "帕尔马火腿",
+      "de": "Citterio Prosciutto di Parma",
+      "emoji": "🥩",
+      "g": 70,
+      "price": 269,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-lysell-feinmarinaden",
+      "n": "Lysell 腌鱼",
+      "de": "Lysell Feinmarinaden",
+      "emoji": "🐟",
+      "g": 125,
+      "price": 169,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "philadelphia",
+      "n": "Philadelphia 奶油奶酪",
+      "de": "Philadelphia",
+      "emoji": "🧀",
+      "g": 195,
+      "price": 99,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-fleischwurst",
+      "n": "肉肠每100克",
+      "de": "Wilhelm Brandenburg Fleischwurst",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 99,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-puten-schnitzel-kg",
+      "n": "新鲜火鸡排每公斤",
+      "de": "Frische Puten-Schnitzel",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 1499,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "turkey",
+        "schnitzel"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-haehnchen-schenkel-2kg",
+      "n": "新鲜鸡腿大包装",
+      "de": "Frische Hähnchen-Schenkel",
+      "emoji": "🥩",
+      "g": 2000,
+      "price": 599,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenthigh",
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-metten-salami",
+      "n": "Metten 萨拉米每100克",
+      "de": "Metten Salami-Aufschnitt Spezial",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 159,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-nadler-matjes",
+      "n": "Nadler 腌鲱鱼柳",
+      "de": "Nadler Edle Matjesfilets",
+      "emoji": "🐟",
+      "g": 300,
+      "price": 249,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-appenzeller",
+      "n": "Appenzeller 奶酪每100克",
+      "de": "Appenzeller mild-würzig",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 199,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-haehnchen-aspik",
+      "n": "鸡肉冻每100克",
+      "de": "Metten Hähnchen in Aspik",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 139,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bavaria-blu",
+      "n": "Bavaria Blu 蓝纹奶酪每100克",
+      "de": "Bergader Bavaria Blu",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 179,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bauer-butterkaese",
+      "n": "Bauer 黄油奶酪每100克",
+      "de": "Bauer Butterkäse",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 89,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-ruegenwalder-schnitzel",
+      "n": "纯素肉排",
+      "de": "Rügenwalder Vegane Mühlen Schnitzel",
+      "emoji": "🛒",
+      "g": 180,
+      "price": 249,
+      "page": 0,
+      "cat": "其他食材",
+      "ingredientKeys": [
+        "veganmeat",
+        "schnitzel"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "leberpastete",
+      "n": "肝酱每100克",
+      "de": "Lütticher Leberpâté",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 129,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-kaeserebellen-pfeffer",
+      "n": "胡椒奶酪每100克",
+      "de": "Käserebellen Pfefferrebell",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 199,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-stremellachs",
+      "n": "烟熏三文鱼块",
+      "de": "REWE Beste Wahl Stremellachs",
+      "emoji": "🐟",
+      "g": 125,
+      "price": 259,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "smokedsalmon",
+        "salmon"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-farmerschinken",
+      "n": "农夫火腿每100克",
+      "de": "Wilhelm Brandenburg Farmerschinken",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 189,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-haehnchen-innenbrust",
+      "n": "鸡内胸柳",
+      "de": "Frische Hähnchen-Innenbrustfilets",
+      "emoji": "🥩",
+      "g": 350,
+      "price": 399,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenmeat",
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-schinkenspeck",
+      "n": "火腿培根每100克",
+      "de": "Wilhelm Brandenburg Schinkenspeck",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 159,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-lachsforelle",
+      "n": "三文鳟鱼柳",
+      "de": "Deutsche See Lachs-Forellen-Filet",
+      "emoji": "🐟",
+      "g": 200,
+      "price": 599,
+      "page": 0,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "salmon",
+        "fishfillet"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-pulled-beef",
+      "n": "手撕牛肉",
+      "de": "RibWorld Pulled Beef",
+      "emoji": "🥩",
+      "g": 320,
+      "price": 699,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "beef"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-haehnchen-geschnetzeltes",
+      "n": "鸡胸肉丝",
+      "de": "Frisches Hähnchen-Geschnetzeltes",
+      "emoji": "🥩",
+      "g": 400,
+      "price": 499,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenmeat",
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-tyrolini",
+      "n": "Tyrolini 香肠",
+      "de": "Wilhelm Brandenburg Tyrolini",
+      "emoji": "🥩",
+      "g": 90,
+      "price": 199,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-pulled-chicken",
+      "n": "手撕鸡肉",
+      "de": "RibWorld Pulled Chicken",
+      "emoji": "🥩",
+      "g": 360,
+      "price": 449,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-schweine-lachsbraten",
+      "n": "猪里脊烤肉每公斤",
+      "de": "Schweine-Lachsbraten",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 799,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porklean",
+        "pork"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-manchego",
+      "n": "Manchego 奶酪每100克",
+      "de": "Garcia Baquero Manchego Curado",
+      "emoji": "🧀",
+      "g": 100,
+      "price": 269,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-arla-skyr-drink",
+      "n": "Arla Skyr 饮品",
+      "de": "Arla Skyr Drink",
+      "emoji": "🧀",
+      "qty": "330 ml",
+      "price": 149,
+      "page": 0,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-hafer-soja-drink",
+      "n": "有机燕麦大豆奶",
+      "de": "REWE Bio + vegan Barista Hafer-Soja Drink",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 109,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "oats"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-innocent-smoothie",
+      "n": "Innocent 果昔",
+      "de": "Innocent Smoothie",
+      "emoji": "🧃",
+      "qty": "250 ml",
+      "price": 169,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-ingwer-shot",
+      "n": "姜汁 shot",
+      "de": "REWE To Go Ingwer Shot",
+      "emoji": "🧃",
+      "qty": "330 ml",
+      "price": 299,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "ginger"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-eisbergsalat-kraeuter",
+      "n": "香草冰山生菜",
+      "de": "REWE Beste Wahl Eisbergsalat mit Kräutern",
+      "emoji": "🥦",
+      "g": 175,
+      "price": 119,
+      "page": 0,
       "cat": "蔬菜",
       "ingredientKeys": [
         "salad",
         "lettuce"
       ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-schweineschnitzel-schinkenbraten",
-      "n": "猪排肉片或火腿烤肉",
-      "de": "Bauerngut Schweineschnitzel oder Schinkenbraten",
+      "id": "rewe-moehrenstifte",
+      "n": "胡萝卜条",
+      "de": "Möhrenstifte",
+      "emoji": "🥦",
+      "g": 200,
+      "price": 79,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "carrot"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-orangensaft",
+      "n": "橙汁",
+      "de": "REWE Beste Wahl Orangensaft",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 229,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-gustavo-margherita",
+      "n": "Gustavo Gusto 玛格丽特披萨",
+      "de": "Gustavo Gusto Pizza Margherita",
+      "emoji": "🧊",
+      "g": 410,
+      "price": 333,
+      "page": 0,
+      "cat": "冷冻食品",
+      "ingredientKeys": [],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-iglo-rahmspinat",
+      "n": "Iglo 奶油菠菜",
+      "de": "Iglo Rahm-Spinat",
+      "emoji": "🧊",
+      "g": 750,
+      "price": 179,
+      "page": 0,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "spinachraw",
+        "spinach"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-iglo-wuerzspinat",
+      "n": "Iglo 调味菠菜",
+      "de": "Iglo Würz-Spinat",
+      "emoji": "🧊",
+      "g": 500,
+      "price": 179,
+      "page": 0,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "spinachraw",
+        "spinach"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-gustavo-salame",
+      "n": "Gustavo Gusto 萨拉米披萨",
+      "de": "Gustavo Gusto Pizza Salame",
+      "emoji": "🧊",
+      "g": 460,
+      "price": 333,
+      "page": 0,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-bio-blattspinat",
+      "n": "有机叶菠菜冷冻",
+      "de": "REWE Bio Blattspinat",
+      "emoji": "🧊",
+      "g": 600,
+      "price": 199,
+      "page": 0,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "spinachraw",
+        "spinach"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-bratwurst",
+      "n": "有机粗煎香肠",
+      "de": "Einfach Bio Grobe Bratwurst",
+      "emoji": "🥩",
+      "g": 240,
+      "price": 329,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "bratwurst",
+        "sausage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bio-rinderhack",
+      "n": "有机牛肉馅",
+      "de": "Einfach Bio Rinder-Hackfleisch",
+      "emoji": "🥩",
+      "g": 400,
+      "price": 629,
+      "page": 0,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground",
+        "beef"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-rote-tafelaepfel",
+      "n": "红苹果",
+      "de": "ja! Rote Tafeläpfel",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 189,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "apple"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-nestle-cerealien",
+      "n": "Nestlé 谷物片",
+      "de": "Nestlé Cerealien",
+      "emoji": "🍞",
+      "g": 450,
+      "price": 249,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "oats"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-zentis-konfituere",
+      "n": "Zentis 果酱",
+      "de": "Zentis Frühstücks-Konfitüre",
+      "emoji": "🧂",
+      "g": 230,
+      "price": 149,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "sugar"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-mestemacher-eiweissbrot",
+      "n": "Mestemacher 蛋白面包",
+      "de": "Mestemacher Eiweißbrot",
+      "emoji": "🍞",
+      "g": 250,
+      "price": 179,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-zwiebelbrot",
+      "n": "洋葱面包",
+      "de": "Das herzhaft-kräftige Zwiebelbrot",
+      "emoji": "🍞",
+      "g": 750,
+      "price": 169,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-leicht-cross",
+      "n": "脆面包",
+      "de": "Leicht & Cross Knusperbrot",
+      "emoji": "🍞",
+      "g": 150,
+      "price": 99,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-eiweiss-toastbroetchen",
+      "n": "蛋白吐司小面包",
+      "de": "Mestemacher Eiweiß Toastbrötchen",
+      "emoji": "🍞",
+      "g": 260,
+      "price": 179,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-barilla-classic",
+      "n": "Barilla 经典意面",
+      "de": "Barilla Classic Pasta",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 77,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-bens-express-reis",
+      "n": "Ben's 即食米饭",
+      "de": "Ben’s Original Express Reis",
+      "emoji": "🍞",
+      "g": 220,
+      "price": 149,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice",
+        "cookedrice"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-de-cecco-olivenoel",
+      "n": "De Cecco 橄榄油",
+      "de": "De Cecco Olivenöl",
+      "emoji": "🧂",
+      "qty": "500 ml",
+      "price": 599,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "oliveoil",
+        "oil"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-maggi-delikatess-sauce",
+      "n": "Maggi 酱汁粉",
+      "de": "Maggi Delikatess Sauce",
+      "emoji": "🧂",
+      "qty": "1 Packung",
+      "price": 89,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-thomy-mayo",
+      "n": "Thomy 蛋黄酱或雷穆拉酱",
+      "de": "Thomy Delikatess Mayonnaise oder Remoulade",
+      "emoji": "🧂",
+      "qty": "200 ml",
+      "price": 179,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-kuehne-sauerkraut-kimchi",
+      "n": "Kühne 泡菜风酸菜",
+      "de": "Kühne Sauerkraut Kimchi Style",
+      "emoji": "🥦",
+      "g": 400,
+      "price": 179,
+      "page": 0,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-maggi-fix-bolognese",
+      "n": "Maggi 肉酱面调料",
+      "de": "Maggi Fix Spaghetti Bolognese",
+      "emoji": "🧂",
+      "g": 36,
+      "price": 44,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning",
+        "pasta"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-muellers-muehle-linsen",
+      "n": "扁豆",
+      "de": "Müller’s Mühle Linsen",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 129,
+      "page": 0,
+      "cat": "主食",
+      "ingredientKeys": [
+        "lentils"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-maggi-fix-airfryer",
+      "n": "Maggi 空气炸锅鸡调料",
+      "de": "Maggi Fix Air Fryer Knusper-Hähnchen",
+      "emoji": "🧂",
+      "g": 39,
+      "price": 44,
+      "page": 0,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning",
+        "chicken"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-seeberger-mango",
+      "n": "Seeberger 芒果干",
+      "de": "Seeberger Mango",
+      "emoji": "🍎",
+      "g": 100,
+      "price": 299,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mango",
+        "nuts"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "rewe-seeberger-aprikosen",
+      "n": "Seeberger 杏干",
+      "de": "Seeberger Aprikosen",
+      "emoji": "🍎",
+      "g": 125,
+      "price": 299,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "nuts"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-medjool-datteln",
+      "n": "Medjool 椰枣",
+      "de": "Medjool Datteln",
+      "emoji": "🍎",
+      "g": 750,
+      "price": 699,
+      "page": 0,
+      "cat": "水果",
+      "ingredientKeys": [
+        "nuts"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "rewe-pfanner-apfelsaft",
+      "n": "Pfanner 苹果汁",
+      "de": "Pfanner Apfel-Direktsaft",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 129,
+      "page": 0,
+      "cat": "饮品",
+      "ingredientKeys": [
+        "apple"
+      ],
+      "market": "REWE",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-herzstuecke-saft",
+      "n": "EDEKA 果汁",
+      "de": "EDEKA Herzstücke Fruchtsäfte oder Nektare",
+      "emoji": "🧃",
+      "qty": "1 l",
+      "price": 111,
+      "plusPrice": 99,
+      "page": 1,
+      "cat": "饮品",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-blumenkohl",
+      "n": "花椰菜",
+      "de": "Blumenkohl Frankreich/Italien Kl. I",
+      "emoji": "🥦",
+      "qty": "1 Stück",
+      "price": 249,
+      "plusPrice": 99,
+      "page": 1,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cauliflower"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-weihenstephan-butter",
+      "n": "Weihenstephan 黄油",
+      "de": "Weihenstephan Butter oder Die Streichzarte",
+      "emoji": "🧀",
+      "g": 250,
+      "price": 99,
+      "page": 1,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "butter",
+        "spreadbutter"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-schweinenacken",
+      "n": "带骨猪颈肉每公斤",
+      "de": "Bauerngut Schweinenacken / Schweinekamm mit Knochen",
       "emoji": "🥩",
       "g": 1000,
       "price": 599,
@@ -3020,2914 +4019,2161 @@ window.SPARK_WEEKLY = {
       "page": 1,
       "cat": "肉类",
       "ingredientKeys": [
-        "schnitzel",
-        "porklean"
+        "porkneck",
+        "pork"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "variable": true,
       "legacyPhoto": true
     },
     {
-      "id": "edeka-bio-champignons-braun",
-      "n": "有机棕色口蘑",
-      "de": "EDEKA Bio Champignons braun",
-      "emoji": "🥦",
-      "g": 200,
-      "price": 179,
+      "id": "edeka-high-protein-pasta",
+      "n": "高蛋白通心粉",
+      "de": "EDEKA High Protein Pasta Penne",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 149,
       "page": 2,
-      "cat": "蔬菜",
+      "cat": "主食",
       "ingredientKeys": [
-        "mushroom"
+        "pasta"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-meike-zober-dessert",
-      "n": "Meike Zober 甜点",
-      "de": "Meike Zober Dessert",
+      "id": "edeka-protein-wraps",
+      "n": "蛋白卷饼",
+      "de": "EDEKA Protein Wraps",
+      "emoji": "🍞",
+      "g": 320,
+      "price": 99,
+      "page": 2,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-koerniger-frischkaese",
+      "n": "颗粒奶油奶酪",
+      "de": "Gut & Günstig Körniger Frischkäse Halbfettstufe/leicht",
       "emoji": "🧀",
-      "g": 180,
-      "price": 222,
+      "g": 200,
+      "price": 129,
       "page": 2,
       "cat": "蛋奶",
-      "ingredientKeys": [],
+      "ingredientKeys": [
+        "cottagecheese",
+        "cheese"
+      ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-prinzessbohnen",
-      "n": "公主豆/糖豆/肯尼亚豆",
-      "de": "Prinzessbohnen, Zucker- oder Keniabohnen",
-      "emoji": "🥦",
-      "g": 200,
-      "price": 199,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "bean"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-tafelaepfel-magic-star",
-      "n": "Magic Star 苹果",
-      "de": "Tafeläpfel Magic Star, Klasse I",
-      "emoji": "🍎",
-      "g": 1000,
-      "price": 199,
-      "page": 2,
-      "cat": "水果",
-      "ingredientKeys": [
-        "apple"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "edeka-potato-chef-kartoffelstuecke",
-      "n": "土豆块/土豆片",
-      "de": "The Potato Chef Kartoffelstücke oder Kartoffelscheiben",
-      "emoji": "🥦",
-      "g": 500,
+      "id": "edeka-bio-linsenpasta",
+      "n": "有机红扁豆或鹰嘴豆意面",
+      "de": "EDEKA Bio Pasta aus 100% roten Linsen / Kichererbsen",
+      "emoji": "🍞",
+      "g": 250,
       "price": 129,
       "page": 2,
-      "cat": "蔬菜",
+      "cat": "主食",
       "ingredientKeys": [
-        "potato"
+        "pasta",
+        "lentils"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-stangenbrokkoli",
-      "n": "长茎西兰花",
-      "de": "Stangenbrokkoli, Klasse I",
-      "emoji": "🥦",
-      "g": 400,
-      "price": 149,
-      "plusPrice": 99,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "broccoli"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-cocktailkraeuter-topf",
-      "n": "盆栽香草",
-      "de": "Cocktailkräuter, Minze, Melisse oder Thymian im Topf",
-      "emoji": "🥦",
-      "qty": "1 Topf",
-      "price": 199,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-mischsalat-classic",
-      "n": "经典混合沙拉",
-      "de": "EDEKA Herzstücke Mischsalat Classic",
-      "emoji": "🥦",
-      "g": 150,
-      "price": 111,
-      "page": 2,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "salad",
-        "lettuce"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-beeren-mix",
-      "n": "草莓/覆盆子/黑莓",
-      "de": "Erdbeeren, Himbeeren oder Brombeeren, Klasse I",
-      "emoji": "🍎",
-      "g": 170,
-      "price": 199,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "strawberry",
-        "raspberry",
-        "blackberry"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-orangen-2kg",
-      "n": "橙子",
-      "de": "Orangen",
-      "emoji": "🍎",
-      "g": 2000,
-      "price": 333,
-      "plusPrice": 249,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "orange"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/4740882/34573407-21_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "edeka-tafeltrauben-rot",
-      "n": "红无籽葡萄",
-      "de": "Tafeltrauben rot kernlos, Klasse I",
-      "emoji": "🍎",
-      "g": 500,
-      "price": 199,
-      "plusPrice": 149,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-orangen-mandarinen",
-      "n": "有机橙子或有机柑橘",
-      "de": "EDEKA Bio Orangen oder Bio Mandarinen",
-      "emoji": "🍎",
-      "g": 750,
-      "price": 179,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "orange",
-        "mandarin"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-mandarinen-blatt",
-      "n": "带叶柑橘",
-      "de": "Mandarinen mit Blatt",
-      "emoji": "🍎",
-      "g": 750,
-      "price": 199,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "mandarin"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kulturheidelbeeren",
-      "n": "蓝莓",
-      "de": "Kulturheidelbeeren, Klasse I",
-      "emoji": "🍎",
-      "g": 300,
-      "price": 399,
-      "plusPrice": 299,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "blueberry"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-zitronen",
-      "n": "有机柠檬",
-      "de": "EDEKA Bio Zitronen",
-      "emoji": "🍎",
-      "g": 500,
-      "price": 111,
-      "page": 3,
-      "cat": "水果",
-      "ingredientKeys": [
-        "lemon"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-mariniertes-haehnchenbrustfilet",
-      "n": "腌鸡胸肉块",
-      "de": "Mariniertes Hähnchenbrustfilet-Teilstück",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 129,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chickenmeat"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-rinderfilet-suedamerika",
-      "n": "南美牛里脊",
-      "de": "Südamerikanisches Rinderfilet",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 333,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beeffilet",
-        "beeftender"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-haehnchenkeulen-ruecken",
-      "n": "带背鸡腿",
-      "de": "GUT&GÜNSTIG Hähnchenkeulen mit Rückenstück",
-      "emoji": "🥩",
-      "g": 1300,
-      "price": 529,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chickenthigh"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kasselernackenbraten",
-      "n": "烟熏猪颈烤肉",
-      "de": "Bauerngut Kasselernackenbraten",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 699,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "porklean"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-putenhackfleisch",
-      "n": "火鸡肉馅",
-      "de": "GUT&GÜNSTIG Putenhackfleisch",
-      "emoji": "🥩",
-      "g": 400,
-      "price": 279,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "turkey",
-        "ground"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-minihaxe",
-      "n": "烤迷你猪肘",
-      "de": "Hein Gebratene Minihaxe",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 149,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-schweinelachsbraten",
-      "n": "猪里脊烤肉",
-      "de": "Bauerngut Schweinelachsbraten",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 599,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "porklean"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-schweinenackenkotelett",
-      "n": "猪颈排",
-      "de": "GUT&GÜNSTIG Schweinenackenkotelett",
-      "emoji": "🥩",
-      "g": 700,
-      "price": 429,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kohlrouladen",
-      "n": "甘蓝肉卷",
-      "de": "Kohlrouladen",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 139,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "cabbage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "edeka-schweinefleischpfanne",
-      "n": "猪肉炒锅肉",
-      "de": "Bauerngut Schweinefleischpfanne",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 888,
-      "page": 4,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "porklean"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-roastbeef-rumpsteak",
-      "n": "烤牛肉或臀肉牛排",
-      "de": "Zartes Roastbeef oder Rumpsteak",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 222,
-      "plusPrice": 199,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "beef"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-lammlachse-neuseeland",
-      "n": "新西兰羊里脊排",
-      "de": "Neuseeländische Lammlachse",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 333,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "lamb"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-haehnchenbrustfilet-polloline",
-      "n": "鸡胸肉原味或腌制",
-      "de": "Polloline Hähnchenbrustfilet natur oder mariniert",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 88,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chickenmeat"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-haehncheninnenfilet",
-      "n": "鸡里脊",
-      "de": "Hähncheninnenfilet",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 111,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chickenmeat"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-wiesenhof-putenmedaillons",
-      "n": "Wiesenhof 火鸡肉排",
-      "de": "Wiesenhof Putenmedaillons",
-      "emoji": "🥩",
-      "g": 402,
-      "price": 639,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "turkey"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-haehnchenspiesse",
-      "n": "鸡肉串",
-      "de": "Hähnchenspieße",
-      "emoji": "🥩",
-      "g": 360,
-      "price": 599,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "chickenmeat"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-lammkeule-scheiben",
-      "n": "羊腿切片",
-      "de": "Lammkeule in Scheiben",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 199,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "lamb",
-        "lambleg"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-grobe-bratwurst",
-      "n": "粗绞鲜烤肠",
-      "de": "Frische grobe Bratwurst",
-      "emoji": "🥩",
-      "g": 1000,
-      "price": 599,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "bratwurst",
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-fonduefleisch",
-      "n": "火锅猪肉或牛肉",
-      "de": "Fonduefleisch vom Schwein oder Rind",
-      "emoji": "🥩",
-      "g": 585,
-      "price": 989,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "porklean",
-        "beef"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bauernfruehstueck",
-      "n": "农夫早餐冷切",
-      "de": "Bauernfrühstück oder Jägerfrühstück",
-      "emoji": "🥩",
-      "g": 150,
-      "price": 129,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-frikadellen",
-      "n": "即食肉丸饼",
-      "de": "Tischfertig Frikadellen",
-      "emoji": "🥩",
-      "g": 400,
-      "price": 449,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ground"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-pulled-pork",
-      "n": "Tillmans 手撕猪肉",
-      "de": "Tillmans Pulled Pork",
-      "emoji": "🥩",
-      "g": 550,
-      "price": 699,
-      "page": 5,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bockwurst",
-      "n": "Bockwurst/维也纳肠",
-      "de": "Bockwurst oder Wiener",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 88,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kartoffelsalat-counter",
-      "n": "土豆沙拉（柜台）",
-      "de": "Kartoffelsalat",
+      "id": "edeka-hummus",
+      "n": "鹰嘴豆泥",
+      "de": "EDEKA Herzstücke Hummus",
       "emoji": "🛒",
+      "g": 200,
+      "price": 129,
+      "page": 2,
+      "cat": "其他食材",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-haehnchen-kochschinken",
+      "n": "鸡胸或熟火腿薄片",
+      "de": "EDEKA Herzstücke Hähnchenbrust oder Kochschinken hauchfein",
+      "emoji": "🥩",
       "g": 100,
-      "price": 79,
-      "page": 6,
+      "price": 149,
+      "page": 2,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham",
+        "chickenmeat"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-sojaschnetzel",
+      "n": "大豆肉丝",
+      "de": "EDEKA Bio My Veggie Sojaschnetzel",
+      "emoji": "🛒",
+      "g": 125,
+      "price": 135,
+      "page": 2,
       "cat": "其他食材",
       "ingredientKeys": [
-        "potato"
+        "veganmeat",
+        "tofu"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-farmerschinken",
-      "n": "农夫火腿",
-      "de": "Farmerschinken",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 199,
-      "plusPrice": 179,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-schwarzwaelder-schinken",
-      "n": "黑森林火腿",
-      "de": "Schwarzwälder Schinken",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 199,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-leberwurst-teewurst",
-      "n": "肝肠或茶肠",
-      "de": "Pommersche Gutsleberwurst oder Teewurst",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 179,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-gefluegelsalami",
-      "n": "禽肉萨拉米",
-      "de": "Geflügelsalami",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 199,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-zwiebel-griebenschmalz",
-      "n": "洋葱或油渣猪油",
-      "de": "Zwiebel- oder Griebenschmalz",
-      "emoji": "🧂",
-      "g": 100,
-      "price": 99,
-      "page": 6,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "edeka-berliner-knacker",
-      "n": "柏林脆肠",
-      "de": "Berliner Knacker",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 149,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-cervelatwurst",
-      "n": "塞维拉肠",
-      "de": "Cervelatwurst",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 229,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-pfefferbraten",
-      "n": "胡椒烤肉冷切",
-      "de": "Pfefferbraten",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 229,
-      "page": 6,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-pikantje-van-antje",
-      "n": "Pikantje van Antje 奶酪",
-      "de": "Pikantje van Antje",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 99,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-lachsfilet-counter",
-      "n": "挪威三文鱼柳",
-      "de": "Norwegisches Lachsfilet",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 199,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "salmon"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-lottes-liebling",
-      "n": "Lottes Liebling 奶酪",
-      "de": "Lottes Liebling",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 99,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-heilbuttfilet",
-      "n": "大比目鱼柳",
-      "de": "Heilbuttfilet",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 269,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-forelle",
-      "n": "鳟鱼",
-      "de": "Forelle",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 129,
-      "plusPrice": 111,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kerrygold-cheddar",
-      "n": "Kerrygold 切达奶酪",
-      "de": "Kerrygold Cheddar",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 99,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-emmentaler",
-      "n": "埃门塔尔奶酪",
-      "de": "Emmentaler",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 199,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-raeucherlachs-counter",
-      "n": "烟熏或腌三文鱼",
-      "de": "Räucherlachs oder Graved Lachs",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 349,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "smokedsalmon",
-        "salmon"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-buttermakrelenfilet",
-      "n": "黄油鲭鱼柳",
-      "de": "Buttermakrelenfilet",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 299,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-kaesegarten-bergblueten",
-      "n": "山花奶酪",
-      "de": "Käsegarten Bergblüten",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 249,
-      "page": 7,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-feigen-knoblauch-creme",
-      "n": "无花果大蒜酱",
-      "de": "Feigen-Knoblauch-Creme",
-      "emoji": "🧂",
-      "g": 100,
-      "price": 179,
-      "page": 7,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "garlic"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true
-    },
-    {
-      "id": "edeka-garnelen-marzipan",
-      "n": "杏仁虾",
-      "de": "Garnelen Marzipan",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 299,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "shrimp",
-        "cookedshrimp"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-matjeshappen",
-      "n": "香草酱腌鲱鱼块",
-      "de": "Matjeshappen in Kräuterdressing",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 199,
-      "page": 7,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "variable": true,
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-pfannkuchen-fruchtfuellung",
-      "n": "果馅甜甜圈",
-      "de": "Pfannkuchen mit Fruchtfüllung",
-      "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 165,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-29",
-      "end": "2026-12-31"
-    },
-    {
-      "id": "edeka-weltmeisterbrot",
-      "n": "世界冠军面包",
-      "de": "Weltmeisterbrot",
-      "emoji": "🍞",
-      "g": 750,
-      "price": 179,
-      "plusPrice": 149,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-currywurst-hotdog",
-      "n": "大众咖喱肠热狗",
-      "de": "Volkswagen Currywurst Hot Dog",
-      "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 149,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "sausage",
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-balkan-fladenbrot",
-      "n": "巴尔干扁面包",
-      "de": "Balkan Fladenbrot",
-      "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 79,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-schaefers-frischlinge",
-      "n": "Schäfer's 小面包",
-      "de": "Schäfer's Frischlinge",
-      "emoji": "🍞",
-      "qty": "5 Stück",
-      "price": 345,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-aehrengold",
-      "n": "Ährengold 面包",
-      "de": "Ährengold",
-      "emoji": "🍞",
-      "g": 750,
-      "price": 325,
-      "plusPrice": 295,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-salz-pfefferkrusti",
-      "n": "盐胡椒脆皮小面包",
-      "de": "Salz-Pfefferkrusti",
-      "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 49,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-langenecke",
-      "n": "Langenecke 小面包",
-      "de": "Langenecke",
-      "emoji": "🍞",
-      "qty": "1 Stück",
-      "price": 69,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-croissant-burger-buns",
-      "n": "可颂汉堡胚",
-      "de": "Croissant-Burger-Buns",
-      "emoji": "🍞",
-      "g": 280,
-      "price": 199,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-harry-brot",
-      "n": "Harry 面包",
-      "de": "Harry Unser Mildes oder Unser Bauernmild",
-      "emoji": "🍞",
-      "g": 500,
-      "price": 129,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-ciabatta-brot",
-      "n": "恰巴塔面包",
-      "de": "Ciabatta-Brot",
-      "emoji": "🍞",
-      "g": 300,
-      "price": 89,
-      "plusPrice": 69,
-      "page": 8,
-      "cat": "主食",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-goldstuecke",
-      "n": "冷冻面包卷/法棍",
-      "de": "Goldstücke",
-      "emoji": "🧊",
-      "g": 420,
-      "price": 199,
-      "plusPrice": 188,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://offer-images.api.edeka/8c222e20-b611-4b2c-94a3-673f1fa77ae2_4008577006216_VOR.png?imwidth=360"
-    },
-    {
-      "id": "edeka-bistro-baguettes",
-      "n": "Dr. Oetker 小法棍披萨",
-      "de": "Dr. Oetker Bistro Baguettes",
-      "emoji": "🧊",
-      "g": 250,
-      "price": 129,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-frosta-fisch",
-      "n": "Frosta 鱼条/鱼饼/炸鱼",
-      "de": "Frosta Fischstäbchen, Fischfrikadellen oder Backfisch",
-      "emoji": "🧊",
-      "g": 250,
-      "price": 299,
-      "plusPrice": 279,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "fishfillet"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-iglo-spinat",
-      "n": "Iglo 菠菜",
-      "de": "Iglo Spinat-Minis oder Blattspinat",
-      "emoji": "🧊",
-      "g": 500,
-      "price": 179,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "spinachraw"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-amore-pizza",
-      "n": "Amore 披萨",
-      "de": "Amore Pizza",
-      "emoji": "🧊",
-      "g": 315,
-      "price": 279,
-      "plusPrice": 249,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-kaese-snacks",
-      "n": "奶酪小吃",
-      "de": "Snackmaster Käse-Snacks",
-      "emoji": "🧊",
-      "g": 300,
-      "price": 229,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-mccain-golden-longs",
-      "n": "McCain 薯条",
-      "de": "McCain Golden Longs",
-      "emoji": "🧊",
-      "g": 1000,
-      "price": 299,
-      "plusPrice": 259,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-mini-haehnchen-cordonbleu",
-      "n": "迷你鸡肉蓝带",
-      "de": "Mini-Hähnchen Cordon-Bleu",
-      "emoji": "🧊",
-      "g": 400,
-      "price": 449,
-      "page": 9,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "chickenmeat",
-        "schnitzel"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-weihenstephan-butter",
-      "n": "Weihenstephan 黄油",
-      "de": "Weihenstephan Butter oder Die Streichzarte",
-      "emoji": "🧀",
-      "g": 235,
-      "price": 99,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "butter",
-        "spreadbutter"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-mowi-raeucherlachs",
-      "n": "Mowi 烟熏三文鱼",
-      "de": "Mowi Räucherlachs",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 199,
-      "page": 10,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "smokedsalmon"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-meggle-kraeuterbutter",
-      "n": "Meggle 香草黄油",
-      "de": "Meggle Kräuterbutter oder Kräutercreme",
-      "emoji": "🧀",
-      "g": 100,
-      "price": 149,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "butter"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-rama",
-      "n": "Rama 人造黄油",
-      "de": "Rama",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 129,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "spreadbutter"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bauer-joghurt",
-      "n": "Bauer 酸奶/开菲尔",
-      "de": "Bauer Joghurt, Kefir oder Drink",
+      "id": "edeka-proteinpudding",
+      "n": "蛋白布丁",
+      "de": "EDEKA Herzstücke Proteinpudding",
       "emoji": "🧀",
       "g": 200,
-      "price": 49,
-      "plusPrice": 44,
-      "page": 10,
+      "price": 69,
+      "page": 2,
       "cat": "蛋奶",
       "ingredientKeys": [
         "yogurt"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-ehrmann-almighurt",
-      "n": "Ehrmann 酸奶",
-      "de": "Ehrmann Almighurt",
+      "id": "edeka-harzer-roller",
+      "n": "Harzer 奶酪",
+      "de": "Gut & Günstig Harzer-Roller / Handkäse",
       "emoji": "🧀",
-      "g": 470,
-      "price": 111,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "yogurt"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/6871550/9128910-57_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "edeka-paula-marmorette",
-      "n": "Dr. Oetker 甜点",
-      "de": "Dr. Oetker Paula oder Marmorette",
-      "emoji": "🧀",
-      "g": 112,
-      "price": 149,
-      "plusPrice": 129,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-milram-gewuerzquark",
-      "n": "Milram 调味夸克",
-      "de": "Milram Gewürzquark",
-      "emoji": "🧀",
-      "g": 185,
-      "price": 99,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-erguellu-grieche",
-      "n": "Ergüllü 希腊奶酪",
-      "de": "Ergüllü Weißer Grieche, Scharfer Grieche oder Creme",
-      "emoji": "🧀",
-      "g": 125,
+      "g": 200,
       "price": 199,
-      "page": 10,
+      "page": 2,
       "cat": "蛋奶",
       "ingredientKeys": [
         "cheese"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-hochland-sandwichscheiben",
-      "n": "Hochland 三明治奶酪片",
-      "de": "Hochland Sandwichscheiben",
+      "id": "edeka-skyr-himbeeren",
+      "n": "Skyr 加树莓组合",
+      "de": "EDEKA Herzstücke Skyr + Himbeeren",
       "emoji": "🧀",
-      "g": 150,
-      "price": 179,
-      "plusPrice": 169,
-      "page": 10,
+      "g": 1125,
+      "price": 300,
+      "page": 3,
       "cat": "蛋奶",
       "ingredientKeys": [
-        "cheese"
+        "yogurt",
+        "raspberry"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-alpro-drink",
-      "n": "Alpro 杏仁或椰子饮",
-      "de": "Alpro Mandel- oder Kokosnuss-Drink",
+      "id": "erdbeeren",
+      "n": "草莓",
+      "de": "Erdbeeren",
+      "emoji": "🍎",
+      "g": 250,
+      "price": 199,
+      "page": 3,
+      "cat": "水果",
+      "ingredientKeys": [
+        "strawberry"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-high-protein-drink",
+      "n": "高蛋白饮",
+      "de": "EDEKA High Protein Drink",
       "emoji": "🧃",
       "qty": "1 l",
-      "price": 199,
-      "page": 10,
+      "price": 149,
+      "page": 3,
       "cat": "饮品",
-      "ingredientKeys": [
-        "nuts"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-minusl-h-milch",
-      "n": "MinusL 常温奶",
-      "de": "MinusL H-Milch",
-      "emoji": "🧀",
-      "qty": "1 l",
-      "price": 159,
-      "page": 10,
-      "cat": "蛋奶",
       "ingredientKeys": [
         "milk"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "edeka-philadelphia-frischkaese",
-      "n": "Philadelphia 奶油奶酪",
-      "de": "Philadelphia Frischkäse",
-      "emoji": "🧀",
-      "g": 195,
-      "price": 88,
-      "page": 10,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-gruenlaender-kaese",
-      "n": "Grünländer 奶酪",
-      "de": "Grünländer Käse",
-      "emoji": "🧀",
-      "g": 140,
-      "price": 149,
-      "plusPrice": 129,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-herta-finesse",
-      "n": "Herta Finesse 冷切",
-      "de": "Herta Finesse",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 129,
-      "plusPrice": 119,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-rougette-ofenkaese",
-      "n": "Rougette 烤奶酪",
-      "de": "Rougette Ofenkäse",
-      "emoji": "🧀",
-      "g": 320,
-      "price": 399,
-      "plusPrice": 369,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "ovencheese",
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-le-rustique-raclette",
-      "n": "Le Rustique Raclette 奶酪",
-      "de": "Le Rustique Raclette",
-      "emoji": "🧀",
-      "g": 400,
-      "price": 359,
-      "plusPrice": 329,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-ruegenwalder-muehlenschinken",
-      "n": "Rügenwalder 火腿",
-      "de": "Rügenwalder Mühlenschinken",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 189,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "ham"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bauerngut-leberwurst",
-      "n": "Bauerngut 肝肠",
-      "de": "Bauerngut Leberwurst",
-      "emoji": "🥩",
-      "g": 150,
-      "price": 99,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-arla-finello-reibekaese",
-      "n": "Arla 奶酪碎",
-      "de": "Arla Finello Reibekäse",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 149,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/0674328/53319489-14_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "edeka-hochland-almette",
-      "n": "Hochland Almette 奶酪",
-      "de": "Hochland Almette",
-      "emoji": "🧀",
-      "g": 140,
-      "price": 111,
-      "plusPrice": 99,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-reinert-baerchenwurst",
-      "n": "Reinert 小熊香肠",
-      "de": "Reinert Bärchenwurst",
-      "emoji": "🥩",
-      "g": 90,
-      "price": 129,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/1435974/20680757-40_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "edeka-stockmeyer-salami",
-      "n": "Stockmeyer 萨拉米",
-      "de": "Stockmeyer Auslese-Salami",
-      "emoji": "🥩",
-      "g": 150,
-      "price": 229,
-      "page": 11,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-altenburger-ziegenrahm",
-      "n": "Altenburger 山羊奶酪",
-      "de": "Der grüne Altenburger Ziegenrahm",
-      "emoji": "🧀",
-      "g": 150,
-      "price": 229,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bergader-almzeit",
-      "n": "Bergader 奶酪",
-      "de": "Bergader Almzeit",
-      "emoji": "🧀",
-      "g": 125,
-      "price": 169,
-      "plusPrice": 159,
-      "page": 11,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "cheese"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-knack-back",
-      "n": "Knack & Back 面团",
-      "de": "Knack & Back Vielfalt",
+      "id": "edeka-gg-spaghetti",
+      "n": "意大利细面",
+      "de": "Gut & Günstig Spaghetti",
       "emoji": "🍞",
-      "g": 400,
-      "price": 169,
-      "page": 11,
+      "g": 500,
+      "price": 79,
+      "page": 4,
       "cat": "主食",
       "ingredientKeys": [
-        "bread"
+        "pasta"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "edeka-meggle-baguette",
-      "n": "Meggle 香草法棍",
-      "de": "Meggle Baguette",
+      "id": "edeka-gg-penne",
+      "n": "通心粉",
+      "de": "Gut & Günstig Penne Rigate",
       "emoji": "🍞",
-      "g": 150,
-      "price": 119,
-      "page": 11,
+      "g": 500,
+      "price": 79,
+      "page": 4,
       "cat": "主食",
       "ingredientKeys": [
-        "bread",
-        "butter"
+        "pasta"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/Rewe52_2026/0330377/2767470-75_digital-image.png?impolicy=s-sod-offers&imwidth=400"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "edeka-glueck-fruchtaufstrich",
-      "n": "Glück 果酱",
-      "de": "Glück Fruchtaufstrich",
-      "emoji": "🧂",
-      "g": 230,
-      "price": 249,
-      "page": 12,
-      "cat": "调味品",
-      "ingredientKeys": [],
+      "id": "edeka-gg-fusilli",
+      "n": "螺旋意面",
+      "de": "Gut & Günstig Fusilli",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 79,
+      "page": 4,
+      "cat": "主食",
+      "ingredientKeys": [
+        "pasta"
+      ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "edeka-saupiquet-thunfisch",
-      "n": "Saupiquet 金枪鱼罐头",
-      "de": "Saupiquet Thunfisch",
-      "emoji": "🐟",
-      "g": 185,
+      "id": "edeka-gg-langkornreis",
+      "n": "长粒米",
+      "de": "Gut & Günstig Langkornreis",
+      "emoji": "🍞",
+      "g": 1000,
+      "price": 129,
+      "page": 4,
+      "cat": "主食",
+      "ingredientKeys": [
+        "rice"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-gg-basmati",
+      "n": "巴斯马蒂米",
+      "de": "Gut & Günstig Basmati Reis",
+      "emoji": "🍞",
+      "g": 1000,
       "price": 199,
-      "page": 12,
-      "cat": "海鲜",
+      "page": 4,
+      "cat": "主食",
       "ingredientKeys": [
-        "fishfillet"
+        "rice"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "edeka-thomy-oel",
-      "n": "Thomy 油",
-      "de": "Thomy Öl",
-      "emoji": "🧂",
-      "qty": "750 ml",
-      "price": 249,
-      "plusPrice": 199,
-      "page": 12,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "oil"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-nestle-cerealien",
-      "n": "雀巢谷物",
-      "de": "Nestlé Cerealien",
+      "id": "edeka-gg-mehl",
+      "n": "小麦面粉",
+      "de": "Gut & Günstig Weizenmehl Type 405",
       "emoji": "🍞",
-      "g": 300,
-      "price": 249,
-      "page": 12,
+      "g": 1000,
+      "price": 59,
+      "page": 4,
+      "cat": "主食",
+      "ingredientKeys": [
+        "flour"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-gg-haferflocken",
+      "n": "燕麦片",
+      "de": "Gut & Günstig Haferflocken",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 85,
+      "page": 4,
       "cat": "主食",
       "ingredientKeys": [
         "oats"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-kuehne-schlemmertoepfchen",
-      "n": "Kühne 腌菜罐头",
-      "de": "Kühne Schlemmertöpfchen",
-      "emoji": "🥦",
-      "g": 530,
-      "price": 229,
-      "page": 12,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "pickles"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-rapso-rapsoel",
-      "n": "Rapso 菜籽油",
-      "de": "Rapso Rapsöl",
+      "id": "edeka-gg-zucker",
+      "n": "糖",
+      "de": "Gut & Günstig Zucker",
       "emoji": "🧂",
-      "qty": "750 ml",
-      "price": 349,
-      "page": 12,
+      "g": 1000,
+      "price": 79,
+      "page": 4,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "sugar"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-gg-sonnenblumenoel",
+      "n": "葵花籽油",
+      "de": "Gut & Günstig Sonnenblumenöl",
+      "emoji": "🧂",
+      "qty": "1 l",
+      "price": 149,
+      "page": 4,
       "cat": "调味品",
       "ingredientKeys": [
         "oil"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-erasco-suppen",
-      "n": "Erasco 汤",
-      "de": "Erasco Suppen",
-      "emoji": "🛒",
+      "id": "edeka-gg-rapsoel",
+      "n": "菜籽油",
+      "de": "Gut & Günstig Rapsöl",
+      "emoji": "🧂",
+      "qty": "1 l",
+      "price": 149,
+      "page": 4,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "oil"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-tomatenmark",
+      "n": "番茄膏",
+      "de": "Gut & Günstig Tomatenmark",
+      "emoji": "🧂",
+      "g": 200,
+      "price": 79,
+      "page": 4,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "tomatopaste"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-geschaelte-tomaten",
+      "n": "去皮番茄罐头",
+      "de": "Gut & Günstig Geschälte Tomaten",
+      "emoji": "🥦",
       "g": 400,
-      "price": 129,
-      "page": 12,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-teekanne-tee",
-      "n": "Teekanne 茶包",
-      "de": "Teekanne Tee",
-      "emoji": "🧃",
-      "qty": "18 Aufgussbeutel",
-      "price": 149,
-      "page": 13,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-cashews",
-      "n": "有机腰果",
-      "de": "EDEKA Bio Cashews",
-      "emoji": "🛒",
-      "g": 150,
-      "price": 199,
-      "plusPrice": 159,
-      "page": 14,
-      "cat": "其他食材",
+      "price": 79,
+      "page": 4,
+      "cat": "蔬菜",
       "ingredientKeys": [
-        "nuts"
+        "cannedtomato",
+        "tomato"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-bio-mandeln-haselnusskerne",
-      "n": "有机杏仁或榛子仁",
-      "de": "EDEKA Bio Mandeln oder Haselnusskerne",
-      "emoji": "🛒",
-      "g": 150,
-      "price": 229,
-      "plusPrice": 179,
-      "page": 14,
-      "cat": "其他食材",
+      "id": "edeka-gg-mais",
+      "n": "玉米罐头",
+      "de": "Gut & Günstig Mais",
+      "emoji": "🥦",
+      "qty": "425 ml",
+      "price": 99,
+      "page": 4,
+      "cat": "蔬菜",
       "ingredientKeys": [
-        "nuts"
+        "corn"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-bio-sultaninen-cranberrys",
-      "n": "有机葡萄干或蔓越莓干",
-      "de": "EDEKA Bio Sultaninen oder Cranberrys",
-      "emoji": "🛒",
-      "g": 200,
-      "price": 149,
-      "page": 14,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-erdnuesse",
-      "n": "花生",
-      "de": "EDEKA Herzstücke Erdnüsse",
-      "emoji": "🛒",
-      "g": 200,
-      "price": 129,
-      "page": 14,
-      "cat": "其他食材",
+      "id": "edeka-gg-kidneybohnen",
+      "n": "红腰豆罐头",
+      "de": "Gut & Günstig Kidneybohnen",
+      "emoji": "🥦",
+      "qty": "425 ml",
+      "price": 99,
+      "page": 4,
+      "cat": "蔬菜",
       "ingredientKeys": [
-        "peanut",
-        "nuts"
+        "kidneybeans",
+        "bean"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-pistazien",
-      "n": "开心果",
-      "de": "EDEKA Herzstücke Pistazien",
-      "emoji": "🛒",
-      "g": 150,
-      "price": 299,
-      "plusPrice": 249,
-      "page": 14,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "nuts"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
       "id": "edeka-walnusskerne",
-      "n": "有机核桃仁",
-      "de": "EDEKA Bio Walnusskerne",
+      "n": "核桃仁",
+      "de": "EDEKA Herzstücke Walnusskerne",
       "emoji": "🛒",
-      "g": 150,
-      "price": 199,
-      "page": 14,
+      "g": 200,
+      "price": 249,
+      "page": 5,
       "cat": "其他食材",
       "ingredientKeys": [
         "nuts"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "edeka-bio-haferdrink",
-      "n": "有机燕麦饮",
-      "de": "EDEKA Bio Haferdrink",
-      "emoji": "🧃",
-      "qty": "1 l",
-      "price": 129,
-      "page": 14,
-      "cat": "饮品",
-      "ingredientKeys": [
-        "oats"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-eiswuerfel",
-      "n": "冰块",
-      "de": "Eiswürfel",
-      "emoji": "🛒",
-      "g": 2000,
-      "price": 249,
-      "page": 15,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-albi-saft",
-      "n": "Albi 果汁",
-      "de": "Albi Fruchtsäfte",
-      "emoji": "🧃",
-      "qty": "1 l",
-      "price": 129,
-      "plusPrice": 111,
-      "page": 15,
-      "cat": "饮品",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-smart-ice-cubes",
-      "n": "有机冰块",
-      "de": "EDEKA Bio Smart Ice Cubes",
-      "emoji": "🛒",
-      "g": 1000,
-      "price": 329,
-      "page": 19,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-nussmus",
-      "n": "有机坚果酱",
-      "de": "EDEKA Bio Mandel-, Haselnuss- oder Cashewmus",
-      "emoji": "🧂",
-      "g": 250,
-      "price": 349,
-      "page": 20,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "nuts"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-bio-apfelmus",
-      "n": "有机苹果酱",
-      "de": "EDEKA Bio Apfelmus",
-      "emoji": "🛒",
-      "g": 360,
-      "price": 149,
-      "page": 20,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "apple"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-honig",
-      "n": "有机蜂蜜",
-      "de": "EDEKA Bio Honig",
-      "emoji": "🧂",
-      "g": 350,
-      "price": 499,
-      "page": 20,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "edeka-bio-kokosoel",
-      "n": "有机椰子油",
-      "de": "EDEKA Bio Kokosöl",
-      "emoji": "🧂",
-      "qty": "250 ml",
-      "price": 249,
-      "page": 20,
-      "cat": "调味品",
-      "ingredientKeys": [
-        "oil"
-      ],
-      "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "edeka-sante-granola",
-      "n": "Sante 格兰诺拉",
-      "de": "Sante Granola",
+      "id": "edeka-muesli",
+      "n": "什锦麦片",
+      "de": "EDEKA Herzstücke Müsli",
       "emoji": "🍞",
-      "g": 300,
-      "price": 249,
-      "page": 24,
+      "g": 1000,
+      "price": 259,
+      "page": 5,
       "cat": "主食",
       "ingredientKeys": [
         "oats",
         "nuts"
       ],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "edeka-suprema-pizza",
-      "n": "Suprema 披萨",
-      "de": "Suprema Pizza",
-      "emoji": "🧊",
-      "g": 487,
-      "price": 499,
-      "page": 25,
-      "cat": "冷冻食品",
+      "id": "edeka-olivenoel",
+      "n": "橄榄油",
+      "de": "EDEKA Herzstücke Olivenöl",
+      "emoji": "🧂",
+      "qty": "500 ml",
+      "price": 399,
+      "page": 5,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "oliveoil",
+        "oil"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-kokosmilch",
+      "n": "椰奶罐头",
+      "de": "EDEKA Herzstücke Kokosmilch",
+      "emoji": "🧂",
+      "qty": "400 ml",
+      "price": 119,
+      "page": 5,
+      "cat": "调味品",
       "ingredientKeys": [],
       "market": "EDEKA",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "rewe-bio-suppengruen",
-      "n": "有机汤菜包",
-      "de": "Bio Suppengrün",
-      "emoji": "🥦",
-      "g": 400,
-      "price": 179,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "id": "edeka-thunfisch",
+      "n": "金枪鱼罐头",
+      "de": "EDEKA Herzstücke Thunfisch",
+      "emoji": "🐟",
+      "g": 185,
+      "price": 129,
+      "page": 5,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "fishfillet"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-frische-minze",
-      "n": "新鲜薄荷",
-      "de": "Frische Minze",
-      "emoji": "🥦",
-      "g": 25,
-      "price": 69,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "id": "edeka-salatdressing",
+      "n": "沙拉酱",
+      "de": "EDEKA Herzstücke Salatdressing",
+      "emoji": "🧂",
+      "qty": "500 ml",
+      "price": 149,
+      "page": 5,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "seasoning"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-mini-roma-rubi",
-      "n": "Mini Roma 串番茄",
-      "de": "Mini Roma Rispentomate Rubi Sol",
+      "id": "edeka-speisequark",
+      "n": "夸克奶酪",
+      "de": "Gut & Günstig Speisequark",
+      "emoji": "🧀",
+      "g": 500,
+      "price": 89,
+      "page": 5,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-rispentomaten",
+      "n": "串番茄",
+      "de": "Rispentomaten Niederlande Kl. I",
       "emoji": "🥦",
-      "g": 200,
-      "price": 179,
+      "g": 500,
+      "price": 149,
+      "page": 6,
       "cat": "蔬菜",
       "ingredientKeys": [
         "tomato"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-kohlrabi",
-      "n": "苤蓝",
-      "de": "Kohlrabi",
+      "id": "edeka-cherrytomaten",
+      "n": "樱桃番茄",
+      "de": "Cherrytomaten Marokko Kl. I",
+      "emoji": "🥦",
+      "g": 250,
+      "price": 129,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "tomato",
+        "cocktailtomato"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-lauch",
+      "n": "大葱",
+      "de": "Lauch Deutschland",
+      "emoji": "🥦",
+      "qty": "1 Bund",
+      "price": 99,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "leek",
+        "scallion"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-radieschen",
+      "n": "小萝卜",
+      "de": "Radieschen Deutschland",
+      "emoji": "🥦",
+      "qty": "1 Bund",
+      "price": 79,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-kopfsalat",
+      "n": "球生菜",
+      "de": "Kopfsalat Deutschland",
       "emoji": "🥦",
       "qty": "1 Stück",
-      "price": 55,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-honigtomaten",
-      "n": "蜂蜜番茄",
-      "de": "Honigtomaten",
-      "emoji": "🥦",
-      "g": 180,
-      "price": 349,
-      "cat": "蔬菜",
-      "ingredientKeys": [
-        "tomato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-helle-tafeltrauben",
-      "n": "无籽白葡萄",
-      "de": "Helle Tafeltrauben kernlos",
-      "emoji": "🍎",
-      "g": 500,
-      "price": 189,
-      "cat": "水果",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-suesse-speisezwiebeln",
-      "n": "甜洋葱",
-      "de": "Süße Speisezwiebeln",
-      "emoji": "🥦",
-      "g": 1000,
-      "price": 249,
-      "cat": "蔬菜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-roemersalat",
-      "n": "罗马生菜",
-      "de": "Römersalat Extra fein",
-      "emoji": "🥦",
-      "qty": "4 Stück",
-      "price": 199,
+      "price": 99,
+      "page": 6,
       "cat": "蔬菜",
       "ingredientKeys": [
         "salad",
         "lettuce"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-arla-buko-sahnige",
-      "n": "Arla Buko 奶油奶酪",
-      "de": "Arla Buko Der Sahnige",
+      "id": "edeka-romanasalat",
+      "n": "罗马生菜",
+      "de": "Romanasalat Spanien",
+      "emoji": "🥦",
+      "qty": "2 Stück",
+      "price": 149,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "salad",
+        "lettuce"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-champignons",
+      "n": "口蘑",
+      "de": "Champignons Polen Kl. I",
+      "emoji": "🥦",
+      "g": 250,
+      "price": 149,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "mushroom"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gurke",
+      "n": "黄瓜",
+      "de": "Gurke Spanien Kl. I",
+      "emoji": "🥦",
+      "qty": "1 Stück",
+      "price": 79,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cucumber"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-paprika-mix",
+      "n": "混合甜椒",
+      "de": "Paprika Mix Spanien/Niederlande",
+      "emoji": "🥦",
+      "qty": "3 Stück",
+      "price": 199,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "pepper"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-zucchini",
+      "n": "西葫芦",
+      "de": "Zucchini Spanien Kl. I",
+      "emoji": "🥦",
+      "g": 500,
+      "price": 149,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "zucchini"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-karotten",
+      "n": "胡萝卜",
+      "de": "Karotten Deutschland Kl. I",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 99,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "carrot"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-speisekartoffeln",
+      "n": "食用土豆",
+      "de": "Speisekartoffeln Deutschland",
+      "emoji": "🥦",
+      "g": 2500,
+      "price": 249,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-zwiebeln",
+      "n": "洋葱",
+      "de": "Zwiebeln Deutschland",
+      "emoji": "🥦",
+      "g": 1000,
+      "price": 99,
+      "page": 6,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "shallot",
+        "onion"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-blutorangen",
+      "n": "血橙",
+      "de": "Blutorangen Italien Kl. I",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 249,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-orangen-15kg",
+      "n": "橙子",
+      "de": "Orangen Spanien Kl. I",
+      "emoji": "🍎",
+      "g": 1500,
+      "price": 299,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "orange"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-clementinen",
+      "n": "克莱门氏小柑橘",
+      "de": "Clementinen Spanien Kl. I",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 249,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mandarin"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-zitronen",
+      "n": "柠檬",
+      "de": "Zitronen Spanien Kl. I",
+      "emoji": "🍎",
+      "g": 500,
+      "price": 129,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "lemon"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-tafelaepfel-elstar",
+      "n": "Elstar 苹果",
+      "de": "Tafeläpfel Elstar Deutschland Kl. I",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 199,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "apple"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-birnen",
+      "n": "梨",
+      "de": "Birnen Niederlande Kl. I",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 249,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-kiwi",
+      "n": "奇异果",
+      "de": "Kiwi Italien Kl. I",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 59,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "kiwi"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-mango",
+      "n": "芒果",
+      "de": "Mango Peru Kl. I",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 149,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "mango"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-ananas",
+      "n": "菠萝",
+      "de": "Ananas Costa Rica",
+      "emoji": "🍎",
+      "qty": "1 Stück",
+      "price": 249,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "pineapple"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-heidelbeeren",
+      "n": "蓝莓",
+      "de": "Heidelbeeren Peru/Chile Kl. I",
+      "emoji": "🍎",
+      "g": 125,
+      "price": 199,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "blueberry"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-tafeltrauben-hell",
+      "n": "白葡萄",
+      "de": "Tafeltrauben hell Südafrika Kl. I",
+      "emoji": "🍎",
+      "g": 500,
+      "price": 249,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-bananen",
+      "n": "香蕉每公斤",
+      "de": "Bananen",
+      "emoji": "🍎",
+      "g": 1000,
+      "price": 149,
+      "page": 7,
+      "cat": "水果",
+      "ingredientKeys": [
+        "banana"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true
+    },
+    {
+      "id": "edeka-rinderhack",
+      "n": "牛肉馅",
+      "de": "Bauerngut Rinderhackfleisch",
+      "emoji": "🥩",
+      "g": 500,
+      "price": 499,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground",
+        "beef"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-schweinefilet",
+      "n": "猪里脊每公斤",
+      "de": "Bauerngut Schweinefilet",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 999,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porklean",
+        "pork"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-haehnchenbrustfilet",
+      "n": "鸡胸柳每公斤",
+      "de": "Bauerngut Hähnchenbrustfilet",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 899,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenmeat",
+        "chicken"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-putenschnitzel",
+      "n": "火鸡排每公斤",
+      "de": "Bauerngut Putenschnitzel",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 999,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "turkey",
+        "schnitzel"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-lachsfilet-counter",
+      "n": "新鲜三文鱼柳每100克",
+      "de": "Frische Lachsfilets Norwegen",
+      "emoji": "🐟",
+      "g": 100,
+      "price": 249,
+      "page": 8,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "salmon"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-garnelen-counter",
+      "n": "虾每100克",
+      "de": "Garnelen",
+      "emoji": "🐟",
+      "g": 100,
+      "price": 199,
+      "page": 8,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "shrimp"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-haehnchenschenkel",
+      "n": "鸡腿每公斤",
+      "de": "Bauerngut Hähnchenschenkel",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 499,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "chickenthigh",
+        "chicken"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-schweinebauch",
+      "n": "五花肉每公斤",
+      "de": "Bauerngut Schweinebauch",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 699,
+      "page": 8,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "porkbelly",
+        "pork"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-kochschinken",
+      "n": "熟火腿每100克",
+      "de": "Bauerngut Kochschinken",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 149,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-salami-counter",
+      "n": "萨拉米每100克",
+      "de": "Bauerngut Salami",
+      "emoji": "🥩",
+      "g": 100,
+      "price": 199,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-leberwurst",
+      "n": "肝肠",
+      "de": "Bauerngut Leberwurst",
+      "emoji": "🥩",
+      "g": 125,
+      "price": 99,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "sausage"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-fleischkaesebraet",
+      "n": "肉糕馅每公斤",
+      "de": "Bauerngut Fleischkäsebrät",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 599,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bratwurst",
+      "n": "煎香肠",
+      "de": "Bauerngut Bratwurst",
+      "emoji": "🥩",
+      "g": 400,
+      "price": 399,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "bratwurst",
+        "sausage"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gemischtes-hack",
+      "n": "混合肉馅每公斤",
+      "de": "Bauerngut Gemischtes Hackfleisch",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 799,
+      "page": 9,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ground",
+        "mince"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-gouda",
+      "n": "年轻高达奶酪",
+      "de": "Gut & Günstig Gouda jung",
       "emoji": "🧀",
-      "g": 200,
-      "price": 88,
+      "g": 400,
+      "price": 249,
+      "page": 10,
       "cat": "蛋奶",
       "ingredientKeys": [
         "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-bauer-erdbeere",
-      "n": "Bauer 草莓酸奶",
-      "de": "Bauer Der Große Bauer Erdbeere",
+      "id": "edeka-gg-emmentaler",
+      "n": "埃门塔尔奶酪",
+      "de": "Gut & Günstig Emmentaler",
       "emoji": "🧀",
-      "g": 250,
-      "price": 44,
+      "g": 400,
+      "price": 299,
+      "page": 10,
       "cat": "蛋奶",
       "ingredientKeys": [
-        "yogurt"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-bauer-stracciatella",
-      "n": "Bauer 巧克力碎酸奶",
-      "de": "Bauer Der Große Bauer Stracciatella",
+      "id": "edeka-gg-mozzarella",
+      "n": "马苏里拉",
+      "de": "Gut & Günstig Mozzarella",
       "emoji": "🧀",
-      "g": 225,
-      "price": 44,
-      "cat": "蛋奶",
-      "ingredientKeys": [
-        "yogurt"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-zottarella",
-      "n": "Zottarella 马苏里拉",
-      "de": "Zott Zottarella",
-      "emoji": "🧀",
-      "g": 330,
-      "price": 199,
+      "g": 125,
+      "price": 79,
+      "page": 10,
       "cat": "蛋奶",
       "ingredientKeys": [
         "mozzarella",
         "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-graved-lachs",
-      "n": "腌三文鱼",
-      "de": "Meine Lieblinge Bio Graved Lachs",
-      "emoji": "🐟",
-      "g": 80,
-      "price": 369,
-      "cat": "海鲜",
-      "ingredientKeys": [
-        "smokedsalmon",
-        "salmon"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-violife-greek",
-      "n": "Violife 植物希腊奶酪",
-      "de": "Violife Greek white",
-      "emoji": "🛒",
-      "g": 172,
-      "price": 199,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-raclette-classique",
-      "n": "Le Rustique Raclette 经典奶酪",
-      "de": "Le Rustique Raclette Classique",
+      "id": "edeka-gg-frischkaese",
+      "n": "奶油奶酪",
+      "de": "Gut & Günstig Frischkäse",
       "emoji": "🧀",
-      "g": 400,
-      "price": 444,
+      "g": 200,
+      "price": 99,
+      "page": 10,
       "cat": "蛋奶",
       "ingredientKeys": [
         "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-becel-gold",
-      "n": "Becel Gold 涂抹油脂",
-      "de": "Becel Gold",
+      "id": "edeka-gg-schmelzkaese",
+      "n": "融化奶酪",
+      "de": "Gut & Günstig Schmelzkäse",
       "emoji": "🧀",
-      "g": 225,
+      "g": 200,
       "price": 129,
+      "page": 10,
       "cat": "蛋奶",
       "ingredientKeys": [
-        "spreadbutter"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-krone-raeucherlachs",
-      "n": "Krone 烟熏三文鱼",
-      "de": "Krone Schottischer Räucherlachs",
-      "emoji": "🐟",
-      "g": 100,
-      "price": 359,
-      "cat": "海鲜",
+      "id": "edeka-gg-camembert",
+      "n": "卡门贝尔奶酪",
+      "de": "Gut & Günstig Camembert",
+      "emoji": "🧀",
+      "g": 125,
+      "price": 119,
+      "page": 10,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "smokedsalmon"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-steinhaus-bergische-salami",
-      "n": "Steinhaus 萨拉米",
-      "de": "Steinhaus Bergische Salami",
-      "emoji": "🥩",
-      "g": 400,
-      "price": 359,
-      "cat": "肉类",
-      "ingredientKeys": [
-        "sausage"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-blockhouse-knoblauchbrot",
-      "n": "Block House 蒜香面包",
-      "de": "Block House Brot Knoblauch",
+      "id": "edeka-sauerteigbrot",
+      "n": "酸种面包",
+      "de": "EDEKA Herzstücke Sauerteigbrot",
       "emoji": "🍞",
-      "g": 250,
-      "price": 199,
+      "g": 750,
+      "price": 249,
+      "page": 11,
       "cat": "主食",
       "ingredientKeys": [
         "bread"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-kasseler-lachs",
-      "n": "Kasseler 猪里脊",
-      "de": "Kasseler Lachs",
-      "emoji": "🥩",
+      "id": "edeka-dinkelbrot",
+      "n": "斯佩耳特面包",
+      "de": "EDEKA Herzstücke Dinkelbrot",
+      "emoji": "🍞",
       "g": 500,
-      "price": 449,
-      "cat": "肉类",
+      "price": 229,
+      "page": 11,
+      "cat": "主食",
       "ingredientKeys": [
-        "ham",
-        "porklean"
+        "bread"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-abraham-rohschinken",
-      "n": "Abraham 生火腿",
-      "de": "Abraham Leichter Genuss Rohschinken",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 179,
-      "cat": "肉类",
+      "id": "edeka-koernerbrot",
+      "n": "杂粮面包",
+      "de": "EDEKA Herzstücke Körnerbrot",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 199,
+      "page": 11,
+      "cat": "主食",
       "ingredientKeys": [
-        "ham"
+        "bread"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-bettine-ziegenkaese",
-      "n": "Bettine 山羊奶酪",
-      "de": "Bettine Ziegenkäse",
+      "id": "edeka-laugenbrezel",
+      "n": "碱水椒盐卷",
+      "de": "EDEKA Herzstücke Laugenbrezel",
+      "emoji": "🍞",
+      "qty": "1 Stück",
+      "price": 79,
+      "page": 11,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-finn-crisp",
+      "n": "Finn Crisp 脆面包",
+      "de": "Finn Crisp Knäckebrot",
+      "emoji": "🍞",
+      "g": 200,
+      "price": 149,
+      "page": 11,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-toastbrot",
+      "n": "吐司面包",
+      "de": "Gut & Günstig Toastbrot",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 99,
+      "page": 11,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-vollkornbrot",
+      "n": "全麦面包",
+      "de": "Gut & Günstig Vollkornbrot",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 129,
+      "page": 11,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-h-milch",
+      "n": "常温牛奶 1.5%",
+      "de": "Gut & Günstig Haltbare Milch 1,5%",
       "emoji": "🧀",
-      "g": 100,
-      "price": 189,
+      "qty": "1 l",
+      "price": 99,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "milk"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-vollmilch",
+      "n": "新鲜全脂牛奶 3.5%",
+      "de": "Gut & Günstig Frische Vollmilch 3,5%",
+      "emoji": "🧀",
+      "qty": "1 l",
+      "price": 119,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "milk"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-naturjoghurt",
+      "n": "原味酸奶",
+      "de": "Gut & Günstig Naturjoghurt",
+      "emoji": "🧀",
+      "g": 500,
+      "price": 89,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-schlagsahne",
+      "n": "淡奶油",
+      "de": "Gut & Günstig Schlagsahne",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 99,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cream"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-saure-sahne",
+      "n": "酸奶油",
+      "de": "Gut & Günstig Saure Sahne",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 79,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cream",
+        "cremefraiche"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-yakult",
+      "n": "养乐多",
+      "de": "Yakult",
+      "emoji": "🧀",
+      "qty": "5 x 65 ml",
+      "price": 249,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-gg-eier",
+      "n": "平养鸡蛋",
+      "de": "Gut & Günstig Eier Bodenhaltung",
+      "emoji": "🧀",
+      "qty": "10 Stück",
+      "price": 229,
+      "page": 12,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "egg"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-bresso",
+      "n": "Bresso 奶油奶酪",
+      "de": "Bresso Frischkäse",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 149,
+      "page": 13,
       "cat": "蛋奶",
       "ingredientKeys": [
         "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-corned-beef",
-      "n": "咸牛肉罐头",
-      "de": "Müllers Deutsches Corned Beef",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 169,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-knoblauchsalami",
-      "n": "蒜味萨拉米",
-      "de": "Schiller Knoblauchsalami Zehe",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 179,
-      "cat": "肉类",
+      "id": "edeka-philadelphia",
+      "n": "Philadelphia 奶油奶酪",
+      "de": "Philadelphia Frischkäse",
+      "emoji": "🧀",
+      "g": 175,
+      "price": 129,
+      "page": 13,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "sausage"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-paprikapastete",
-      "n": "辣椒肉酱",
-      "de": "Thüringer Landstolz Paprikapastete",
-      "emoji": "🥩",
-      "g": 100,
-      "price": 149,
-      "cat": "肉类",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-bio-tofu-natur",
-      "n": "REWE 有机原味豆腐",
-      "de": "REWE Bio pflanzlich Tofu natur",
-      "emoji": "🛒",
-      "g": 400,
-      "price": 179,
-      "cat": "其他食材",
+      "id": "edeka-galbani-mozzarella",
+      "n": "Galbani 马苏里拉",
+      "de": "Galbani Mozzarella",
+      "emoji": "🧀",
+      "g": 125,
+      "price": 119,
+      "page": 13,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "tofu"
+        "mozzarella",
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-wilhelm-gruenkohl",
-      "n": "Wilhelm 羽衣甘蓝炖菜",
-      "de": "Wilhelm Brandenburg Grünkohl Eintopf",
-      "emoji": "🛒",
-      "g": 750,
-      "price": 333,
-      "cat": "其他食材",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-schweinefilet-sauce",
-      "n": "酱汁猪里脊",
-      "de": "Schweinefilet in Sauce",
-      "emoji": "🥩",
-      "g": 700,
-      "price": 899,
-      "cat": "肉类",
+      "id": "edeka-president-brie",
+      "n": "Président 布里奶酪",
+      "de": "Président Brie",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 249,
+      "page": 13,
+      "cat": "蛋奶",
       "ingredientKeys": [
-        "porklean"
+        "cheese"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-chicken-nuggets-xxl",
-      "n": "鸡块大包装",
-      "de": "Chicken Nuggets XXL",
+      "id": "edeka-bergader-bergkaese",
+      "n": "Bergader 山地奶酪",
+      "de": "Bergader Bergkäse",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 229,
+      "page": 13,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-chavroux",
+      "n": "Chavroux 山羊奶油奶酪",
+      "de": "Chavroux Ziegenfrischkäse",
+      "emoji": "🧀",
+      "g": 150,
+      "price": 199,
+      "page": 13,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "cheese"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-iglo-gemuse",
+      "n": "Iglo 冷冻蔬菜",
+      "de": "Iglo Gemüse tiefgekühlt",
       "emoji": "🧊",
-      "g": 1000,
-      "price": 599,
+      "g": 450,
+      "price": 149,
+      "page": 14,
       "cat": "冷冻食品",
       "ingredientKeys": [
+        "mixedveg"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-mccain-pommes",
+      "n": "McCain 薯条",
+      "de": "McCain Pommes Frites",
+      "emoji": "🧊",
+      "g": 750,
+      "price": 199,
+      "page": 14,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "potato"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-costa-wildlachs",
+      "n": "Costa 冷冻野生三文鱼柳",
+      "de": "Costa Wildlachsfilet tiefgekühlt",
+      "emoji": "🧊",
+      "g": 250,
+      "price": 499,
+      "page": 14,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "salmon"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-erdbeeren-tief",
+      "n": "冷冻草莓",
+      "de": "EDEKA Herzstücke Erdbeeren tiefgekühlt",
+      "emoji": "🧊",
+      "g": 300,
+      "price": 199,
+      "page": 14,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "strawberry"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-haehnchenbrust-tief",
+      "n": "冷冻鸡胸柳",
+      "de": "EDEKA Herzstücke Hähnchenbrustfilet tiefgekühlt",
+      "emoji": "🧊",
+      "g": 500,
+      "price": 449,
+      "page": 14,
+      "cat": "冷冻食品",
+      "ingredientKeys": [
+        "chickenmeat",
         "chicken"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-homann-kartoffelsalat",
-      "n": "Homann 土豆沙拉",
-      "de": "Homann Kartoffelsalat",
-      "emoji": "🛒",
-      "g": 400,
-      "price": 179,
-      "cat": "其他食材",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-coppenrath-weizenbroetchen",
-      "n": "冷冻小麦面包卷",
-      "de": "Coppenrath und Wiese Unsere Goldstücke Weizenbrötchen",
-      "emoji": "🧊",
-      "g": 450,
-      "price": 149,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-mccain-golden-longs",
-      "n": "McCain 薯条",
-      "de": "McCain Golden Longs",
-      "emoji": "🧊",
-      "g": 1000,
-      "price": 299,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-blockhouse-american-burger",
-      "n": "Block House 牛肉汉堡饼",
-      "de": "Block House American Burger",
-      "emoji": "🧊",
+      "id": "edeka-birkel-pasta",
+      "n": "Birkel 意面",
+      "de": "Birkel Pasta",
+      "emoji": "🍞",
       "g": 500,
-      "price": 799,
-      "cat": "冷冻食品",
+      "price": 119,
+      "page": 15,
+      "cat": "主食",
       "ingredientKeys": [
-        "beef",
-        "ground"
+        "pasta"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_Center_HZ52_2026/7938024/34451609-26_digital-image.png?impolicy=s-sod-offers&imwidth=400"
-    },
-    {
-      "id": "rewe-mccain-frites",
-      "n": "McCain 炸薯条",
-      "de": "McCain Frites Original",
-      "emoji": "🧊",
-      "g": 1500,
-      "price": 299,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "potato"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-coppenrath-baguette-broetchen",
-      "n": "冷冻法棍面包卷",
-      "de": "Coppenrath und Wiese Unsere Goldstücke Baguette Brötchen",
-      "emoji": "🧊",
-      "g": 540,
-      "price": 149,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "bread"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-frosta-wildlachs-garnelen",
-      "n": "Frosta 野生三文鱼虾仁",
-      "de": "Frosta à la Carte Wildlachs und Garnelen",
-      "emoji": "🧊",
-      "g": 450,
-      "price": 444,
-      "cat": "冷冻食品",
-      "ingredientKeys": [
-        "salmon",
-        "shrimp"
-      ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-frosta-high-protein",
-      "n": "Frosta 鸡肉米饭西兰花",
-      "de": "Frosta High Protein Hähnchen mit Reis und Brokkoli",
-      "emoji": "🧊",
+      "id": "edeka-oryza-reis",
+      "n": "Oryza 米",
+      "de": "Oryza Reis",
+      "emoji": "🍞",
       "g": 500,
-      "price": 444,
-      "cat": "冷冻食品",
+      "price": 149,
+      "page": 15,
+      "cat": "主食",
       "ingredientKeys": [
-        "chicken",
-        "broccoli",
         "rice"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "rewe-blockhouse-block-burger",
-      "n": "Block House 汉堡肉饼",
-      "de": "Block House Block Burger",
-      "emoji": "🧊",
-      "g": 400,
-      "price": 799,
-      "cat": "冷冻食品",
+      "id": "edeka-diamant-mehl",
+      "n": "Diamant 面粉",
+      "de": "Diamant Mehl",
+      "emoji": "🍞",
+      "g": 1000,
+      "price": 99,
+      "page": 15,
+      "cat": "主食",
       "ingredientKeys": [
-        "beef",
-        "ground"
+        "flour"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "photo": "https://img.rewe-static.de/REWE_Center_HZ52_2026/7938024/34451609-26_digital-image.png?impolicy=s-sod-offers&imwidth=400"
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
     },
     {
-      "id": "rewe-followfood-thunfisch-saft",
-      "n": "Followfood 原汁金枪鱼",
-      "de": "Followfood Thunfisch Filets in eigenem Saft",
-      "emoji": "🐟",
-      "g": 185,
-      "price": 279,
-      "cat": "海鲜",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
-      "legacyPhoto": true
-    },
-    {
-      "id": "rewe-knorr-gemuesebouillon",
-      "n": "Knorr 蔬菜高汤块",
-      "de": "Knorr Gemüse Bouillon",
+      "id": "edeka-mutti-passata",
+      "n": "Mutti 番茄泥",
+      "de": "Mutti Passata",
       "emoji": "🧂",
-      "qty": "für 7 l",
+      "g": 700,
       "price": 149,
+      "page": 15,
       "cat": "调味品",
       "ingredientKeys": [
-        "vegstock"
+        "cannedtomato",
+        "tomato"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-develey-aioli",
-      "n": "Develey 蒜香蛋黄酱",
-      "de": "Develey Myo Aioli",
-      "emoji": "🧂",
-      "qty": "235 ml",
-      "price": 169,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
-    },
-    {
-      "id": "rewe-knorr-sauce-pur",
-      "n": "Knorr 烤肉酱",
-      "de": "Knorr Sauce Pur Sauce zu Braten",
-      "emoji": "🧂",
-      "g": 112,
-      "price": 149,
-      "cat": "调味品",
-      "ingredientKeys": [],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
     },
     {
-      "id": "rewe-bonduelle-kidneybohnen",
-      "n": "Bonduelle 红腰豆罐头",
-      "de": "Bonduelle Kidney Bohnen",
-      "emoji": "🥦",
-      "g": 400,
-      "price": 111,
-      "cat": "蔬菜",
+      "id": "edeka-knorr-tomatenmark",
+      "n": "Knorr 番茄膏",
+      "de": "Knorr Tomatenmark",
+      "emoji": "🧂",
+      "g": 200,
+      "price": 99,
+      "page": 15,
+      "cat": "调味品",
       "ingredientKeys": [
-        "kidneybeans"
+        "tomatopaste"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02"
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
     },
     {
-      "id": "rewe-max-pistazien-225",
-      "n": "Max 开心果大包装",
-      "de": "Max Premium Pistazien",
+      "id": "edeka-linsen",
+      "n": "扁豆",
+      "de": "EDEKA Herzstücke Linsen",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 129,
+      "page": 15,
+      "cat": "主食",
+      "ingredientKeys": [
+        "lentils"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-eiweissbrot",
+      "n": "蛋白面包",
+      "de": "Gut & Günstig Eiweißbrot",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 179,
+      "page": 16,
+      "cat": "主食",
+      "ingredientKeys": [
+        "bread"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-erdnuesse",
+      "n": "烤花生",
+      "de": "Gut & Günstig Erdnüsse geröstet",
       "emoji": "🛒",
-      "g": 225,
-      "price": 499,
+      "g": 200,
+      "price": 79,
+      "page": 16,
       "cat": "其他食材",
       "ingredientKeys": [
+        "peanut",
         "nuts"
       ],
-      "market": "REWE",
-      "start": "2026-12-28",
-      "end": "2027-01-02",
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
       "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bio-haferflocken",
+      "n": "有机燕麦片",
+      "de": "EDEKA Bio Haferflocken",
+      "emoji": "🍞",
+      "g": 500,
+      "price": 129,
+      "page": 19,
+      "cat": "主食",
+      "ingredientKeys": [
+        "oats"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bio-skyr",
+      "n": "有机 Skyr",
+      "de": "EDEKA Bio Skyr",
+      "emoji": "🧀",
+      "g": 400,
+      "price": 149,
+      "page": 19,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bio-honig",
+      "n": "有机蜂蜜",
+      "de": "EDEKA Bio Honig",
+      "emoji": "🧂",
+      "g": 500,
+      "price": 499,
+      "page": 19,
+      "cat": "调味品",
+      "ingredientKeys": [
+        "sugar"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-kefir",
+      "n": "开菲尔",
+      "de": "EDEKA Herzstücke Kefir",
+      "emoji": "🧀",
+      "g": 500,
+      "price": 119,
+      "page": 20,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt",
+        "milk"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-kraeuterquark",
+      "n": "香草夸克",
+      "de": "EDEKA Herzstücke Kräuterquark",
+      "emoji": "🧀",
+      "g": 200,
+      "price": 129,
+      "page": 20,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bio-eier",
+      "n": "有机鸡蛋",
+      "de": "EDEKA Bio Eier",
+      "emoji": "🧀",
+      "qty": "6 Stück",
+      "price": 249,
+      "page": 20,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "egg"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-bio-muesli",
+      "n": "有机什锦麦片",
+      "de": "EDEKA Bio Müsli",
+      "emoji": "🍞",
+      "g": 750,
+      "price": 299,
+      "page": 22,
+      "cat": "主食",
+      "ingredientKeys": [
+        "oats",
+        "nuts"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-bio-joghurt",
+      "n": "有机酸奶",
+      "de": "EDEKA Bio Joghurt",
+      "emoji": "🧀",
+      "g": 500,
+      "price": 149,
+      "page": 22,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-04",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-breakfast-topper",
+      "n": "冷冻水果早餐料",
+      "de": "EDEKA Bio Breakfast-Topper Tiefkühl-Früchte",
+      "emoji": "🧊",
+      "g": 250,
+      "price": 149,
+      "page": 23,
+      "cat": "冷冻食品",
+      "ingredientKeys": [],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-costa-lachsfilet",
+      "n": "Costa 三文鱼柳",
+      "de": "Costa Lachsfilet",
+      "emoji": "🐟",
+      "g": 200,
+      "price": 444,
+      "page": 23,
+      "cat": "海鲜",
+      "ingredientKeys": [
+        "salmon"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-cremig-quarkig",
+      "n": "夸克奶油",
+      "de": "EDEKA Herzstücke Cremig & Quarkig",
+      "emoji": "🧀",
+      "g": 500,
+      "price": 179,
+      "page": 23,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "yogurt"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-schinkengulasch",
+      "n": "火腿炖肉每公斤",
+      "de": "Bauerngut Schinkengulasch",
+      "emoji": "🥩",
+      "g": 1000,
+      "price": 555,
+      "plusPrice": 499,
+      "page": 24,
+      "cat": "肉类",
+      "ingredientKeys": [
+        "ham",
+        "pork"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09",
+      "variable": true,
+      "legacyPhoto": true
+    },
+    {
+      "id": "edeka-spitzpaprika-rot",
+      "n": "红色尖椒",
+      "de": "Spitzpaprika rot Marokko Kl. I",
+      "emoji": "🥦",
+      "g": 500,
+      "price": 149,
+      "page": 24,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "pepper"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-rosenkohl",
+      "n": "抱子甘蓝",
+      "de": "Rosenkohl Deutschland/Niederlande",
+      "emoji": "🥦",
+      "g": 750,
+      "price": 111,
+      "page": 24,
+      "cat": "蔬菜",
+      "ingredientKeys": [
+        "cabbage"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
+    },
+    {
+      "id": "edeka-eier-10",
+      "n": "新鲜鸡蛋",
+      "de": "EDEKA Herzstücke 10 Frische Eier",
+      "emoji": "🧀",
+      "qty": "10 Stück",
+      "price": 249,
+      "plusPrice": 222,
+      "page": 24,
+      "cat": "蛋奶",
+      "ingredientKeys": [
+        "egg"
+      ],
+      "market": "EDEKA",
+      "start": "2027-01-07",
+      "end": "2027-01-09"
     }
   ]
 };
